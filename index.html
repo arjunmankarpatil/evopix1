@@ -1,351 +1,133 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Evopix — Offline photo editor for Android</title>
-<meta name="description" content="Evopix is a free photo editor for Android 10+ with layers, selections, colour grading, sky replacement and 28 templates. Works fully offline. No account, no uploads.">
-<meta name="theme-color" content="#131a21">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:image" content="https://evopix.in/assets/img/logo-512.png">
-<meta property="og:title" content="Evopix — Offline photo editor for Android">
-<meta property="og:description" content="Evopix is a free photo editor for Android 10+ with layers, selections, colour grading, sky replacement and 28 templates. Works fully offline. No account, no uploads.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://evopix.in/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css">
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <nav class="nav wrap" aria-label="Main">
-    <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="" width="30" height="30">Evopix</a>
-    <button class="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span></span></button>
-    <ul class="nav-links" id="nav-links">
-      <li><a href="index.html#features">Features</a></li>
-      <li><a href="guide.html">User guide</a></li>
-      <li><a href="try.html">Try the app</a></li>
-      <li><a href="index.html#faq">FAQ</a></li>
-      <li><a href="contact.html">Contact</a></li>
-      <li><a href="privacy.html">Privacy</a></li>
-      <li class="nav-cta"><a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.evopix.photoeditor"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.6 2.3c-.4.3-.6.8-.6 1.4v16.6c0 .6.2 1.1.6 1.4l9.2-9.7-9.2-9.7Zm10.5 8.4 2.7-2.8L6.6 1.6c-.3-.2-.7-.2-1-.1l9.5 9.2Zm0 2.6-9.5 9.2c.3.1.7.1 1-.1l11.2-6.3-2.7-2.8Zm4.2-4.6-3 1.7 2.9 3 3-1.7c.9-.5.9-1.9 0-2.4l-2.9-.6Z"/></svg>Get it on Google Play</a></li>
-    </ul>
-  </nav>
-</header>
-<main id="main">
-<section class="hero">
-  <div class="wrap">
-    <div class="hero-top">
-      <h1>PC-level photo editing, now on Android.</h1>
-      <div>
-        <p class="hero-lede">Layers, masks, smart objects, curves and LUTs. Open PSD and RAW files, export to PSD, PDF or TIFF. The tools you'd expect on a computer, built for touch, working fully offline.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.evopix.photoeditor"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.6 2.3c-.4.3-.6.8-.6 1.4v16.6c0 .6.2 1.1.6 1.4l9.2-9.7-9.2-9.7Zm10.5 8.4 2.7-2.8L6.6 1.6c-.3-.2-.7-.2-1-.1l9.5 9.2Zm0 2.6-9.5 9.2c.3.1.7.1 1-.1l11.2-6.3-2.7-2.8Zm4.2-4.6-3 1.7 2.9 3 3-1.7c.9-.5.9-1.9 0-2.4l-2.9-.6Z"/></svg>Get it on Google Play</a>
-          <a class="btn btn-ghost" href="try.html">Try it in your browser</a>
-        </div>
-        <p class="hero-alt">Prefer a direct install? <a href="#install">Download the APK</a> from GitHub.</p>
-      </div>
-    </div>
-
-    <figure class="stage" aria-labelledby="stage-cap">
-      <div class="stage-view">
-        <div class="stack" id="stack">
-          <div class="plane p-photo" data-layer="photo">
-            <svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-              <defs>
-                <linearGradient id="s1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fb3c4"/><stop offset="1" stop-color="#d9d4c8"/></linearGradient>
-                <linearGradient id="w1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b6bfc4"/><stop offset="1" stop-color="#3d5466"/></linearGradient>
-              </defs>
-              <rect width="1600" height="640" fill="url(#s1)"/>
-              <path d="M0 560 160 430 300 500 470 360 640 470 780 400 940 500 1080 440 1240 330 1400 450 1600 380V660H0Z" fill="#7f93a3"/>
-              <path d="M0 610 120 530 260 590 420 480 560 570 720 510 880 600 1020 530 1180 610 1320 510 1480 580 1600 530V680H0Z" fill="#596f80"/>
-              <path d="M0 680 200 615 380 665 560 600 760 670 980 625 1200 680 1400 630 1600 670V700H0Z" fill="#3a4e5e"/>
-              <rect y="690" width="1600" height="310" fill="url(#w1)"/>
-              <path d="M0 1000V880c120-20 260-6 400 14s320 22 460 2 300-30 440-14 220 30 300 22V1000Z" fill="#1f2b25"/>
-              <g fill="#16211c"><path d="M90 900 130 730 170 900Z"/><path d="M150 910 200 670 250 910Z"/><path d="M230 912 262 780 294 912Z"/><path d="M1330 900 1372 750 1414 900Z"/><path d="M1400 906 1455 680 1510 906Z"/><path d="M1490 900 1525 790 1560 900Z"/></g>
-            </svg>
-          </div>
-          <div class="plane p-sky" data-layer="sky">
-            <svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-              <defs>
-                <linearGradient id="s2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f6fa8"/><stop offset=".55" stop-color="#e9a77a"/><stop offset=".9" stop-color="#ffd29a"/></linearGradient>
-              </defs>
-              <path d="M0 0H1600V380L1400 450 1240 330 1080 440 940 500 780 400 640 470 470 360 300 500 160 430 0 560Z" fill="url(#s2)"/>
-              <circle cx="1080" cy="430" r="40" fill="#fff4dc"/>
-            </svg>
-          </div>
-          <div class="plane p-grade" data-layer="grade"></div>
-          <div class="plane p-flare" data-layer="flare"></div>
-          <div class="plane p-text" data-layer="text">
-            <div class="p-title">Venna Lake<span>Mahabaleshwar, 6:12 am</span></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="stage-panel">
-        <div class="panel-head">
-          <span>Layers</span>
-          <button class="flatten" type="button" aria-pressed="false" aria-controls="stack">Flatten</button>
-        </div>
-        <ol class="layer-list">
-          <li><button type="button" data-target="text"><i class="t t-text">Aa</i><span>Venna Lake<small>Text, Normal 100%</small></span></button></li>
-          <li><button type="button" data-target="flare"><i class="t t-flare"></i><span>Lens flare<small>App library, Screen 80%</small></span></button></li>
-          <li><button type="button" data-target="grade"><i class="t t-grade"></i><span>Teal &amp; Orange<small>Grade, Soft light 75%</small></span></button></li>
-          <li><button type="button" data-target="sky"><i class="t t-sky"></i><span>Golden sky<small>Sky replacement, masked</small></span></button></li>
-          <li><button type="button" data-target="photo"><i class="t t-photo"></i><span>Photo<small>RAW import, locked</small></span></button></li>
-        </ol>
-        <figcaption id="stage-cap">A real five-layer edit, the way Evopix keeps it. Tap a layer to lift it out, or flatten to see the result.</figcaption>
-      </div>
-    </figure>
-  </div>
-</section>
-
-<section class="section" id="features">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Everything sits where you'd expect it.</h2>
-      <p>Evopix is laid out like a desktop editor: tools down the left, layers on the right, panels across the top. Here's what's inside and where to find it.</p>
-    </div>
-
-    <div class="index">
-      <div class="index-row">
-        <h3>Layers</h3>
-        <p>Keep photos, text, shapes and graphics on separate layers. Add masks, turn layers into smart objects, reorder, lock, and blend with Multiply, Screen, Overlay and more.</p>
-        <span class="path"><b>Layers</b>›<b>Layer tools</b></span>
-      </div>
-      <div class="index-row">
-        <h3>Selections</h3>
-        <p>Magic wand with tolerance you set by dragging, plus lasso, curve lasso and box. Grow, shrink, smooth or invert, then paste it as a new layer.</p>
-        <span class="path"><b>Select</b></span>
-      </div>
-      <div class="index-row">
-        <h3>Colour</h3>
-        <p>Brightness and contrast, curves, colour wheels for shadows, midtones and highlights, and .cube LUT import for grades you already use elsewhere.</p>
-        <span class="path"><b>Correct</b><b>Grade</b></span>
-      </div>
-      <div class="index-row">
-        <h3>Text</h3>
-        <p>Plenty of built-in fonts, or bring your own .ttf and .otf files. Outline, shadow and letter spacing, and the text stays editable.</p>
-        <span class="path"><b>Settings</b>›<b>Fonts</b>›<b>Import font</b></span>
-      </div>
-      <div class="index-row">
-        <h3>Templates and collages</h3>
-        <p>Ready-made layouts for posts, posters, cards, covers and brand designs, plus photo collages and ID photo layouts. Each opens as an ordinary project you can take apart.</p>
-        <span class="path"><b>Home</b>›<b>Templates</b></span>
-      </div>
-      <div class="index-row">
-        <h3>Sky and effects</h3>
-        <p>Sky replacement that finds the horizon for you, with a before/after divider. Glow, grain, vignette and six kinds of blur, all previewed live.</p>
-        <span class="path"><b>Tool</b>›<b>Advanced</b>›<b>Sky</b></span>
-      </div>
-      <div class="index-row">
-        <h3>Files in and out</h3>
-        <p>Open Photoshop PSD files and RAW/DNG photos. Export to PNG, JPG, WebP, PSD, PDF or TIFF, so your work moves straight into other tools.</p>
-        <span class="path"><b>⋮</b>›<b>Export</b></span>
-      </div>
-      <div class="index-row">
-        <h3>Built-in library</h3>
-        <p>Shapes, arrows, flares, fire, explosions, skies and decorative elements ship with the app. Nothing to download, and it all works offline.</p>
-        <span class="path"><b>Import</b>›<b>App library</b></span>
-      </div>
-      <div class="index-row">
-        <h3>Your workspace</h3>
-        <p>Grouped tool menus or the classic layout, dark and light themes, your own accent colour and an adjustable UI size. A full user guide is built in.</p>
-        <span class="path"><b>Settings</b>›<b>Appearance</b></span>
-      </div>
-    </div>
-
-    <div class="shelf">
-      <div class="shelf-box">
-        <h3>The tool column</h3>
-        <p>The same set you'd find in a desktop editor, sized for fingers and a stylus.</p>
-        <ul class="chips">
-          <li>Brush</li><li>Ink</li><li>Eraser</li><li>Fill</li><li>Gradient</li><li>Text</li><li>Shapes</li><li>Clone</li><li>Heal</li><li>Box</li><li>Lasso</li><li>Curve</li><li>Pen</li><li>Wand</li><li>Picker</li><li>Snap</li>
-        </ul>
-      </div>
-      <div class="shelf-box dark">
-        <h3>Advanced tools, on the device</h3>
-        <p>These run on your phone's own processor. No cloud, no waiting on a server.</p>
-        <ul class="chips">
-          <li>AI background removal</li><li>Object remover</li><li>Gen fill</li><li>Upscale</li><li>Auto enhance</li><li>Liquify</li><li>3D Warp</li><li>Layer mask</li><li>Stroke</li><li>Sky</li><li>Text to layer</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section band" id="privacy">
-  <div class="wrap band-grid">
-    <div>
-      <h2>Your photos stay on your phone.</h2>
-      <p class="band-lede">Evopix doesn't even ask for internet permission. There is no server on the other end: editing, the smart tools and saving all happen on the device. <a href="privacy.html">Read the privacy policy</a>.</p>
-    </div>
-    <ul class="facts">
-      <li><strong>No internet permission</strong><span>The app has no way to upload your work.</span></li>
-      <li><strong>No account</strong><span>Open it and start editing. Nothing to sign up for.</span></li>
-      <li><strong>No analytics, no ads</strong><span>No tracking, no advertising ID, no crash reporting.</span></li>
-      <li><strong>Free to download</strong><span>Every tool in this release is included.</span></li>
-    </ul>
-  </div>
-</section>
-
-<section class="section" id="about">
-  <div class="wrap note">
-    <img class="note-mark" src="assets/img/logo.svg" alt="">
-    <div>
-      <blockquote>
-        <p>I wanted the editor I used on a computer — real layers, proper selections, curves — on my phone, without signing up for anything or sending my photos to someone's server.</p>
-        <p>Most mobile editors I tried were built around templates and one-tap filters. Evopix is built around tools. It's a one-person project, so if something breaks or a tool you need is missing, write to me. I read every email.</p>
-      </blockquote>
-      <div class="note-sign">
-        <span class="avatar" aria-hidden="true">AM</span>
-        <div>Arjun Mankar<span>Developer of Evopix, Maharashtra</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="install" style="padding-top:0">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Install Evopix</h2>
-      <p>Works on phones and tablets running Android 10 or newer. Both downloads are the same app.</p>
-    </div>
-    <div class="install">
-      <div class="install-card main">
-        <h3>Google Play</h3>
-        <p class="meta">Recommended. Updates arrive automatically and the app is checked by Play Protect.</p>
-        <p>Search for Evopix on the Play Store, or use the button below on your phone.</p>
-        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.evopix.photoeditor"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.6 2.3c-.4.3-.6.8-.6 1.4v16.6c0 .6.2 1.1.6 1.4l9.2-9.7-9.2-9.7Zm10.5 8.4 2.7-2.8L6.6 1.6c-.3-.2-.7-.2-1-.1l9.5 9.2Zm0 2.6-9.5 9.2c.3.1.7.1 1-.1l11.2-6.3-2.7-2.8Zm4.2-4.6-3 1.7 2.9 3 3-1.7c.9-.5.9-1.9 0-2.4l-2.9-.6Z"/></svg>Get it on Google Play</a>
-      </div>
-      <div class="install-card">
-        <h3>Direct APK</h3>
-        <p class="meta">For devices without Google Play. Hosted on GitHub. Updates are manual.</p>
-        <ol class="steps">
-          <li>Download <strong>evopix.apk</strong> on your phone.</li>
-          <li>Open it from your notifications or the Downloads folder.</li>
-          <li>If Android asks, allow installs from your browser or file manager. You only do this once.</li>
-          <li>Tap Install, then Open.</li>
-        </ol>
-        <a class="btn btn-ghost" href="https://github.com/arjunmankarpatil/evopix1/releases/download/v1.0/evopix.apk">Download APK from GitHub</a>
-      </div>
-    </div>
-    <div class="whatsnew">
-      <h3>New in Evopix 2.5 <span>Updated 28 November 2026</span></h3>
-      <ul>
-        <li>PSD and RAW import</li>
-        <li>Export to PNG, JPG, WebP, PSD, PDF and TIFF</li>
-        <li>Smart objects, layer masks and blend modes</li>
-        <li>AI background removal, on the device</li>
-        <li>Poster designs and photo collages</li>
-        <li>LUTs, colour grading and filters</li>
-        <li>Themes, accent colours and adjustable UI size</li>
-        <li>Built-in user guide and support</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="faq" style="padding-top:0">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Questions people ask</h2>
-      <p>Can't find yours? The <a href="guide.html">user guide</a> goes deeper, or <a href="contact.html">send an email</a>.</p>
-    </div>
-    <div class="faq">
-      <details>
-        <summary>Is Evopix really free?</summary>
-        <div><p>Yes. It's free to download from Google Play or GitHub, and there are no ads.</p></div>
-      </details>
-      <details>
-        <summary>Which phones does it run on?</summary>
-        <div><p>Any phone or tablet with Android 10 or newer. A larger screen or a stylus helps for detailed selection work, but neither is required.</p></div>
-      </details>
-      <details>
-        <summary>Does every tool work offline?</summary>
-        <div><p>Yes, including background removal, object removal, upscaling and gen fill. The app doesn't request internet access at all.</p></div>
-      </details>
-      <details>
-        <summary>Where are my projects saved, and how do I back them up?</summary>
-        <div><p>Projects save automatically inside the app. To keep a copy with all layers, open the editor's <span class="m">⋮</span> menu and choose <span class="m">Save copy as .zip</span>. You can reopen it from the folder icon on the Home screen.</p></div>
-      </details>
-      <details>
-        <summary>Why does it open in landscape?</summary>
-        <div><p>Landscape gives the canvas the most room next to the tool and layer columns. If you prefer portrait, turn on <span class="m">Settings › Appearance › Auto-rotate</span>.</p></div>
-      </details>
-      <details>
-        <summary>Can I use my own fonts and LUTs?</summary>
-        <div><p>Yes. Import .ttf or .otf fonts in <span class="m">Settings › Fonts</span>, and .cube LUT files from the Grade panel.</p></div>
-      </details>
-      <details>
-        <summary>Can I open Photoshop and RAW files?</summary>
-        <div><p>Yes. Evopix imports PSD files and RAW/DNG photos, and can export back to PSD when you want to keep working on a computer.</p></div>
-      </details>
-      <details>
-        <summary>Which formats can I export?</summary>
-        <div><p>PNG, JPG, WebP, PSD, PDF and TIFF. Use PNG when you need transparency, JPG or WebP for sharing, and PDF for print.</p></div>
-      </details>
-      <details>
-        <summary>Is the APK the same as the Play Store version?</summary>
-        <div><p>Yes, it's the same app. The Play version updates itself; with the APK you download new releases from this page. Android will show a standard warning for apps installed from outside the Play Store.</p></div>
-      </details>
-    </div>
-  </div>
-</section>
-
-<section class="cta">
-  <div class="wrap cta-box">
-    <h2>Install Evopix and open your first photo.</h2>
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.evopix.photoeditor"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.6 2.3c-.4.3-.6.8-.6 1.4v16.6c0 .6.2 1.1.6 1.4l9.2-9.7-9.2-9.7Zm10.5 8.4 2.7-2.8L6.6 1.6c-.3-.2-.7-.2-1-.1l9.5 9.2Zm0 2.6-9.5 9.2c.3.1.7.1 1-.1l11.2-6.3-2.7-2.8Zm4.2-4.6-3 1.7 2.9 3 3-1.7c.9-.5.9-1.9 0-2.4l-2.9-.6Z"/></svg>Get it on Google Play</a>
-      <a class="btn btn-ghost" href="guide.html">Read the user guide</a>
-    </div>
-  </div>
-</section>
-</main>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="foot-grid">
-      <div>
-        <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="" width="30" height="30">Evopix</a>
-        <p>An offline photo editor for Android. Made independently in Maharashtra, India.</p>
-      </div>
-      <div>
-        <h4>App</h4>
-        <ul>
-          <li><a href="index.html#features">Features</a></li>
-          <li><a href="try.html">Try in your browser</a></li>
-          <li><a href="https://play.google.com/store/apps/details?id=com.evopix.photoeditor">Google Play</a></li>
-          <li><a href="https://github.com/arjunmankarpatil/evopix1/releases/download/v1.0/evopix.apk">Download APK</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Help</h4>
-        <ul>
-          <li><a href="guide.html">User guide</a></li>
-          <li><a href="index.html#faq">FAQ</a></li>
-          <li><a href="contact.html">Contact us</a></li>
-          <li><a href="index.html#install">Install help</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Legal</h4>
-        <ul>
-          <li><a href="privacy.html">Privacy policy</a></li>
-          <li><a href="mailto:evopixsupport@gmail.com">evopixsupport@gmail.com</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="foot-base">
-      <span>&copy; <span data-year>2026</span> Evopix. All rights reserved.</span>
-      <span>No cookies or analytics on this site.</span>
-    </div>
-  </div>
-</footer>
-<script src="assets/js/site.js" defer></script>
-</body>
-</html>
+<!doctype html><html lang="en"><script>if(["#install","#faq"].includes(location.hash))location.replace("install.html"+location.hash)</script><script src="assets/js/night.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" type="image/png" href="assets/home-8b112828841b.png"><link rel="apple-touch-icon" href="assets/home-8b112828841b.png"><title>Evopix — Edit. Grade. Create.</title><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0b0d12;color:#f4f4ef;font:16px system-ui,sans-serif}a{color:inherit;text-decoration:none}button,a{ -webkit-tap-highlight-color:transparent}button{font:inherit;cursor:pointer}nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:16px 5%;background:#0b0d12d9;backdrop-filter:blur(20px);border-bottom:1px solid #ffffff18}nav strong{font-size:26px;letter-spacing:-2px}nav div{display:flex;gap:24px;align-items:center}.cta{display:inline-block;background:#d7ff43;color:#111;padding:14px 22px;border-radius:50px;font-weight:700;transition:transform .3s}.cta:hover{transform:translateY(-4px)}.hero{text-align:center;overflow:hidden;padding:65px 5% 50px;background:radial-gradient(ellipse at 50% 70%,#303e66 0,transparent 60%)}.eyebrow{font:12px monospace;letter-spacing:3px;color:#d7ff43;text-transform:uppercase}h1,h2,p{margin:0}h1{font-size:clamp(65px,12vw,170px);line-height:.85;letter-spacing:-.085em;margin:28px 0}em{font-family:Georgia,serif;font-weight:400;color:#a8b9ff}p{color:#aeb3c0;line-height:1.6}.hero p{max-width:620px;margin:25px auto}.actions{display:flex;justify-content:center;gap:18px;align-items:center;flex-wrap:wrap}.scene{perspective:1400px;margin:55px auto 20px;max-width:1000px}.tablet{position:relative;transform-style:preserve-3d;transform:rotateX(12deg) rotateY(-10deg);transition:transform .5s cubic-bezier(.2,.8,.2,1);border:12px solid #24262c;border-radius:28px;box-shadow:0 0 0 2px #6b707b,0 45px 90px #000a;background:#16191e;overflow:hidden}.tablet img{display:block;width:100%;aspect-ratio:1832/831;object-fit:contain}.float{position:absolute;bottom:8%;right:3%;padding:12px 18px;background:#d7ff43;color:#111;border-radius:12px;font-weight:700;box-shadow:0 12px 40px #0006}.strip{display:flex;justify-content:center;gap:clamp(15px,5vw,70px);flex-wrap:wrap;padding:28px;border-block:1px solid #ffffff20;color:#aeb3c0;font:14px monospace}.story{height:340vh;position:relative}.sticky{position:sticky;top:75px;height:calc(100vh - 75px);display:grid;grid-template-columns: .8fr 1.2fr;align-items:center;gap:5%;padding:5%;overflow:hidden;background:radial-gradient(ellipse at 80% 50%,#26334e,transparent 65%)}h2{font-size:clamp(38px,6vw,90px);letter-spacing:-.065em;line-height:.98;margin:20px 0}.storycopy{transition:opacity .25s,transform .25s}.screen{position:relative;perspective:1000px}.screen img{width:100%;display:block;border:8px solid #292d35;border-radius:18px;box-shadow:0 30px 80px #0009;transition:opacity .25s,transform .5s;transform:rotateY(-8deg)}.progress{height:3px;background:#ffffff22;margin-top:30px}.progress i{display:block;height:100%;background:#d7ff43;width:25%;transition:width .4s}.section{padding:100px 5%;max-width:1500px;margin:auto}.gallery{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}.tile{border:1px solid #ffffff20;border-radius:20px;background:#141821;overflow:hidden;text-align:left;color:white;padding:0;transition:transform .35s}.tile:hover{transform:translateY(-7px)}.tile img{width:100%;display:block}.tile span{display:block;padding:20px;font-size:20px}.privacy{background:#d7ff43;color:#111;padding:90px 5%;text-align:center}.privacy p{color:#35401b;max-width:650px;margin:auto}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:35px}.features article{padding:28px;border:1px solid #ffffff20;border-radius:18px;background:#141821}.features h3{margin-top:0}footer{padding:60px 5%;border-top:1px solid #ffffff20;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}dialog{background:#151922;color:white;border:1px solid #777;border-radius:20px;width:95%;max-width:1400px;padding:16px}dialog::backdrop{background:#000c;backdrop-filter:blur(10px)}dialog img{width:100%}dialog button{float:right;margin-bottom:10px}.reveal{animation:rise 1s both}@keyframes rise{from{opacity:0;transform:translateY(35px)}to{opacity:1;transform:translateY(0)}}@media(max-width:700px){nav div a:not(.cta){display:none}.sticky{grid-template-columns:1fr;align-content:center;gap:25px}.gallery,.features{grid-template-columns:1fr}.hero{padding-top:45px}.tablet{border-width:6px;border-radius:14px}.float{font-size:10px}.section{padding:65px 5%}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.tablet,.screen img{transform:none!important}}
+</style><style>
+:root{--accent:#aab9ff} .cta,.float{background:#e9edff;color:#171d35}.eyebrow{color:var(--accent)}.progress i{background:var(--accent)}.privacy{background:#e7eaf0}.privacy p{color:#424956}.hero{background:radial-gradient(ellipse at 50% 65%,#343d58,transparent 65%)}.motionlab{height:230vh;position:relative;background:#e7e9ed;color:#171a20}.labpin{position:sticky;top:75px;min-height:calc(100vh - 75px);display:grid;grid-template-columns:1fr 1.2fr;align-items:center;padding:5%;gap:5%;overflow:hidden}.labcopy p{color:#535b68;max-width:420px}.labcopy .eyebrow{color:#3449a4}.labscene{position:relative;perspective:1100px;height:clamp(320px,55vh,580px);display:grid;place-items:center;background:radial-gradient(ellipse,#fff9,transparent 70%)}.labstack{width:42%;aspect-ratio:516/645;position:relative;transform-style:preserve-3d;will-change:transform}.labplane{position:absolute;inset:0;border:1px solid #7778;box-shadow:0 15px 40px #17233b22;will-change:transform;transition:opacity .4s}.labplane img{width:100%;height:100%;display:block}.labplane[data-layer="0"]{background:#111}.labplane[data-layer="1"]{background:linear-gradient(135deg,#6a85ff33,transparent 60%);mix-blend-mode:screen}.labplane[data-layer="2"]{border:1px dashed #8ba2ff;display:grid;place-items:center}.labplane[data-layer="2"]:after{content:'';width:85%;height:85%;border:1px dashed #fff8}.labplane[data-layer="3"]{border:1px solid #b6c4ff;background:#b6c4ff09}.labpanel{position:absolute;right:0;bottom:4%;width:39%;background:#f8f9fb;border:1px solid #cbd0d9;border-radius:14px;padding:12px;box-shadow:0 20px 45px #1a27452a;z-index:2}.labpanel strong{display:block;padding:5px 5px 12px}.labpanel button{display:flex;align-items:center;gap:8px;width:100%;text-align:left;background:#e8ebf0;border:0;border-radius:6px;margin:4px 0;padding:9px;color:#202633;font-size:12px;transition:background .3s}.labpanel button[aria-pressed=false]{opacity:.5}.labpanel button:hover{background:#d1d9fa}.thumb{width:22px;height:22px;border-radius:3px;background:repeating-conic-gradient(#bfc5ce 0% 25%,#fff 0% 50%) 50%/8px 8px;flex:none}.labcontrols{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.labcontrols button{border:1px solid #aab2c0;background:white;padding:12px 18px;border-radius:8px;color:#17213c}.labcontrols button:hover{background:#dce3ff}.labstatus{font:12px monospace;color:#48546a;margin-top:16px}.labtrack{height:3px;background:#c6ccd7;margin-top:15px}.labtrack i{display:block;height:100%;background:#354bb2;width:0}.toolrail{position:absolute;left:0;top:15%;display:grid;gap:14px;background:#f9fafb;border:1px solid #cbd0d9;border-radius:10px;padding:14px;color:#465064;font-size:22px;box-shadow:0 12px 35px #1a27451a}.labscene:before{content:'';position:absolute;inset:8%;background-image:linear-gradient(#73809a18 1px,transparent 1px),linear-gradient(90deg,#73809a18 1px,transparent 1px);background-size:24px 24px;mask-image:radial-gradient(ellipse,black,transparent 75%)}.tile img{transition:transform .65s cubic-bezier(.2,.8,.2,1)}.tile:hover img{transform:scale(1.035)}.motion-ready .section .tile,.motion-ready .features article{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}.motion-ready .section .seen{opacity:1;transform:none}.theme-switch{border:1px solid #ffffff35;border-radius:8px;background:#202632;color:white;padding:8px 12px}.lightmode{background:#eef0f4;color:#171a20}.lightmode nav{background:#f6f7fad9}.lightmode p,.lightmode .strip{color:#535b68}.lightmode .hero,.lightmode .sticky{background:radial-gradient(ellipse,#dce3ff,transparent 70%)}.lightmode .eyebrow{color:#3449a4}.lightmode em{color:#3449a4}.lightmode .tile,.lightmode .features article{background:white;color:#171a20;border-color:#d3d8e1}.lightmode .cta{background:#273c98;color:white}@media(max-width:700px){.labpin{grid-template-columns:1fr;align-content:center;gap:8px;padding:20px 5%;min-height:calc(100svh - 75px)}.labcopy h2{font-size:38px}.labscene{height:330px}.labpanel{width:43%;padding:6px}.labpanel button{font-size:10px;padding:5px}.toolrail{font-size:16px;padding:8px}.labcontrols{margin-top:12px}.labstatus{margin-top:8px}}@media(prefers-reduced-motion:reduce){.motionlab{height:auto}.labpin{position:relative;top:0}.labstack{transform:none!important}.labplane{transform:none!important}.motion-ready .section .tile,.motion-ready .features article{opacity:1;transform:none}}
+</style><style>
+footer.sitefoot{display:grid;grid-template-columns:1.6fr repeat(3,1fr);gap:40px 32px;padding:64px 5% 28px;border-top:1px solid #ffffff20}
+.sitefoot strong{font-size:18px;letter-spacing:.2px}
+.sitefoot .fbrand p{margin:12px 0 14px;max-width:320px;opacity:.65;font-size:14px;line-height:1.55}
+.sitefoot h4{margin:0 0 14px;font-size:12px;letter-spacing:1.4px;text-transform:uppercase;opacity:.55;font-weight:600}
+.sitefoot .fcol{display:flex;flex-direction:column;gap:10px}
+.sitefoot a{color:inherit;text-decoration:none;opacity:.82;font-size:14px;transition:opacity .2s,color .2s}
+.sitefoot a:hover,.sitefoot a:focus-visible{opacity:1;color:var(--accent,#aab9ff)}
+.sitefoot .fmail{opacity:1;color:var(--accent,#aab9ff)}
+.sitefoot .fbase{grid-column:1/-1;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:22px;margin-top:8px;border-top:1px solid #ffffff14;font-size:13px;opacity:.6}
+.sitefoot .fbase a{font-size:13px}
+@media(max-width:820px){footer.sitefoot{grid-template-columns:1fr 1fr}.sitefoot .fbrand{grid-column:1/-1}}
+@media(max-width:330px){footer.sitefoot{grid-template-columns:1fr}}
+</style><style>
+.endbtns{display:flex;justify-content:center;align-items:center;gap:14px 22px;flex-wrap:wrap;margin-top:8px}
+.endbtns .ghost{padding:14px 6px;font-weight:600;white-space:nowrap}
+.cta{white-space:nowrap}
+@media(max-width:700px){
+ nav{padding:10px 4%;gap:10px}
+ nav strong{font-size:21px;letter-spacing:-1.2px;white-space:nowrap}
+ nav div{gap:8px}
+ .theme-switch{padding:8px 11px;font-size:13px;white-space:nowrap;line-height:1}
+ nav .cta{padding:10px 15px;font-size:14px}
+ .hero{padding:36px 5% 36px}
+ .hero h1{margin:20px 0}
+ .hero p{margin:18px auto;font-size:15px}
+ .scene{margin:36px auto 14px}
+ .strip{gap:10px 20px;padding:18px 5%;font-size:12px}
+ .labpin,.sticky{top:58px}
+ .labpin{min-height:calc(100svh - 58px)}
+ .sticky{height:calc(100svh - 58px);padding:22px 5%;gap:18px}
+ .motionlab{height:190vh}
+ .story{height:250vh}
+ .sticky h2{font-size:36px;margin:14px 0}
+ .sticky p{font-size:15px}
+ .screen img{border-width:5px;border-radius:12px;transform:none}
+ .tile span{font-size:17px;padding:16px}
+ .features article{padding:22px}
+ .privacy{padding:70px 6%}
+ .endcta h2{font-size:42px}
+ .endbtns{flex-direction:column;gap:6px}
+ .endbtns .cta{width:100%;max-width:320px;text-align:center}
+ footer.sitefoot{gap:30px 20px;padding:48px 6% calc(22px + env(safe-area-inset-bottom))}
+ .sitefoot .fcol a{padding:4px 0}
+ .sitefoot .fbase{flex-direction:column;gap:6px}
+ dialog{padding:10px;border-radius:14px}
+}
+@media(max-width:360px){nav strong{font-size:18px}.theme-switch{padding:7px 8px;font-size:12px}nav .cta{padding:9px 12px;font-size:13px}}
+</style><style>
+/* ---------- desktop & large screens ---------- */
+@media(min-width:1001px){
+ :root{--wrap:1240px;--gut:max(5%,calc((100% - var(--wrap))/2))}
+ nav{padding-left:var(--gut);padding-right:var(--gut)}
+ .hero{padding:80px var(--gut) 60px}
+ .hero p{font-size:18px;max-width:640px}
+ .scene{max-width:1120px;margin-top:64px}
+ .strip{font-size:15px;padding:30px var(--gut)}
+ .labpin{padding:4% var(--gut);grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:6%}
+ .labcopy p{font-size:17px;max-width:460px}
+ .labscene{height:clamp(420px,62vh,640px)}
+ .sticky{padding:4% var(--gut);grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:6%}
+ .sticky p{font-size:17px;max-width:440px}
+ .screen img{border-width:10px;border-radius:20px}
+ .section{max-width:none;padding:120px var(--gut)}
+ .section > p{font-size:17px;max-width:620px}
+ .gallery{grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
+ .gallery .tile:nth-child(1),.gallery .tile:nth-child(7){grid-column:span 2}
+ .gallery{align-items:stretch}
+ .gallery .tile{display:flex;flex-direction:column}
+ .gallery .tile img{height:clamp(240px,22vw,340px);aspect-ratio:auto;object-fit:cover;object-position:center top;flex:none}
+ .endcta > p{margin-left:auto;margin-right:auto}
+ .tile span{font-size:18px;padding:18px 22px}
+ .features{gap:20px;margin-top:44px}
+ .features article{padding:32px}
+ .features h3{font-size:20px}
+ .features p{font-size:16px}
+ .privacy{padding:110px var(--gut)}
+ .privacy p{font-size:18px}
+ .endcta p{font-size:17px}
+ footer.sitefoot{padding:72px var(--gut) 32px}
+ dialog{max-width:1240px}
+}
+@media(min-width:1700px){
+ :root{--wrap:1400px}
+ .hero p,.labcopy p,.sticky p{font-size:19px}
+}
+</style><style>
+.brand{display:inline-flex;align-items:center;gap:10px;color:inherit;text-decoration:none}
+.evlogo{display:inline-grid;flex:none}
+.evlogo img{grid-area:1/1;width:auto;max-width:none;display:block}
+.nav-lg img{height:30px}.foot-lg img{height:26px}
+.evlogo .lg-l{opacity:0}
+.lightmode .evlogo .lg-d{opacity:0}.lightmode .evlogo .lg-l{opacity:1}
+.brand:hover .evlogo{transform:translateY(-1px)}.evlogo{transition:transform .25s}
+@media(max-width:700px){.nav-lg img{height:24px}.brand{gap:7px}}
+</style><link rel="stylesheet" href="assets/home.css"><script defer src="assets/js/home.js"></script><nav><a class="brand" href="index.html" aria-label="Evopix home"><span class="evlogo nav-lg" aria-hidden="true"><img class="lg-d" src="assets/home-680a66e1c342.png" alt=""><img class="lg-l" src="assets/home-9910afa1a30e.png" alt=""></span><strong>evopix.</strong></a><div><button class="theme-switch" id="themeSwitch" aria-pressed="false">Light mode</button><a href="#layers">Layers</a><a href="#experience">Experience</a><a href="#features">Features</a><a href="guide.html">Guide</a><a class="cta" href="https://play.google.com/store/apps/details?id=com.evopix.photoeditor" target="_blank" rel="noopener noreferrer">Get Evopix ↗</a></div></nav><main><section class="hero"><div class="eyebrow reveal">Photo editor · Android 10+</div><h1 class="reveal">Edit. Grade.<br><em>Create.</em></h1><p>Build compositions with layers and masks, select subjects with a tap and edit privately on Android.</p><div class="actions"><a class="cta" href="https://play.google.com/store/apps/details?id=com.evopix.photoeditor" target="_blank" rel="noopener noreferrer">Get it on Google Play ↗</a></div><div class="scene" id="scene"><div class="tablet" id="tablet"><img src="assets/home-d90ada84812d.webp" alt="Actual Evopix dark editor"><span class="float">Evopix editor</span></div></div><div class="eyebrow">Scroll to explore ↓</div></section><div class="strip"><span>Pen &amp; Curve</span><span>Unlimited layers</span><span>On-device AI</span><span>Layered PSD export · Pro</span></div><section id="layers" class="printlab" aria-labelledby="printTitle">
+<div class="printstage"><div id="labstack" class="printstack" role="img" aria-label="Alpine poster with a mountain photograph, sunset colour, sun and typography">
+<div class="labplane photo"><img loading="lazy" src="library/nature/misty-peaks.jpg" alt=""></div>
+<div class="labplane tint"></div><div class="labplane sun"></div>
+<div class="labplane lettering"><span>FIELD NOTES &nbsp; / &nbsp; 01</span><strong>Alpine</strong><span>THE MOUNTAIN SERIES &nbsp; + &nbsp; EVOPIX</span></div>
+</div></div>
+<div class="printcopy"><div class="eyebrow">Interactive poster</div><h2 id="printTitle">One photo.<br><em>Four layers.</em></h2>
+<p>Drag to separate the layers. Tap a layer to hide it or bring it back.</p>
+<div class="depthlabels"><label for="depth">Layer depth</label><output for="depth" id="labstatus">0%</output></div>
+<input type="range" id="depth" min="0" max="100" value="0">
+<div class="switches"><button data-toggle="0" aria-pressed="true"><i aria-hidden="true"></i>Photo</button><button data-toggle="1" aria-pressed="true"><i aria-hidden="true"></i>Colour</button><button data-toggle="2" aria-pressed="true"><i aria-hidden="true"></i>Sun</button><button data-toggle="3" aria-pressed="true"><i aria-hidden="true"></i>Type</button></div></div></section><section class="story" id="experience"><div class="sticky"><div class="storycopy" id="copy"><div class="eyebrow" id="num">01 / 04 — WORKSPACE</div><h2 id="headline">Your studio.<br>Anywhere.</h2><p id="desc">Search and sort saved projects. Reopen a design with every layer in place.</p><div class="progress"><i id="bar"></i></div></div><div class="screen"><img id="storyimg" src="assets/home-076ffac512d2.webp" alt="Evopix project dashboard"></div></div></section><section class="section"><div class="eyebrow">Made with Evopix</div><h2>From idea to <em>artwork.</em></h2><p>Explore real screenshots from the app. Select any image to inspect it in full size.</p><div class="gallery"><button class="tile" data-i="0"><img loading="lazy" src="assets/home-86653b1e4764.webp" alt="Typography & poster design"><span>Typography & poster design ↗</span></button><button class="tile" data-i="1"><img loading="lazy" src="assets/home-04fef4a5a8c8.webp" alt="Editorial layouts"><span>Editorial layouts ↗</span></button><button class="tile" data-i="2"><img loading="lazy" src="assets/home-dc09ffa3b3f2.webp" alt="Bold graphic design"><span>Bold graphic design ↗</span></button><button class="tile" data-i="3"><img loading="lazy" src="assets/home-076ffac512d2.webp" alt="Project dashboard"><span>Project dashboard ↗</span></button><button class="tile" data-i="4"><img loading="lazy" src="assets/home-4dae2bb334f8.webp" alt="Flexible import options"><span>Flexible import options ↗</span></button><button class="tile" data-i="5"><img loading="lazy" src="assets/home-d90ada84812d.webp" alt="Dark editing workspace"><span>Dark editing workspace ↗</span></button><button class="tile" data-i="6"><img loading="lazy" src="assets/home-b668ee8f238b.webp" alt="Precision colour adjustments"><span>Precision colour adjustments ↗</span></button></div></section><section class="section" id="features"><div class="eyebrow">Evopix for Android</div><h2>Desktop tools.<br><em>Touch control.</em></h2>
+<p>Trace a cut-out, grade a photo or build a layered poster on your phone or tablet.</p>
+<div class="categories" role="group" aria-label="Filter features" hidden><button type="button" data-group="All" aria-pressed="true">All tools</button><button type="button" data-group="Edit" aria-pressed="false">Editing</button><button type="button" data-group="AI" aria-pressed="false">On-device AI</button><button type="button" data-group="Design" aria-pressed="false">Design</button><button type="button" data-group="Export" aria-pressed="false">Export</button></div><div class="features"><article data-kind="Edit"><div class="toolicon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7 12 2 22 7 12 12Z M2 12l10 5 10-5M2 17l10 5 10-5"/></svg></div><h3>Unlimited layers</h3><p>Blend photos, adjust opacity and use masks to hide details. Lock, reorder, duplicate or merge layers as you work.</p></article>
+<article data-kind="AI"><div class="toolicon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18l12-12 3 3-12 12zM12 9l3 3M5 3v6M2 6h6M19 14v6M16 17h6"/></svg><b>Pro</b></div><h3>Object wand</h3><p>Tap a car to select it, or use Select by kind to pick every person in a scene at once.</p></article>
+<article data-kind="Export"><div class="toolicon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h9l5 5v13H5zM14 3v6h5M8 13h8M8 17h6"/></svg><b>Pro</b></div><h3>Layered PSD export</h3><p>Start on your phone and finish in Photoshop on a PC. Every layer stays separate in the PSD.</p></article>
+<article data-kind="AI"><div class="toolicon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3Q10 12 2 13Q10 14 10 22Q11 14 19 13Q11 12 10 3ZM19 2v6M16 5h6"/></svg><b>Pro</b></div><h3>Generative fill</h3><p>Mark the area you want to replace. Evopix fills it on your device, even offline after the model download.</p></article>
+<article data-kind="AI"><div class="toolicon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14 14 3l7 7-10 11H9zM8 9l7 7M11 21h11"/></svg></div><h3>Eraser & background removal</h3><p>Cut out a subject or mark a distraction with Brush, Lasso, Pen or Curve. AI Eraser rebuilds the area behind it.</p></article>
+<article data-kind="Edit"><div class="toolicon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l16 5 2 7-6 6-7-2zM3 3l8 8M13 11a2 2 0 1 1-4 0 2 2 0 1 1 4 0M15 21l6-6"/></svg></div><h3>Precise selections</h3><p>Trace edges with Pen or Curve and save paths for later. Add, subtract, intersect or invert selections.</p></article>
+<article data-kind="Edit"><div class="toolicon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18M4 18C14 18 9 5 21 5M10 12h4"/></svg></div><h3>Colour grading</h3><p>Set exposure and contrast, shape shadows with curves and levels, then fine-tune colour balance.</p></article>
+<article data-kind="Design"><div class="toolicon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10 12 3l7 7zM5 14l7 7 7-7zM2 12h20"/></svg></div><h3>Shadows & reflections</h3><p>Preview Drop, Cast, Long, Contact, Glow, Inner and Reflection effects as you position a subject.</p></article>
+<article data-kind="Design"><div class="toolicon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 19 3q3-1 2 2L11 17M9 14Q5 13 4 18l-2 3q10 1 9-4z"/></svg></div><h3>Brushes & type</h3><p>Paint, erase or blur on individual layers. Adjust brush hardness, size, opacity and colour, or import your own fonts.</p></article>
+<article data-kind="Design"><div class="toolicon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h4v4M14 20h2"/></svg></div><h3>Graphics & codes</h3><p>Add skies, flares, arrows and shapes from the offline library. Create a QR code or barcode as its own layer.</p></article>
+<article data-kind="Edit"><div class="toolicon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4q9 4 18 0v16q-9-4-18 0zM12 6v12M3 12h18"/></svg></div><h3>Advanced tools</h3><p>Replace a sky, add a stroke outline or reshape a subject with Liquify and 3D Warp. Upscale or auto-enhance the result.</p></article>
+<article data-kind="Export"><div class="toolicon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M3 15v6h18v-6"/></svg></div><h3>Print & digital files</h3><p>Export PNG, JPG, WebP, PDF, TIFF or BMP. Choose PNG for transparent graphics and PDF for print.</p></article>
+</div><div class="worknote"><h3>From phone to desktop</h3><p>Search and sort saved projects, then pick up where you left off. Pinch to zoom or use a mouse wheel and keyboard shortcuts on tablets and Chromebooks. A separate Windows app brings the same layout to PC.</p><a href="guide.html">Explore the editing guide →</a></div><p class="plans">Start with the free editing tools. Pro unlocks Object wand, Generative fill and layered PSD export. AI tools have no per-use fees.</p></section><section class="privacy"><div class="eyebrow" style="color:#35401b">Privacy by design</div><h2>Your photos.<br>Your device.</h2><p>Evopix processes photos on your device. Larger AI models need a one-time download. After that, you can edit offline without uploading your photos.</p></section><section class="section endcta" style="text-align:center"><h2>Make something <em>yours.</em></h2><p>Independently developed by Arjun Mankar in Maharashtra, India.</p><br><div class="endbtns"><a class="cta" href="https://play.google.com/store/apps/details?id=com.evopix.photoeditor" target="_blank" rel="noopener noreferrer">Get it on Google Play ↗</a><a class="ghost" href="https://github.com/arjunmankarpatil/evopix1/releases/download/v1.0/evopix.apk">Download APK →</a></div></section></main><footer class="sitefoot">
+<div class="fbrand"><a class="brand" href="index.html" aria-label="Evopix home"><span class="evlogo foot-lg" aria-hidden="true"><img class="lg-d" src="assets/home-680a66e1c342.png" alt=""><img class="lg-l" src="assets/home-9910afa1a30e.png" alt=""></span><strong>Evopix</strong></a><p>A full photo editor for Android – layers, selections and on-device AI, made for creators.</p><a class="fmail" href="mailto:evopixsupport@gmail.com">evopixsupport@gmail.com</a></div>
+<div class="fcol" aria-label="Product"><h4>Product</h4><a href="index.html#features">Features</a><a href="https://play.google.com/store/apps/details?id=com.evopix.photoeditor" target="_blank" rel="noopener noreferrer">Get it on Google Play</a><a href="https://github.com/arjunmankarpatil/evopix1/releases/download/v1.0/evopix.apk" rel="noopener">Download APK</a></div>
+<div class="fcol" aria-label="Help"><h4>Help</h4><a href="guide.html">User guide</a><a href="install.html#install">Install help</a><a href="install.html#faq">FAQ</a><a href="contact.html">Contact us</a><a href="https://wa.me/919225228906" target="_blank" rel="noopener noreferrer">WhatsApp support<br><span style="white-space:nowrap">+91 9225228906</span></a></div>
+<div class="fcol" aria-label="Legal"><h4>Legal</h4><a href="privacy.html">Privacy policy</a><a href="mailto:evopixsupport@gmail.com?subject=Evopix%20support">Email support</a></div>
+<div class="fbase"><span>© 2026 Evopix · Made in India</span><span><a href="privacy.html">Privacy</a> · <a href="contact.html">Contact</a></span></div>
+</footer><dialog id="modal"><button id="close">Close ×</button><img id="large" alt="Full-size app screenshot"></dialog><style>@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}</style><script>
+const images=["assets/home-86653b1e4764.webp", "assets/home-04fef4a5a8c8.webp", "assets/home-dc09ffa3b3f2.webp", "assets/home-076ffac512d2.webp", "assets/home-4dae2bb334f8.webp", "assets/home-d90ada84812d.webp", "assets/home-b668ee8f238b.webp"];const slides=[[3,'WORKSPACE','Your studio.<br>Anywhere.','Search and sort saved projects. Reopen a design with every layer in place.'],[4,'IMPORT','Start with<br>anything.','Open PSD, RAW / DNG, PDF or a blank canvas.'],[5,'LAYERS','Think in<br>layers.','A desktop-style workspace with editable layers, tools and precise selections.'],[6,'COLOUR','Make colour<br>your own.','Fine-tune brightness, contrast, saturation and more with precise controls.']];let active=0;const story=document.querySelector('.story'),pic=document.querySelector('#storyimg');function update(){let pin=story.querySelector('.sticky'),top=parseFloat(getComputedStyle(pin).top),r=story.getBoundingClientRect(),f=Math.max(0,Math.min(.999,(top-r.top)/(story.offsetHeight-pin.offsetHeight))),i=Math.floor(f*4);if(i!==active){active=i;let s=slides[i];pic.style.opacity=0;document.querySelector('#copy').style.opacity=0;setTimeout(()=>{if(active!==i)return;pic.src=images[s[0]];pic.alt='Evopix '+s[1].toLowerCase()+' screenshot';document.querySelector('#num').textContent='0'+(i+1)+' / 04 — '+s[1];document.querySelector('#headline').innerHTML=s[2];document.querySelector('#desc').textContent=s[3];pic.style.opacity=1;document.querySelector('#copy').style.opacity=1},180);document.querySelector('#bar').style.width=(i+1)*25+'%'}}addEventListener('resize',update);
+const preload=slides.map(([i])=>{const img=new Image();img.src=images[i];return img});
+let pending=false;addEventListener('scroll',()=>{if(!pending){pending=true;requestAnimationFrame(()=>{update();pending=false})}},{passive:true});update();const scene=document.querySelector('#scene'),tablet=document.querySelector('#tablet');const modal=document.querySelector('#modal');document.querySelectorAll('.tile').forEach(b=>b.onclick=()=>{document.querySelector('#large').src=images[+b.dataset.i];modal.showModal()});document.querySelector('#close').onclick=()=>modal.close();modal.onclick=e=>{if(e.target===modal)modal.close()};</script><script>(()=>{const lab=document.querySelector('.motionlab'),stack=document.querySelector('#labstack'),planes=[...document.querySelectorAll('.labplane')],reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;document.querySelectorAll('[data-toggle]').forEach(b=>b.onclick=()=>{let on=b.getAttribute('aria-pressed')==='true';b.setAttribute('aria-pressed',String(!on));planes[+b.dataset.toggle].style.opacity=on?0:1});document.querySelector('#themeSwitch').onclick=e=>{let on=document.body.classList.toggle('lightmode');e.target.textContent=on?'Dark mode':'Light mode';e.target.setAttribute('aria-pressed',String(on))};if(!reduce&&'IntersectionObserver'in window){document.body.classList.add('motion-ready');let io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.tile,.features article').forEach((el,i)=>{el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)})}})();</script></html>

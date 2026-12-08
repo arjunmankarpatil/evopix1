@@ -1,0 +1,36 @@
+:root{--paper:#f5f9f8;--line:#d4e3df;--teal:#00766d;--ease:cubic-bezier(.2,.8,.2,1)}
+body:has(.site-header){background:radial-gradient(ellipse 60% 530px at 86% 0,#ccefe7,transparent),linear-gradient(#f9fcfb,var(--paper) 780px)}
+.site-header{background:rgb(249 252 251/.89);backdrop-filter:blur(18px)}
+.site-header.is-scrolled{box-shadow:0 5px 28px #1238300a}
+.hero h1,.page-head h1,.lost h1{color:#102625}
+.stage,.cta-box,.aside-box,.install-card,.shelf-box{box-shadow:0 18px 44px -24px #063b3950}
+.stage{border-radius:24px}
+.stage-view{background:radial-gradient(ellipse at var(--x,50%) var(--y,46%),#23605f99,transparent 62%),radial-gradient(#b6fff624 1px,transparent 1.2px) 0 0/21px 21px,#12232b}
+.btn-primary{background:linear-gradient(115deg,#087870,#055953);color:white;box-shadow:0 6px 16px #00645b24}
+.toc a[aria-current=location]{color:var(--teal);font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.read-progress{position:fixed;inset:0 0 auto;height:3px;background:linear-gradient(90deg,#00736a,#45d7b6);transform-origin:left;z-index:1000;pointer-events:none}
+body:has(.app){--bg:#ecf4f2;--teal:#087870;--teal2:#0a9185;--tint:#ceefe8;--line:#d0dfdc;--stage:#cbdad8}
+.app .card{box-shadow:0 3px 14px #163b3610}
+@keyframes arrive{from{opacity:0;translate:0 22px}}
+@keyframes slide{from{opacity:0;translate:-18px 0}}
+@media(prefers-reduced-motion:no-preference){
+ @view-transition{navigation:auto}
+ ::view-transition-old(root){animation-duration:.19s}
+ ::view-transition-new(root){animation:slide .38s var(--ease) both}
+ .hero-top>*,.page-head .wrap,.lost,.app .top,.app .bot,.stage{animation:arrive .7s var(--ease) backwards}
+ .hero-top>:last-child{animation-delay:.08s}
+ .stage{animation-delay:.15s}
+ .app .pnl.show,.nav-links.is-open,.faq details[open]>:not(summary){animation:slide .32s var(--ease)}
+ .stack{transform:rotateY(var(--yaw,0deg)) rotateX(calc(56deg + var(--pitch,0deg))) rotateZ(-36deg) translateZ(-60px);transition:transform .48s var(--ease)}
+ .btn,.shelf-box,.install-card,.aside-box,.index-row,.toc a,.chips>*,.app :is(.ibt,.tbtn,.bt),.layer-list button,.nav-links a{transition:translate .3s var(--ease),transform .36s var(--ease),background-color .24s,color .2s,box-shadow .3s}
+ @media(hover:hover) and (pointer:fine){
+ .btn:hover,.chips>*:hover,.app :is(.ibt,.tbtn,.bt):hover,.nav-links a:hover{translate:0 -2px}
+ .btn-primary:hover{box-shadow:0 10px 24px #00645b40}
+ .shelf-box:hover,.install-card:hover,.aside-box:hover{transform:perspective(1000px) rotateX(var(--pitch,0deg)) rotateY(var(--yaw,0deg)) translateY(-4px);box-shadow:0 26px 52px -24px #063b3966}
+ .index-row:hover{background:#008a7909;box-shadow:inset 3px 0 var(--teal)}
+ .index-row:hover h3,.toc a:hover{translate:6px 0;color:var(--teal)}
+ .index-row h3{transition:translate .3s var(--ease),color .3s}
+ .layer-list button:hover{translate:-4px 0}
+ }
+}
+@media(prefers-reduced-motion:reduce){.stack,.plane,.app *{transition:none!important;animation:none!important}}

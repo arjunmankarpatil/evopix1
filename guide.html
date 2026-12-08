@@ -18,30 +18,32 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css">
-</head>
+<link rel="stylesheet" href="assets/css/motion.css">
+<script defer src="assets/js/motion.js"></script>
+<script src="assets/js/night.js"></script><link rel="stylesheet" href="assets/css/night.css"></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <nav class="nav wrap" aria-label="Main">
-    <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="" width="30" height="30">Evopix</a>
+    <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="" width="30" height="30">evopix.</a>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span></span></button>
-    <ul class="nav-links" id="nav-links">
+    <ul class="nav-links" id="nav-links"><li><button class="mode-switch" type="button">Light mode</button></li>
       <li><a href="index.html#features">Features</a></li>
       <li><a href="guide.html" aria-current="page">User guide</a></li>
-      <li><a href="try.html">Try the app</a></li>
-      <li><a href="index.html#faq">FAQ</a></li>
+      
+      <li><a href="install.html#faq">FAQ</a></li>
       <li><a href="contact.html">Contact</a></li>
       <li><a href="privacy.html">Privacy</a></li>
-      <li class="nav-cta"><a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.evopix.photoeditor"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.6 2.3c-.4.3-.6.8-.6 1.4v16.6c0 .6.2 1.1.6 1.4l9.2-9.7-9.2-9.7Zm10.5 8.4 2.7-2.8L6.6 1.6c-.3-.2-.7-.2-1-.1l9.5 9.2Zm0 2.6-9.5 9.2c.3.1.7.1 1-.1l11.2-6.3-2.7-2.8Zm4.2-4.6-3 1.7 2.9 3 3-1.7c.9-.5.9-1.9 0-2.4l-2.9-.6Z"/></svg>Get it on Google Play</a></li>
+      <li class="nav-cta"><a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.evopix.photoeditor" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.6 2.3c-.4.3-.6.8-.6 1.4v16.6c0 .6.2 1.1.6 1.4l9.2-9.7-9.2-9.7Zm10.5 8.4 2.7-2.8L6.6 1.6c-.3-.2-.7-.2-1-.1l9.5 9.2Zm0 2.6-9.5 9.2c.3.1.7.1 1-.1l11.2-6.3-2.7-2.8Zm4.2-4.6-3 1.7 2.9 3 3-1.7c.9-.5.9-1.9 0-2.4l-2.9-.6Z"/></svg>Get it on Google Play</a></li>
     </ul>
   </nav>
 </header>
 <main id="main">
 <header class="page-head">
   <div class="wrap">
-    <h1>Evopix user guide</h1>
+    <h1>Evopix user <em>guide</em></h1>
     <p>Everything from your first edit to the settings most people never open. The same guide is built into the app, so it works offline too.</p>
-    <div class="page-meta"><span>For <b>Evopix 2.5</b></span><span>Android 10 and newer</span></div>
+    <div class="page-meta"><span>For <b>Evopix for Android</b></span><span>Android 10 and newer</span></div>
   </div>
 </header>
 
@@ -91,6 +93,7 @@
 
     <section id="home">
       <h2><span class="n">2</span>The Home screen</h2>
+      <p>Search or sort the project list to find an earlier design. Reopen it to continue with its layers intact.</p>
       <p>The side menu has Home, Templates and Settings. At the top right, the folder icon opens a .zip project and the gear opens Settings.</p>
       <h3>Five ways to start</h3>
       <ul>
@@ -106,7 +109,7 @@
 
     <section id="templates">
       <h2><span class="n">3</span>Templates</h2>
-      <p>There are 28 templates in five groups: Social, Poster, Cards, Photo and Brand. Each one opens as a new project.</p>
+      <p>If you choose a template, it opens as a new project. You can also start with a blank canvas or a photo.</p>
       <ul>
         <li>Change the words with <span class="m">Layers › Edit text</span>.</li>
         <li>Add your own photo with <span class="m">Import › Gallery</span>.</li>
@@ -128,6 +131,7 @@
 
     <section id="zoom">
       <h2><span class="n">5</span>Zoom, move and undo</h2>
+      <p>Pinch or use the mouse wheel to zoom. Keyboard shortcuts work with a connected keyboard, including on Chromebooks. Switch between portrait and landscape as needed. Undo and redo let you revisit edits.</p>
       <ul>
         <li>Pinch to zoom. Drag with two fingers to pan at any time.</li>
         <li>Turn on Pan in the bottom bar to move the view with one finger.</li>
@@ -139,6 +143,7 @@
 
     <section id="layers">
       <h2><span class="n">6</span>Layers</h2>
+      <p>Add unlimited layers. Use a mask to hide part of a layer, lock it to avoid accidental changes or duplicate it before experimenting.</p>
       <p>Every photo, text item and shape sits on its own layer. Tap a preview in the right column to make that layer active.</p>
       <p>From Layer tools you can add an empty layer, import an image, select a layer's pixels, edit text, rename, duplicate, delete, merge down, move up or down, lock, show or hide, and set opacity and blend mode.</p>
       <p>Blend modes: Normal, Multiply, Screen, Overlay, Darken, Lighten and Add.</p>
@@ -147,8 +152,9 @@
 
     <section id="select">
       <h2><span class="n">7</span>Selections and the Magic Wand</h2>
-      <p>Selection tools: Box, Lasso, Curve lasso, Magic wand and Snap.</p>
-      <h3>Using the wand</h3>
+      <p><strong>Object wand (Pro).</strong> Tap a subject to select it. Select by kind can pick all people, vehicles, animals, plants or buildings, as well as sky, water or ground.</p>
+      <p>Use Box or Lasso for quick selections. Trace precise outlines with Pen or Curve, then save and reload the paths. Use New, Add, Subtract, Intersect or Invert to refine the selection.</p>
+      <h3>Using the colour-based Magic Wand</h3>
       <ol>
         <li>Tap the colour you want to select.</li>
         <li>Without lifting, drag left or right to lower or raise the tolerance.</li>
@@ -160,6 +166,7 @@
 
     <section id="paint">
       <h2><span class="n">8</span>Painting and retouching</h2>
+      <p><strong>On-device AI.</strong> Use Background remover to isolate a subject. Mark distractions with Brush, Lasso, Pen or Curve for AI Eraser to reconstruct the background. Generative fill (Pro) replaces a marked area. Download larger models once before working offline. Very large photos are processed in sections. Photos stay on your device and there are no per-use fees.</p>
       <ul>
         <li><strong>Brush</strong> has colour, softness, Edge Aware and Stylus pressure.</li>
         <li><strong>Eraser</strong> only affects the active layer.</li>
@@ -180,6 +187,7 @@
 
     <section id="shapes">
       <h2><span class="n">10</span>Shapes</h2>
+      <p>Generate a QR code or barcode as its own layer. Resize and position it on a label, poster or card.</p>
       <p>Rectangle, Square, Rounded, Circle, Oval, Triangle, Line, Arrow, Star, Polygon and Heart.</p>
       <p>Choose Fill, Outline or Fill + outline, then set line width, corner radius, star points or polygon sides.</p>
     </section>
@@ -196,6 +204,7 @@
 
     <section id="effects">
       <h2><span class="n">12</span>Filters, effects, blur and sky replacement</h2>
+      <p>Preview Drop, Cast, Long, Contact, Glow, Inner and Reflection effects live. The Advanced panel also includes Sky replacement, Stroke, Liquify, 3D Warp, Upscale and Auto enhance.</p>
       <ul>
         <li><strong>Sky replacement:</strong> ten skies, from Blue day to Pastel.</li>
         <li><strong>Colour filters:</strong> Invert, Black &amp; White, Sepia, Warm, Cool, Vintage, High contrast, Fade.</li>
@@ -222,12 +231,12 @@
 
     <section id="export">
       <h2><span class="n">15</span>Saving and exporting</h2>
-      <p>Tap the Export icon, or use the <span class="m">⋮</span> menu. Choose the format, quality and size (with Keep proportions), then Save. Evopix exports PNG, JPG, WebP, PSD, PDF and TIFF.</p>
+      <p>Tap the Export icon, or use the <span class="m">⋮</span> menu. Choose the format, quality and size (with Keep proportions), then Save. Choose PNG, JPG, WebP, PDF, TIFF or BMP. Pro also supports layered PSD export.</p>
       <ul>
         <li><strong>PNG</strong> keeps transparency.</li>
         <li><strong>JPG</strong> suits photos. 85–92% quality is a good balance.</li>
         <li><strong>WebP</strong> gives smaller files for the web.</li>
-        <li><strong>PSD</strong> keeps layers for editing on a computer.</li>
+        <li><strong>PSD (Pro)</strong> keeps every layer editable when you open the file in Photoshop on a computer.</li>
         <li><strong>PDF</strong> and <strong>TIFF</strong> suit printing.</li>
       </ul>
       <p>To back up a project with its layers, use <span class="m">⋮ › Save copy as .zip</span>. Reopen it from the folder icon on Home, or <span class="m">⋮ › Open .zip project</span>.</p>
@@ -263,6 +272,7 @@
 
     <section id="qa">
       <h2><span class="n">18</span>Questions and answers</h2>
+      <p>The free plan covers basic editing. Pro unlocks Object wand, Generative fill and layered PSD export. Evopix also has a separate Windows application with a similar workspace.</p>
       <h3>Can I use it in portrait?</h3>
       <p>Yes. Turn on <span class="m">Settings › Appearance › Auto-rotate</span>.</p>
       <h3>The gallery inside the app is empty.</h3>
@@ -292,25 +302,26 @@
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="" width="30" height="30">Evopix</a>
+        <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="" width="30" height="30">evopix.</a>
         <p>An offline photo editor for Android. Made independently in Maharashtra, India.</p>
       </div>
       <div>
         <h4>App</h4>
         <ul>
           <li><a href="index.html#features">Features</a></li>
-          <li><a href="try.html">Try in your browser</a></li>
-          <li><a href="https://play.google.com/store/apps/details?id=com.evopix.photoeditor">Google Play</a></li>
+          
+          <li><a href="https://play.google.com/store/apps/details?id=com.evopix.photoeditor" target="_blank" rel="noopener noreferrer">Google Play</a></li>
           <li><a href="https://github.com/arjunmankarpatil/evopix1/releases/download/v1.0/evopix.apk">Download APK</a></li>
         </ul>
       </div>
       <div>
         <h4>Help</h4>
         <ul>
+          <li><a href="https://wa.me/919225228906" target="_blank" rel="noopener noreferrer">WhatsApp support<br><span style="white-space:nowrap">+91 9225228906</span></a></li>
           <li><a href="guide.html">User guide</a></li>
-          <li><a href="index.html#faq">FAQ</a></li>
+          <li><a href="install.html#faq">FAQ</a></li>
           <li><a href="contact.html">Contact us</a></li>
-          <li><a href="index.html#install">Install help</a></li>
+          <li><a href="install.html#install">Install help</a></li>
         </ul>
       </div>
       <div>

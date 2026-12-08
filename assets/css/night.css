@@ -1,0 +1,31 @@
+:root{--display:system-ui,sans-serif;--body:system-ui,sans-serif;--paper:#f6f7ff;--paper-2:#e7ebfc;--teal:#4258a3;--teal-ink:#334890;--glow:#dce3ff}
+:root:not(.light){--paper:#0b0d12;--paper-2:#191e2e;--white:#151924;--ink:#f4f4ef;--slate:#b1b8ca;--line:#2a3040;--teal:#aab9ff;--teal-ink:#cad3ff;--glow:#1c2236;color-scheme:dark}
+body:has(.site-header){background:radial-gradient(ellipse 65% 510px at 50% 360px,var(--glow),transparent),var(--paper);color:var(--ink)}
+.site-header,.site-header.is-scrolled,.nav-links.is-open{background:color-mix(in srgb,var(--paper) 95%,transparent);border-color:var(--line)}
+.site-header .brand,.site-footer .brand{letter-spacing:-.065em;font-weight:800;font-size:25px}
+.brand img{filter:grayscale(1)}
+html:not(.light) .brand img{filter:grayscale(1) brightness(1.8)}
+.page-head,.lost{text-align:center}
+.page-head .wrap>*{margin-inline:auto}
+.page-head h1,.lost h1,.hero h1{color:var(--ink);font-weight:800;letter-spacing:-.075em;font-size:clamp(48px,8vw,116px);line-height:1.04}
+.page-head h1 em,.lost h1 em{color:var(--teal);font:italic 1.06em Georgia,serif;letter-spacing:-.07em}
+.page-meta{color:var(--teal);font:12px monospace;letter-spacing:.12em;text-transform:uppercase}
+.nav-links .btn-primary,.btn.btn-primary{background:#e9edff;color:#171d35;border-radius:99px;box-shadow:none}
+.nav-links .btn-primary:hover,.btn.btn-primary:hover{background:#aab9ff;color:#11162a}
+.mode-switch{background:var(--paper-2);color:var(--ink);border:1px solid var(--line);padding:9px 12px;font:500 14px system-ui;border-radius:8px;cursor:pointer}
+.mode-switch:hover{border-color:var(--teal)}
+.prose :is(p,li),.topics p,.index-row p,.steps li,.faq details p,.install-card p,.aside-box p,.foot-base,.site-footer a{color:var(--slate)}
+.read-progress{background:linear-gradient(90deg,#778aff,#d7ddff)}
+body:has(.app){--teal:#5268bc;--teal2:#647bd7;--tint:#dae2ff;--bg:#ebeffb;--stage:#cbd1e6;--line:#c7cee3}
+html:not(.light) body:has(.app){--bg:#0b0d12;--card:#191e2b;--ink:#f4f4ef;--mut:#b4bdd4;--line:#343b52;--btn:#282f42;--btn2:#39425d;--teal:#8297ed;--teal2:#aab9ff;--tint:#394671;--stage:#101420}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Compact header wordmark */
+.site-header .brand { gap:8px; flex-shrink:0 }
+.site-header .brand { font:600 19px/1.2 "Segoe UI",system-ui,sans-serif; letter-spacing:-.025em }
+.site-header .brand img { width:22px; height:22px; object-fit:contain }
+@media(max-width:700px){
+ .site-header .brand { gap:6px }
+ .site-header .brand { font-size:17px }
+ .site-header .brand img { width:19px; height:19px }
+}
