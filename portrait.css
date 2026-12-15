@@ -1,0 +1,68 @@
+@media (orientation:portrait) and (max-width:1100px) {
+  /* The guide's intro card shares its class with the homepage. */
+  .hero .intro{display:flex;flex-direction:column;align-items:center;text-align:center;gap:0;padding:clamp(26px,5vw,52px) 0 20px;border:0;border-radius:0;overflow:visible;background:none;color:inherit}
+  .hero .pitch{width:100%;min-width:0}
+  .hero .intro img{width:100%;height:100%;margin:0;transform:none;box-shadow:none}
+  .hero .intro .stack img{width:76%;height:auto;border-radius:0}
+  .hero .label,.hero .pitch p{margin-inline:auto}
+  .hero h1{font-size:clamp(30px,10.25vw,74px);line-height:1.06;margin:16px 0 22px}
+  .hero h1 br:first-of-type{display:none}
+  .hero .pitch p{font-size:clamp(1rem,2.5vw,1.22rem);width:98%;max-width:29em;line-height:1.5}
+  .hero .actions{justify-content:center;margin:20px auto 0;gap:10px;flex-wrap:wrap}
+  .hero .showcase{width:min(96%,740px);margin:clamp(44px,9vw,78px) auto 0;flex:none}
+  .hero .device{transform:rotate(-4deg)}
+  .hero .showcase .controls{position:relative;top:auto;margin:clamp(25px,5vw,44px) auto 0;gap:12px}
+  .showcase .controls>button,.bar .mobile{width:44px;height:44px}
+  #dots button{height:44px;padding-inline:clamp(5px,1.65vw,10px)}
+  .hero .waves{top:45%;height:55%}
+  .hero{background:radial-gradient(ellipse 80% 36% at 50% 77%,#d3bfff,transparent),#f8f6ff}
+  .brand img{height:auto}
+  .foot-links :is(a,button){min-height:44px;overflow-wrap:anywhere}
+  .foot>*{min-width:0}
+  .options,.installbox{justify-content:center}
+  .installbox{text-align:center;flex-direction:column}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .foot{grid-template-columns:1fr 1fr}
+  .foot-contact{grid-column:2;grid-row:1}
+  .about{grid-template-columns:1fr;gap:18px}
+  .card div{padding:18px}
+  .pages{min-height:0}
+  @media (max-width:660px){
+    .cards{grid-template-columns:1fr}
+    .foot-contact{grid-column:1/-1;grid-row:auto}
+    .bar{height:66px}
+    .bar .install{height:44px;padding-inline:14px}
+    .hero .actions .button{padding-inline:12px;min-height:48px}
+    .options,.options .button{width:100%}
+    .hero .intro .stack img{margin:0}
+    .hero .intro #screen{border-radius:inherit}
+  }
+  @media (max-width:370px){
+    .bar .brand{font-size:1.2rem}
+    .bar .install{padding-inline:11px}
+    .hero .actions .button{padding-inline:9px;gap:5px;font-size:.75rem}
+    .hero .actions{gap:6px}
+    .hero .label{font-size:.72rem}
+    .showcase .controls{gap:6px}
+  }
+}
+.tile.stack img{width:76%;height:auto;box-shadow:none;border-radius:0}
+
+/* Cap the space between header groups, even on very wide screens. */
+@media (min-width:851px) {
+  header .bar{height:70px;justify-content:center;column-gap:clamp(28px,7.5vw,104px)}
+  header nav{gap:clamp(24px,3.4vw,54px)}
+  header nav :is(a,button){display:flex;align-items:center;min-height:44px}
+  header .install{height:44px}
+}
+@media (orientation:portrait) and (min-width:740px) and (max-width:850px) {
+  header .bar{width:95%;justify-content:space-evenly;gap:14px}
+  header .bar .install{margin:0;height:44px}
+  header .bar .mobile{display:none}
+  header .bar nav,header .bar nav.open{display:flex;position:static;flex-direction:row;gap:18px;padding:0;box-shadow:none;font-size:.9rem;align-items:center}
+  header nav :is(a,button){min-height:44px;display:flex;align-items:center}
+}
+@media (orientation:portrait) and (max-width:739px) {
+  header nav.open{gap:3px;padding-block:10px 14px}
+  header nav :is(a,button){min-height:44px;display:flex;align-items:center;width:100%}
+}

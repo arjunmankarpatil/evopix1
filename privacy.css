@@ -1,0 +1,33 @@
+.policy-head{position:relative;overflow:hidden;background:radial-gradient(ellipse 48% 105% at 82% 66%,#dfd1ff,transparent),linear-gradient(115deg,#fdfcff,#eee8ff);border-block-end:1px solid #ede8fb}
+.policy-wrap{position:relative;width:min(89%,1040px);margin:auto}
+.policy-head .policy-wrap{padding:42px 0 52px}
+.policy-head h1{font-size:clamp(2.6rem,6vw,4.6rem);margin:20px 0 16px}
+.policy-head em{font-style:normal;color:var(--p)}
+.policy-head p{font-size:1.1rem;max-width:32em}
+.home-link{font-weight:700;color:#6031ce;display:inline-flex;align-items:center;gap:6px;font-size:.95rem}
+.home-link:hover{text-decoration:underline}
+.policy-body{display:grid;grid-template-columns:26% minmax(0,1fr);gap:6%;padding:55px 0 75px}
+.policy-body aside{position:sticky;top:30px;align-self:start}
+.policy-body aside a{display:block;padding:11px 0;color:#514c64;line-height:1.5;font-size:.97rem;font-weight:600}
+.policy-body aside a:hover{color:var(--p)}
+.policy-body section+section{margin-top:28px;border-top:1px solid #eae6f4;padding-top:28px}
+.policy-body h2{display:flex;gap:13px;align-items:center;line-height:1.25;font-size:clamp(1.28rem,2vw,1.65rem);letter-spacing:-.04em;margin-bottom:12px}
+.policy-body h2 span{display:grid;place-items:center;color:var(--p);width:40px;height:40px;flex:none;border-radius:12px;color:var(--p);background:#f2edff;font-size:16px}
+.policy-body p{font-size:1.05rem;line-height:1.75;color:#514c64}
+.policy-actions{display:flex;gap:22px;align-items:center;margin-top:28px;flex-wrap:wrap}
+@media(max-width:780px){
+ .policy-head .policy-wrap{padding:25px 0 30px}
+ .policy-head .waves{opacity:.36}
+ .policy-body{display:block;padding:28px 0 44px}
+ .policy-body aside{position:static;background:var(--soft);padding:18px 20px;margin-bottom:28px;border-radius:18px}
+ .policy-body .kicker{margin-bottom:4px}
+ .policy-body p,.policy-head p{font-size:1rem}
+ .policy-actions{gap:18px}
+}
+.revision{margin-top:16px;font-size:.88rem;line-height:1.65;color:#58506e}
+.policy-body article{min-width:0;overflow-wrap:anywhere}
+.policy-body article p a{color:#5628cb;text-decoration:underline;text-underline-offset:3px}
+.policy-body aside{max-height:calc(100dvh - 55px);overflow:auto}
+.policy-body h2 span{font-size:.9rem;letter-spacing:0}
+.policy-body section:target h2 span{background:var(--p);color:white}
+@media(max-width:780px){.policy-body aside{max-height:none}}
