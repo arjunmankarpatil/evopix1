@@ -1,0 +1,37 @@
+#tools{--visible:3;--gap:clamp(14px,1.6vw,22px)}
+.tool-head,.tool-controls,.tool-pages{display:flex;align-items:center}
+.tool-head{justify-content:space-between;gap:20px}
+.tool-head h2{font-size:clamp(2rem,3.35vw,3.3rem)}
+.tool-controls{gap:8px;flex:none}
+.tool-controls button{border-radius:50%;width:42px;height:42px;display:grid;place-items:center;border:1px solid #e1dbef}
+.tool-controls button:hover,.tool-controls #autoTool{background:#f3efff;color:#6131cd;border-color:transparent}
+.tool-controls svg{width:18px;height:18px}
+.position{font-size:.88rem;letter-spacing:.04em;font-weight:650;color:#645e76;font-variant-numeric:tabular-nums;margin-right:6px}
+.tool-window{overflow:clip;margin-top:32px;touch-action:pan-y pinch-zoom}
+.tool-track{display:flex;gap:var(--gap);align-items:stretch}
+.tool-track .card{flex:0 0 calc((100% - (var(--visible) - 1)*var(--gap))/var(--visible));min-width:0;user-select:none;touch-action:pan-y pinch-zoom;background:white;color:#181425}
+.tool-track .card:hover{border-color:#bda6ff;box-shadow:none}
+.tool-track .card:focus-visible{outline-offset:-4px}
+.tool-track .card img{aspect-ratio:2800/1272;height:auto;flex:none;pointer-events:none}
+.tool-track .card div{display:flex;flex-direction:column;flex:1;width:100%}
+.tool-track .card p{line-height:1.6}
+.tool-track .card span{margin-top:auto;padding-top:19px;font-size:.94rem}
+.tool-pages{justify-content:center;margin-top:16px}
+.tool-pages button{width:27px;height:44px;display:grid;place-items:center}
+.tool-pages button:after{content:"";width:8px;height:8px;background:#ccc4e0;border-radius:6px}
+.tool-pages [aria-current=true]:after{width:23px;background:var(--p)}
+@media(max-width:1000px){#tools{--visible:2}}
+@media(max-width:760px){
+ #tools{display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 4px}
+ #tools .kicker,.tool-head h2,.tool-window{grid-column:1/-1}
+ .tool-head{display:contents}
+ .tool-controls{grid-column:2;grid-row:4;margin-top:14px;gap:4px}
+ .tool-controls button{width:37px;height:37px}
+ .tool-pages{grid-row:4;grid-column:1;justify-content:start;margin-top:14px}
+ .tool-pages button{width:clamp(15px,4.9vw,26px)}
+ .tool-pages [aria-current=true]:after{width:15px}
+ .position{display:none}
+ .tool-window{margin-top:22px;min-width:0}
+}
+@media(max-width:660px){#tools{--visible:1}.tool-track .card div{padding:20px}.tool-track .card h3{font-size:1.25rem}}
+@media(max-width:350px){.tool-controls button{width:33px;height:36px}.tool-pages button{width:14px}}

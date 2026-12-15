@@ -48,21 +48,31 @@
 }
 .tile.stack img{width:76%;height:auto;box-shadow:none;border-radius:0}
 
-/* Cap the space between header groups, even on very wide screens. */
-@media (min-width:851px) {
-  header .bar{height:70px;justify-content:center;column-gap:clamp(28px,7.5vw,104px)}
-  header nav{gap:clamp(24px,3.4vw,54px)}
-  header nav :is(a,button){display:flex;align-items:center;min-height:44px}
-  header .install{height:44px}
+@font-face{font-family:InterBrand;src:url(wordmark.woff) format("woff");font-weight:700;font-display:swap}
+header .brand,footer .brand{font:700 1.45rem/1.2 InterBrand,Arial,sans-serif;letter-spacing:-.05em;gap:8px;color:#121a24}
+.brand img{width:28px;height:28px}
+header .bar{width:94%;height:64px}
+header .bar .install{font-size:.875rem;gap:7px;padding:0 17px;height:38px;border-radius:10px;background:#6736da}
+header .install i svg{width:16px;height:16px}
+header nav{font-size:.915rem;gap:clamp(22px,2.8vw,46px);color:#373440}
+header nav :is(a,button){display:flex;align-items:center;min-height:44px}
+@media (min-width:851px), (orientation:portrait) and (min-width:740px) {
+ header .bar{display:grid;grid-template-columns:1fr auto 1fr;gap:12px}
+ header .bar .brand{justify-self:start}
+ header .bar .install{justify-self:end;margin:0}
+ header .bar .mobile{display:none}
+ header .bar nav,header .bar nav.open{display:flex;position:static;flex-direction:row;padding:0;box-shadow:none;align-items:center}
 }
-@media (orientation:portrait) and (min-width:740px) and (max-width:850px) {
-  header .bar{width:95%;justify-content:space-evenly;gap:14px}
-  header .bar .install{margin:0;height:44px}
-  header .bar .mobile{display:none}
-  header .bar nav,header .bar nav.open{display:flex;position:static;flex-direction:row;gap:18px;padding:0;box-shadow:none;font-size:.9rem;align-items:center}
-  header nav :is(a,button){min-height:44px;display:flex;align-items:center}
+@media(max-width:850px){
+ header .bar{width:92%;height:62px}
+ header .bar .install{padding-inline:13px;height:40px}
+ header .bar .mobile{border:0;width:36px;margin-left:8px}
+ header nav.open{gap:3px;padding-block:10px 14px}
+ header .brand{font-size:1.32rem;gap:6px}
+ header .brand img{width:25px;height:25px}
 }
-@media (orientation:portrait) and (max-width:739px) {
-  header nav.open{gap:3px;padding-block:10px 14px}
-  header nav :is(a,button){min-height:44px;display:flex;align-items:center;width:100%}
-}
+@media(max-width:359px){header .bar .install{font-size:.8rem;padding-inline:10px}}
+.hero .tile{width:clamp(28px,7%,49px);border-radius:23%;background:white;transform:none;box-shadow:0 3px 12px #24144724;border:1px solid #e9e5f1}
+.hero .stack{left:0;top:1%}
+.hero .pen{right:0;bottom:1%}
+.hero .twinkle{display:none}

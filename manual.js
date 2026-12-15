@@ -48,14 +48,14 @@ function library(){
  const target=$('#results [data-lesson="'+current+'"]')||$('#browse h2')
  target.focus({preventScroll:true})
 }
-function read(i=-1){
+function read(i=-1,at){
  group=offset=0;query.value=''
  if(!manual.open)manual.showModal()
- if(i<0){library();$('#browse h2').focus()}else startLesson(i)
+ if(i<0){library();$('#browse h2').focus()}else startLesson(i,at)
 }
-function startLesson(i){
+function startLesson(i,at){
  current=i
- const saved=progress[i]||0
+ const saved=at??progress[i]??0
  step=saved<guide[i][3].length?saved:0
  browse.hidden=true;lesson.hidden=turn.hidden=false
  topics.disabled=false;topics.innerHTML=icons['chevron-left']+' All guides'
@@ -99,7 +99,7 @@ function drawShot(pos){
  const controls=()=>`<div class="views"><button aria-pressed="${marked}">Marked</button><button aria-pressed="${!marked}">Full screenshot</button></div>`
  const visual=$('.visual')
  visual.innerHTML=`<div class="shotbar">${controls()}<div class="shots">${ids.length>1?ids.map((_,i)=>`<button aria-label="Screenshot ${i+1} of ${ids.length}" aria-pressed="${i===pos}">${i+1}</button>`).join(''):''}</div></div>
- <button class="sample" aria-label="Enlarge EvoPix screenshot">${photo}</button><div class="hint" aria-live="polite">${hint}</div>`
+ <button class="sample" aria-label="Enlarge Evopix screenshot">${photo}</button><div class="hint" aria-live="polite">${hint}</div>`
  function bind(root){
   root.classList.toggle('plain',!marked)
   root.querySelectorAll('.views button').forEach((button,i)=>button.onclick=()=>{

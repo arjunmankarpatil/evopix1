@@ -32,9 +32,6 @@ lanes.forEach((list,j)=>{
  for(let k=0;k<3;k++){const copy=run.cloneNode(true);if(k)copy.setAttribute('aria-hidden','true');lane.append(copy)}
  $('.ribbons').append(lane)
 })
-;[['workspace','Design with layers','Combine editable text, photos and shapes. Hide part of a layer with a mask or blend two shots together.',3],['curves','Grade a photo','Balance shadows and highlights, adjust skin tones with colour wheels and save a look for your next shot.',7],['pdf','Create a multi-page PDF','Choose photos from your gallery or photograph each page with your camera. Combine them into one PDF.',15],['advanced','Retouch a portrait','Repair small marks, remove distractions or replace a background. Keep the original layer for comparison.',6],['passport','Prepare a print sheet','Arrange passport photos on a page, turn notes into a PDF or size a carousel for Instagram.',9],['export','Export your work','Choose an image format and size for sharing, or save a project copy to keep editing later.',10]].forEach(([id,title,desc,index])=>{
- const b=document.createElement('button');b.className='card';b.innerHTML='<img style="aspect-ratio:1536/698" loading="lazy" alt="" src="'+id+'.webp"><div><h3>'+title+'</h3><p>'+desc+'</p><span>Read guide</span></div>';b.onclick=()=>read(index);$('.cards').append(b)
-})
 const toggle=$('.mobile'),nav=$('nav')
 function menu(open){nav.classList.toggle('open',open);toggle.setAttribute('aria-expanded',open);toggle.innerHTML=open?icons.x:icons.menu}
 toggle.onclick=e=>{e.stopPropagation();menu(!nav.classList.contains('open'))}

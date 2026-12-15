@@ -63,7 +63,7 @@ const frames=[
 [158,73,117,15,"Open the keyboard and mouse shortcuts list."],
 [35,46,114,14,"Choose how many undo steps to keep."],
 [22,35,119,37,"Choose the canvas background and transparency display."],
-[32,32,118,23,"Open User guide from Settings for help inside EvoPix."]
+[32,32,118,23,"Open User guide from Settings for help inside Evopix."]
 ]
 const routes=[
 [[59,0],[1,3],[5,6],[7,8]],
@@ -91,7 +91,7 @@ const targets={
  '1.0.2':[34,27,155,16,"Enter a custom width and height."],
  '1.2.4':[206,112,15,16,"Use the magnifier to change the view."],
  '1.3.53':[0,88,16,19,"Use the magnet to toggle snapping."],
- '2.0.7':[31,61,72,11,"Open the saved EvoPix project ZIP."],
+ '2.0.7':[31,61,72,11,"Open the saved Evopix project ZIP."],
  '2.1.1':[144,87,58,24,"Choose PSD mockup to open a layered file."],
  '2.2.1':[203,87,59,24,"Select RAW / DNG to open a camera file."],
  '2.3.1':[82,87,59,24,"Choose PDF and pick a page."],
