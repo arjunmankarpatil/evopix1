@@ -1,0 +1,35 @@
+# Evopix
+
+> Evopix is a desktop-style photo editor for Android (Android 10 and above). It brings layers, masks, selections, colour grading and design tools to phones and tablets, and also makes passport photos, multi-page PDFs and Instagram carousels. Editing runs on the device and works offline. Evopix is free on Google Play, with optional Pro features. It is made by Arjun Mankar in Maharashtra, India.
+
+Key facts:
+- App name: Evopix (package com.evopix.photoeditor)
+- Platform: Android 10 or later, phones and tablets
+- Price: free to download, with optional Pro features (such as layered PSD export and Generative fill)
+- Opens: JPEG, PNG, PSD, PDF and compatible RAW/DNG files
+- Exports: JPG, PNG, WebP, PDF, TIFF, BMP, and layered PSD with Pro
+- Privacy: photos are processed on the device and are not uploaded for editing
+
+## Main pages
+
+- [Home](https://evopix.in/): what Evopix does, the main features, install options and FAQs
+- [User guide](https://evopix.in/guide.html): 17 step-by-step guides with screenshots, covering layers and masks, selections, colour correction, background and object removal, passport photos, multi-page PDFs, carousels and exporting
+- [Privacy policy](https://evopix.in/privacy.html): how Evopix handles photos, permissions, storage, ads and support requests
+
+## Popular guides
+
+- [Your first edit](https://evopix.in/guide.html#your-first-edit)
+- [Work in layers](https://evopix.in/guide.html#work-in-layers)
+- [Correct light and colour](https://evopix.in/guide.html#correct-light-and-colour)
+- [Clean up a photo](https://evopix.in/guide.html#clean-up-a-photo): background remover, object remover, sky replacement and upscaling
+- [Make passport photos](https://evopix.in/guide.html#make-passport-photos): Passport, Visa / OCI, PAN card and custom sizes, with printable sheets
+- [Create a multi-page PDF](https://evopix.in/guide.html#create-a-multi-page-pdf)
+- [Design a carousel](https://evopix.in/guide.html#design-a-carousel)
+- [Choose your export](https://evopix.in/guide.html#choose-your-export)
+
+## Get the app and contact
+
+- [Evopix on Google Play](https://play.google.com/store/apps/details?id=com.evopix.photoeditor)
+- [Instagram @evopix.in](https://www.instagram.com/evopix.in/)
+- Support email: evopixsupport@gmail.com
+- WhatsApp: +91 92252 28906
