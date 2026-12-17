@@ -1,343 +1,619 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>User guide — Evopix</title>
-<meta name="description" content="How to use Evopix: the Home screen, templates, layers, selections, painting, text, colour tools, exporting and settings.">
-<meta name="theme-color" content="#131a21">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:image" content="https://evopix.in/assets/img/logo-512.png">
-<meta property="og:title" content="User guide — Evopix">
-<meta property="og:description" content="How to use Evopix: the Home screen, templates, layers, selections, painting, text, colour tools, exporting and settings.">
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evopix user guide — layers, passport photos, PDFs and more</title>
+<meta name="description" content="Step-by-step help for the Evopix photo editor on Android: layers and masks, selections, colour grading, passport photos, multi-page PDFs, carousels and exporting.">
+<link rel="canonical" href="https://evopix.in/guide.html">
+<meta name="theme-color" content="#0e121e">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://evopix.in/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css">
-<link rel="stylesheet" href="assets/css/motion.css">
-<script defer src="assets/js/motion.js"></script>
-<script src="assets/js/night.js"></script><link rel="stylesheet" href="assets/css/night.css"></head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <nav class="nav wrap" aria-label="Main">
-    <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="" width="30" height="30">evopix.</a>
-    <button class="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span></span></button>
-    <ul class="nav-links" id="nav-links"><li><button class="mode-switch" type="button">Light mode</button></li>
-      <li><a href="index.html#features">Features</a></li>
-      <li><a href="guide.html" aria-current="page">User guide</a></li>
-      
-      <li><a href="install.html#faq">FAQ</a></li>
-      <li><a href="contact.html">Contact</a></li>
-      <li><a href="privacy.html">Privacy</a></li>
-      <li class="nav-cta"><a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.evopix.photoeditor" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.6 2.3c-.4.3-.6.8-.6 1.4v16.6c0 .6.2 1.1.6 1.4l9.2-9.7-9.2-9.7Zm10.5 8.4 2.7-2.8L6.6 1.6c-.3-.2-.7-.2-1-.1l9.5 9.2Zm0 2.6-9.5 9.2c.3.1.7.1 1-.1l11.2-6.3-2.7-2.8Zm4.2-4.6-3 1.7 2.9 3 3-1.7c.9-.5.9-1.9 0-2.4l-2.9-.6Z"/></svg>Get it on Google Play</a></li>
-    </ul>
-  </nav>
-</header>
-<main id="main">
-<header class="page-head">
-  <div class="wrap">
-    <h1>Evopix user <em>guide</em></h1>
-    <p>Everything from your first edit to the settings most people never open. The same guide is built into the app, so it works offline too.</p>
-    <div class="page-meta"><span>For <b>Evopix for Android</b></span><span>Android 10 and newer</span></div>
+<meta property="og:site_name" content="Evopix">
+<meta property="og:url" content="https://evopix.in/guide.html">
+<meta property="og:title" content="Evopix user guide">
+<meta property="og:description" content="Step-by-step help for every Evopix tool, with screenshots from the app.">
+<meta property="og:image" content="https://evopix.in/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evopix photo editor for Android">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Evopix user guide">
+<meta name="twitter:description" content="Step-by-step help for every Evopix tool, with screenshots from the app.">
+<meta name="twitter:image" content="https://evopix.in/og-image.jpg">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="favicon.png" sizes="96x96">
+<link rel="apple-touch-icon" href="EvoPix-Icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Evopix","item":"https://evopix.in/"},{"@type":"ListItem","position":2,"name":"User guide","item":"https://evopix.in/guide.html"}]}</script>
+<link rel="preload" href="font.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=screen2"><link rel="stylesheet" href="portrait.css?v=12"><link rel="stylesheet" href="privacy.css?v=2"><link rel="stylesheet" href="guide.css?v=1"><link rel="stylesheet" href="polish.css?v=1">
+<script defer src="icons.js"></script><script defer src="page.js?v=1"></script><script defer src="guide-page.js?v=1"></script><script defer src="polish.js?v=1"></script>
+</head><body id="top">
+<header><div class="wrap bar">
+<a href="index.html" class="brand"><img src="EvoPix-Logo.png" width="28" height="28" alt="">Evopix</a>
+<nav id="navigation"><a href="index.html#features">Features</a><a href="index.html#open-gallery">Screenshots</a><a href="guide.html" aria-current="page">Guide</a><a href="#contact">Contact</a></nav>
+<a target="_blank" rel="noopener noreferrer" href="https://play.google.com/store/apps/details?id=com.evopix.photoeditor" class="button install"><i data-i="download"></i>Install app</a><button class="mobile" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation"><i data-i="menu"></i></button>
+</div></header>
+<main>
+<section class="policy-head guide-head">
+ <svg class="waves" viewBox="0 0 1440 660" preserveAspectRatio="none" aria-hidden="true"></svg>
+ <div class="guide-wrap">
+  <a class="home-link" href="index.html"><i data-i="chevron-left"></i>Back to Evopix</a>
+  <h1>User <em>guide</em></h1>
+  <p>Step-by-step help for every tool in Evopix, with screenshots from the app. Pick a topic or search for what you want to make.</p>
+  <div class="finder">
+   <label class="lookup"><i data-i="search"></i><input id="query" type="search" placeholder="Search layers, passport photos, PDF…" aria-label="Search the guide" autocomplete="off"></label>
+   <div class="chips" role="group" aria-label="Filter by topic"><button type="button" data-group="0" aria-pressed="true">All</button><button type="button" data-group="1" aria-pressed="false">Basics</button><button type="button" data-group="2" aria-pressed="false">Editing</button><button type="button" data-group="3" aria-pressed="false">Design</button><button type="button" data-group="4" aria-pressed="false">Documents</button><button type="button" data-group="5" aria-pressed="false">Saving</button></div>
   </div>
-</header>
-
-<div class="wrap doc">
-  <nav class="toc" aria-label="Guide chapters">
-    <h2>Chapters</h2>
-    <ol>
-      <li><a href="#start">Getting started</a></li>
-      <li><a href="#home">The Home screen</a></li>
-      <li><a href="#templates">Templates</a></li>
-      <li><a href="#tour">A tour of the editor</a></li>
-      <li><a href="#zoom">Zoom, move and undo</a></li>
-      <li><a href="#layers">Layers</a></li>
-      <li><a href="#select">Selections and the Magic Wand</a></li>
-      <li><a href="#paint">Painting and retouching</a></li>
-      <li><a href="#text">Adding text</a></li>
-      <li><a href="#shapes">Shapes</a></li>
-      <li><a href="#colour">Adjust, Correct and Grade</a></li>
-      <li><a href="#effects">Filters, effects, blur and sky</a></li>
-      <li><a href="#crop">Crop, rotate and resize</a></li>
-      <li><a href="#import">Adding pictures</a></li>
-      <li><a href="#export">Saving and exporting</a></li>
-      <li><a href="#settings">Settings in detail</a></li>
-      <li><a href="#tips">Tips and good habits</a></li>
-      <li><a href="#qa">Questions and answers</a></li>
-      <li><a href="#help">Need help?</a></li>
-    </ol>
-  </nav>
-
-  <article class="prose">
-    <section id="start">
-      <h2><span class="n">1</span>Getting started</h2>
-      <p>Evopix is an offline photo editor. You don't need an account, and your photos never leave the phone.</p>
-      <p>The app opens in landscape. A welcome card appears the first time, and Evopix asks once for photo access. That permission is only used to show your pictures in the in-app gallery.</p>
-      <h3>Your first edit</h3>
-      <ol>
-        <li>Open a photo from the Home screen.</li>
-        <li>Pinch with two fingers to zoom, and drag with two fingers to move around.</li>
-        <li>Open <span class="m">Adjust › Brightness</span> and nudge the slider.</li>
-        <li>Open <span class="m">Filters › Warm</span>.</li>
-        <li>Pick the Text tool and add a caption.</li>
-        <li>Try Undo and Redo at the top right.</li>
-        <li>Tap Export and save as JPG.</li>
-      </ol>
-      <p>Projects save on their own as you work. The app has four main parts: Home, the Editor, the Panels along the top, and Layers.</p>
-    </section>
-
-    <section id="home">
-      <h2><span class="n">2</span>The Home screen</h2>
-      <p>Search or sort the project list to find an earlier design. Reopen it to continue with its layers intact.</p>
-      <p>The side menu has Home, Templates and Settings. At the top right, the folder icon opens a .zip project and the gear opens Settings.</p>
-      <h3>Five ways to start</h3>
-      <ul>
-        <li><strong>Photo library</strong> picks a picture from your gallery.</li>
-        <li><strong>Camera</strong> takes a new photo.</li>
-        <li><strong>Blank canvas</strong> lets you choose a preset size or type a custom width and height, then a background: White, Black, Clear or a colour.</li>
-        <li><strong>Clipboard</strong> starts from an image you've copied.</li>
-        <li><strong>Open project</strong> reopens a .zip backup.</li>
-        <li>PSD files and RAW/DNG photos can be opened too.</li>
-      </ul>
-      <p>Each project card has a <span class="m">⋮</span> menu with Open, Rename, Duplicate and Delete. To back a project up, use <span class="m">Save copy as .zip</span> inside the editor.</p>
-    </section>
-
-    <section id="templates">
-      <h2><span class="n">3</span>Templates</h2>
-      <p>If you choose a template, it opens as a new project. You can also start with a blank canvas or a photo.</p>
-      <ul>
-        <li>Change the words with <span class="m">Layers › Edit text</span>.</li>
-        <li>Add your own photo with <span class="m">Import › Gallery</span>.</li>
-        <li>Put it behind other elements with Move down, or position it with Transform.</li>
-        <li>Export when you're done.</li>
-      </ul>
-    </section>
-
-    <section id="tour">
-      <h2><span class="n">4</span>A tour of the editor</h2>
-      <table>
-        <tr><th>Top bar</th><td>The <span class="m">^</span> arrow hides the panels. Then Save, Menu, Rotate, the editing panels (Select, Adjust, Correct, Grade, Filters, Crop), Export, the <span class="m">⋮</span> file menu, and Undo/Redo.</td></tr>
-        <tr><th>Left column</th><td>Brush, Eraser, Fill, Gradient, Text, Shapes, Box, Lasso, Curve, Wand, Picker, Clone, Heal, Snap.</td></tr>
-        <tr><th>Right column</th><td>Previews of your layers.</td></tr>
-        <tr><th>Bottom bar</th><td>Changes with the tool: Pan, Transform, Import, Deselect, Brush, Color, Edge Aware, Stylus, Tolerance, Wand mode, Blend Mode, Blur. At the bottom right are Layer tools and New empty layer. The magnifier controls zoom.</td></tr>
-      </table>
-      <p>Two layouts are available. <strong>Original</strong> is the default. <strong>Organized</strong> groups the tools into Paint, Select and Create.</p>
-    </section>
-
-    <section id="zoom">
-      <h2><span class="n">5</span>Zoom, move and undo</h2>
-      <p>Pinch or use the mouse wheel to zoom. Keyboard shortcuts work with a connected keyboard, including on Chromebooks. Switch between portrait and landscape as needed. Undo and redo let you revisit edits.</p>
-      <ul>
-        <li>Pinch to zoom. Drag with two fingers to pan at any time.</li>
-        <li>Turn on Pan in the bottom bar to move the view with one finger.</li>
-        <li>The magnifier gives you <span class="m">+</span>, <span class="m">−</span>, Fit and 100%.</li>
-        <li>Undo and Redo sit at the top right. You can keep between 5 and 50 undo steps in <span class="m">Settings › Saving and export</span>.</li>
-      </ul>
-      <div class="tip"><strong>Keyboard users:</strong> <kbd>[</kbd> and <kbd>]</kbd> change brush size. The full list is in <span class="m">Settings › Mouse &amp; keyboard</span>.</div>
-    </section>
-
-    <section id="layers">
-      <h2><span class="n">6</span>Layers</h2>
-      <p>Add unlimited layers. Use a mask to hide part of a layer, lock it to avoid accidental changes or duplicate it before experimenting.</p>
-      <p>Every photo, text item and shape sits on its own layer. Tap a preview in the right column to make that layer active.</p>
-      <p>From Layer tools you can add an empty layer, import an image, select a layer's pixels, edit text, rename, duplicate, delete, merge down, move up or down, lock, show or hide, and set opacity and blend mode.</p>
-      <p>Blend modes: Normal, Multiply, Screen, Overlay, Darken, Lighten and Add.</p>
-      <div class="tip"><strong>Tip:</strong> name and lock the layers you don't want to touch by accident.</div>
-    </section>
-
-    <section id="select">
-      <h2><span class="n">7</span>Selections and the Magic Wand</h2>
-      <p><strong>Object wand (Pro).</strong> Tap a subject to select it. Select by kind can pick all people, vehicles, animals, plants or buildings, as well as sky, water or ground.</p>
-      <p>Use Box or Lasso for quick selections. Trace precise outlines with Pen or Curve, then save and reload the paths. Use New, Add, Subtract, Intersect or Invert to refine the selection.</p>
-      <h3>Using the colour-based Magic Wand</h3>
-      <ol>
-        <li>Tap the colour you want to select.</li>
-        <li>Without lifting, drag left or right to lower or raise the tolerance.</li>
-      </ol>
-      <p>Wand modes are New, Add, Subtract and Intersect. Advanced options include Follow gradients, sampling from all layers or the active one, Edge stop, Smooth edges, and contiguous or global selection.</p>
-      <h3>Refining and using a selection</h3>
-      <p>In the Select panel: Grow, Shrink, Smooth outline, Fill holes and Remove specks. Then Select all, Deselect, Invert, Copy or Cut, Paste as layer, Fill with color, Delete, or Crop to it.</p>
-    </section>
-
-    <section id="paint">
-      <h2><span class="n">8</span>Painting and retouching</h2>
-      <p><strong>On-device AI.</strong> Use Background remover to isolate a subject. Mark distractions with Brush, Lasso, Pen or Curve for AI Eraser to reconstruct the background. Generative fill (Pro) replaces a marked area. Download larger models once before working offline. Very large photos are processed in sections. Photos stay on your device and there are no per-use fees.</p>
-      <ul>
-        <li><strong>Brush</strong> has colour, softness, Edge Aware and Stylus pressure.</li>
-        <li><strong>Eraser</strong> only affects the active layer.</li>
-        <li><strong>Fill</strong> floods similar colours, based on tolerance.</li>
-        <li><strong>Picker</strong> samples a colour from the image.</li>
-        <li><strong>Clone</strong>: set a source point, then paint.</li>
-        <li><strong>Heal</strong> blends away small marks.</li>
-      </ul>
-      <p>The Gradient tool draws Linear, Radial, Angle and Reflected gradients. Presets include Sunset, Ocean, Fire, Aurora, Midnight, Mint and Rainbow, and you can save your own.</p>
-    </section>
-
-    <section id="text">
-      <h2><span class="n">9</span>Adding text</h2>
-      <p>Pick the Text tool to open the Add text panel: font (or All fonts… for the full list), style, size, letter spacing, alignment, colour, Outline and Shadow.</p>
-      <p>Each text item gets its own layer. To change it later, use <span class="m">Layers › Edit text</span>.</p>
-      <p>To add your own fonts, go to <span class="m">Settings › Fonts › Import font</span> and pick a .ttf or .otf file.</p>
-    </section>
-
-    <section id="shapes">
-      <h2><span class="n">10</span>Shapes</h2>
-      <p>Generate a QR code or barcode as its own layer. Resize and position it on a label, poster or card.</p>
-      <p>Rectangle, Square, Rounded, Circle, Oval, Triangle, Line, Arrow, Star, Polygon and Heart.</p>
-      <p>Choose Fill, Outline or Fill + outline, then set line width, corner radius, star points or polygon sides.</p>
-    </section>
-
-    <section id="colour">
-      <h2><span class="n">11</span>Adjust, Correct and Grade</h2>
-      <table>
-        <tr><th>Adjust</th><td>Brightness, Contrast, Saturation, Hue, Red, Green, Blue, Temperature, Tint.</td></tr>
-        <tr><th>Correct</th><td>Light (Exposure, Highlights, Shadows, Whites, Blacks), Colour (Vibrance, Saturation), colour wheels for Shadows, Midtones and Highlights, and Curves.</td></tr>
-        <tr><th>Grade</th><td>Built-in looks and LUT packs with a Strength slider, plus Import .cube.</td></tr>
-      </table>
-      <p>Every panel previews live and has Reset, Cancel and Apply.</p>
-    </section>
-
-    <section id="effects">
-      <h2><span class="n">12</span>Filters, effects, blur and sky replacement</h2>
-      <p>Preview Drop, Cast, Long, Contact, Glow, Inner and Reflection effects live. The Advanced panel also includes Sky replacement, Stroke, Liquify, 3D Warp, Upscale and Auto enhance.</p>
-      <ul>
-        <li><strong>Sky replacement:</strong> ten skies, from Blue day to Pastel.</li>
-        <li><strong>Colour filters:</strong> Invert, Black &amp; White, Sepia, Warm, Cool, Vintage, High contrast, Fade.</li>
-        <li><strong>Effects:</strong> Glass, Stroke, Shadow, Glow, RGB split, Grain, Sharpen, Pixelate, Vignette.</li>
-        <li><strong>Blur</strong> (bottom bar): Gaussian, Box, Motion, Zoom, Spin, Tilt-shift.</li>
-      </ul>
-    </section>
-
-    <section id="crop">
-      <h2><span class="n">13</span>Crop, rotate and resize</h2>
-      <ul>
-        <li>Rotate or scale a single layer with Transform.</li>
-        <li>Rotate the whole image 90° or 180°, flip it horizontally or vertically, or Crop to selection.</li>
-        <li>To change the image size, enter a width and height in <span class="m">Crop › Image size</span> and tap Resize image.</li>
-      </ul>
-      <div class="tip"><strong>Note:</strong> making an image larger than the original can soften it.</div>
-    </section>
-
-    <section id="import">
-      <h2><span class="n">14</span>Adding pictures and the App library</h2>
-      <p>Use <span class="m">Import › Gallery</span> for your own photos, or <span class="m">Import › App library</span> for graphics that ship with the app: shapes, arrows, flares, fire, explosions, skies and decorative elements. They work offline.</p>
-      <div class="tip"><strong>Tip:</strong> set flares and fire to the Screen or Add blend mode so the black background disappears.</div>
-    </section>
-
-    <section id="export">
-      <h2><span class="n">15</span>Saving and exporting</h2>
-      <p>Tap the Export icon, or use the <span class="m">⋮</span> menu. Choose the format, quality and size (with Keep proportions), then Save. Choose PNG, JPG, WebP, PDF, TIFF or BMP. Pro also supports layered PSD export.</p>
-      <ul>
-        <li><strong>PNG</strong> keeps transparency.</li>
-        <li><strong>JPG</strong> suits photos. 85–92% quality is a good balance.</li>
-        <li><strong>WebP</strong> gives smaller files for the web.</li>
-        <li><strong>PSD (Pro)</strong> keeps every layer editable when you open the file in Photoshop on a computer.</li>
-        <li><strong>PDF</strong> and <strong>TIFF</strong> suit printing.</li>
-      </ul>
-      <p>To back up a project with its layers, use <span class="m">⋮ › Save copy as .zip</span>. Reopen it from the folder icon on Home, or <span class="m">⋮ › Open .zip project</span>.</p>
-    </section>
-
-    <section id="settings">
-      <h2><span class="n">16</span>Settings in detail</h2>
-      <table>
-        <tr><th>Appearance</th><td>Theme (Dark, Pure black, Light), accent colour, UI size from 70 to 160% (default 75%), Auto-rotate.</td></tr>
-        <tr><th>Editor layout</th><td>Original UI, Custom UI, Organized UI, Choose visible tools, Reset UI layout.</td></tr>
-        <tr><th>Canvas</th><td>Background colour, checkerboard, grid and grid spacing.</td></tr>
-        <tr><th>Brush defaults</th><td>Size, softness, opacity, stylus pressure strength.</td></tr>
-        <tr><th>Saving and export</th><td>Auto-save, undo steps, default format, default JPG quality.</td></tr>
-        <tr><th>Mouse &amp; keyboard</th><td>Shortcuts and pointer options.</td></tr>
-        <tr><th>Fonts</th><td>Import and manage your own fonts.</td></tr>
-        <tr><th>Language</th><td>System, English, हिन्दी, Español, Français, Deutsch, العربية.</td></tr>
-        <tr><th>Storage</th><td>Clear cache, Reset all settings.</td></tr>
-      </table>
-    </section>
-
-    <section id="tips">
-      <h2><span class="n">17</span>Tips and good habits</h2>
-      <ul>
-        <li>Duplicate a layer before a risky edit.</li>
-        <li>Put new elements on their own layers.</li>
-        <li>Make a selection first, then adjust only that area.</li>
-        <li>Turn on Follow gradients when selecting skies.</li>
-        <li>Zoom in for detail work.</li>
-        <li>Back up important projects as .zip.</li>
-        <li>Export at the size you actually need.</li>
-      </ul>
-    </section>
-
-    <section id="qa">
-      <h2><span class="n">18</span>Questions and answers</h2>
-      <p>The free plan covers basic editing. Pro unlocks Object wand, Generative fill and layered PSD export. Evopix also has a separate Windows application with a similar workspace.</p>
-      <h3>Can I use it in portrait?</h3>
-      <p>Yes. Turn on <span class="m">Settings › Appearance › Auto-rotate</span>.</p>
-      <h3>The gallery inside the app is empty.</h3>
-      <p>Photo access was probably declined. Allow it in Android settings, or use the system picker, which works without the permission.</p>
-      <h3>I lost a project.</h3>
-      <p>Projects autosave inside the app, so check the Home screen first. If you uninstalled the app, only projects saved as .zip can be restored.</p>
-      <h3>My JPG has a white background instead of transparency.</h3>
-      <p>JPG can't store transparency. Export as PNG instead.</p>
-      <h3>The app feels slow on big images.</h3>
-      <p>Lower the number of undo steps in <span class="m">Settings › Saving and export</span>.</p>
-      <h3>I changed the layout and want the old one back.</h3>
-      <p>Use <span class="m">Settings › Editor layout › Reset UI layout</span>.</p>
-      <h3>The wand selects too much or too little.</h3>
-      <p>Drag left after tapping to tighten the tolerance, or right to widen it.</p>
-      <h3>My text is hard to read on a busy photo.</h3>
-      <p>Add an Outline or Shadow in the text panel.</p>
-    </section>
-
-    <section id="help">
-      <h2><span class="n">19</span>Need help?</h2>
-      <p>Email <a href="mailto:evopixsupport@gmail.com">evopixsupport@gmail.com</a> or use the <a href="contact.html">contact page</a>. Screenshots and your phone model help a lot. You can also read the <a href="privacy.html">privacy policy</a>.</p>
-    </section>
-  </article>
+ </div>
+</section>
+<div class="guide-wrap guide-body">
+ <aside class="toc">
+  <details id="tocBox" open><summary><span>All guides</span><b id="tocCount">17</b></summary>
+   <div class="toc-nav" role="navigation" aria-label="Guides"><div class="toc-group" data-group="1"><div class="toc-label">Basics</div><a href="#your-first-edit" data-for="your-first-edit"><i><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <rect width="18" height="18" x="3" y="3" rx="2" ry="2" /> <circle cx="9" cy="9" r="2" /> <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" /> </svg></i><span>Your first edit</span></a><a href="#start-a-project" data-for="start-a-project"><i><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14" /> <path d="M12 5v14" /> </svg></i><span>Start a project</span></a><a href="#open-working-files" data-for="open-working-files"><i><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <circle cx="10" cy="12" r="2" /> <path d="m20 17-1.296-1.296a2.41 2.41 0 0 0-3.408 0L9 22" /> </svg></i><span>Open working files</span></a><a href="#set-up-your-workspace" data-for="set-up-your-workspace"><i><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <rect width="18" height="18" x="3" y="3" rx="2" /> <path d="M3 9h18" /> <path d="M9 21V9" /> </svg></i><span>Set up your workspace</span></a></div><div class="toc-group" data-group="2"><div class="toc-label">Editing</div><a href="#correct-light-and-colour" data-for="correct-light-and-colour"><i><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M10 5H3" /> <path d="M12 19H3" /> <path d="M14 3v4" /> <path d="M16 17v4" /> <path d="M21 12h-9" /> <path d="M21 19h-5" /> <path d="M21 5h-7" /> <path d="M8 10v4" /> <path d="M8 12H3" /> </svg></i><span>Correct light and colour</span></a><a href="#select-with-precision" data-for="select-with-precision"><i><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="12" cy="12" r="3" /> <path d="M3 7V5a2 2 0 0 1 2-2h2" /> <path d="M17 3h2a2 2 0 0 1 2 2v2" /> <path d="M21 17v2a2 2 0 0 1-2 2h-2" /> <path d="M7 21H5a2 2 0 0 1-2-2v-2" /> </svg></i><span>Select with precision</span></a><a href="#clean-up-a-photo" data-for="clean-up-a-photo"><i><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M21 21H8a2 2 0 0 1-1.42-.587l-3.994-3.999a2 2 0 0 1 0-2.828l10-10a2 2 0 0 1 2.829 0l5.999 6a2 2 0 0 1 0 2.828L12.834 21" /> <path d="m5.082 11.09 8.828 8.828" /> </svg></i><span>Clean up a photo</span></a><a href="#reuse-a-look" data-for="reuse-a-look"><i><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" /> <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" /> <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" /> <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" /> <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" /> </svg></i><span>Reuse a look</span></a><a href="#choose-the-right-wand" data-for="choose-the-right-wand"><i><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72" /> <path d="m14 7 3 3" /> <path d="M5 6v4" /> <path d="M19 14v4" /> <path d="M10 2v2" /> <path d="M7 8H3" /> <path d="M21 16h-4" /> <path d="M11 3H9" /> </svg></i><span>Choose the right wand</span></a><a href="#retouch-offline" data-for="retouch-offline"><i><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 20h.01" /> <path d="M8.5 16.429a5 5 0 0 1 7 0" /> <path d="M5 12.859a10 10 0 0 1 5.17-2.69" /> <path d="M19 12.859a10 10 0 0 0-2.007-1.523" /> <path d="M2 8.82a15 15 0 0 1 4.177-2.643" /> <path d="M22 8.82a15 15 0 0 0-11.288-3.764" /> <path d="m2 2 20 20" /> </svg></i><span>Retouch offline</span></a></div><div class="toc-group" data-group="3"><div class="toc-label">Design</div><a href="#work-in-layers" data-for="work-in-layers"><i><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /> <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /> <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /> </svg></i><span>Work in layers</span></a><a href="#design-a-carousel" data-for="design-a-carousel"><i><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m22 11-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16" /> <path d="M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2" /> <circle cx="13" cy="7" r="1" fill="currentColor" /> <rect x="8" y="2" width="14" height="14" rx="2" /> </svg></i><span>Design a carousel</span></a><a href="#shape-a-design" data-for="shape-a-design"><i><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 4v16" /> <path d="M4 7V5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v2" /> <path d="M9 20h6" /> </svg></i><span>Shape a design</span></a></div><div class="toc-group" data-group="4"><div class="toc-label">Documents</div><a href="#make-passport-photos" data-for="make-passport-photos"><i><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M3 7V5a2 2 0 0 1 2-2h2" /> <path d="M17 3h2a2 2 0 0 1 2 2v2" /> <path d="M21 17v2a2 2 0 0 1-2 2h-2" /> <path d="M7 21H5a2 2 0 0 1-2-2v-2" /> <path d="M8 14s1.5 2 4 2 4-2 4-2" /> <path d="M9 9h.01" /> <path d="M15 9h.01" /> </svg></i><span>Make passport photos</span></a><a href="#create-a-multi-page-pdf" data-for="create-a-multi-page-pdf"><i><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /> </svg></i><span>Create a multi-page PDF</span></a></div><div class="toc-group" data-group="5"><div class="toc-label">Saving</div><a href="#choose-your-export" data-for="choose-your-export"><i><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 15V3" /> <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /> <path d="m7 10 5 5 5-5" /> </svg></i><span>Choose your export</span></a><a href="#protect-your-projects" data-for="protect-your-projects"><i><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M4 10c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h4c1.1 0 2 .9 2 2" /> <path d="M10 16c-1.1 0-2-.9-2-2v-4c0-1.1.9-2 2-2h4c1.1 0 2 .9 2 2" /> <rect width="8" height="8" x="14" y="14" rx="2" /> </svg></i><span>Protect your projects</span></a></div></div>
+  </details>
+ </aside>
+ <div class="guides">
+<article class="guide" id="your-first-edit" data-group="1" data-words="your first edit start with one photo. save a version you can change later, then make a smaller copy to share. choose a workspace classic keeps the controls simple. pro puts menus and panels around the canvas like a desktop editor. in custom, move panels to suit your reach. the menu names in this guide follow the pro view. open a photo choose new project, then photos. pick a well-lit image from your gallery. use crop to remove empty space around the subject. make one change open advanced and try auto enhance. if the result looks too strong, undo it. try adjust instead and raise brightness a little. keep two copies use file &gt; save a copy (.zip) for an editable project. then choose file &gt; export, select jpg and tap export. open the saved photo to check the crop. basics ">
+ <div class="guide-top"><span class="gicon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <rect width="18" height="18" x="3" y="3" rx="2" ry="2" /> <circle cx="9" cy="9" r="2" /> <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" /> </svg></span><div><div class="meta">Basics · 4 steps</div><h2>Your first edit</h2></div></div>
+ <p class="lede">Start with one photo. Save a version you can change later, then make a smaller copy to share.</p>
+ <ol class="step-list">
+  <li id="your-first-edit-step-1"><span class="num" aria-hidden="true">1</span><div class="step"><h3>Choose a workspace</h3><p>Classic keeps the controls simple. Pro puts menus and panels around the canvas like a desktop editor. In Custom, move panels to suit your reach. The menu names in this guide follow the Pro view.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-059.webp&quot;,&quot;x&quot;:55.63,&quot;y&quot;:24.03,&quot;w&quot;:40.85,&quot;h&quot;:29.46,&quot;hint&quot;:&quot;Choose the Pro layout to follow the menus in this guide.&quot;},{&quot;src&quot;:&quot;shots/sm/p-000.webp&quot;,&quot;x&quot;:10.92,&quot;y&quot;:28.68,&quot;w&quot;:16.9,&quot;h&quot;:32.56,&quot;hint&quot;:&quot;Start a project from Home.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-059.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Choose the Pro layout to follow the menus in this guide."><span class="mark" style="left:55.63%;top:24.03%;width:40.85%;height:29.46%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Choose the Pro layout to follow the menus in this guide.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="your-first-edit-step-2"><span class="num" aria-hidden="true">2</span><div class="step"><h3>Open a photo</h3><p>Choose New project, then Photos. Pick a well-lit image from your gallery. Use Crop to remove empty space around the subject.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-001.webp&quot;,&quot;x&quot;:8.1,&quot;y&quot;:17.83,&quot;w&quot;:21.13,&quot;h&quot;:19.38,&quot;hint&quot;:&quot;Choose Photos to open an image from your gallery.&quot;},{&quot;src&quot;:&quot;shots/sm/p-003.webp&quot;,&quot;x&quot;:40.85,&quot;y&quot;:0.78,&quot;w&quot;:5.28,&quot;h&quot;:7.75,&quot;hint&quot;:&quot;Open Crop to trim the photo.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-001.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Choose Photos to open an image from your gallery."><span class="mark" style="left:8.1%;top:17.83%;width:21.13%;height:19.38%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Choose Photos to open an image from your gallery.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="your-first-edit-step-3"><span class="num" aria-hidden="true">3</span><div class="step"><h3>Make one change</h3><p>Open Advanced and try Auto enhance. If the result looks too strong, undo it. Try Adjust instead and raise brightness a little.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-005.webp&quot;,&quot;x&quot;:1.06,&quot;y&quot;:72.09,&quot;w&quot;:10.56,&quot;h&quot;:17.05,&quot;hint&quot;:&quot;Choose Auto enhance in Advanced tools.&quot;},{&quot;src&quot;:&quot;shots/sm/p-006.webp&quot;,&quot;x&quot;:1.41,&quot;y&quot;:40.31,&quot;w&quot;:26.41,&quot;h&quot;:52.71,&quot;hint&quot;:&quot;Choose an enhancement and adjust its strength.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-005.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Choose Auto enhance in Advanced tools."><span class="mark" style="left:1.06%;top:72.09%;width:10.56%;height:17.05%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Choose Auto enhance in Advanced tools.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="your-first-edit-step-4"><span class="num" aria-hidden="true">4</span><div class="step"><h3>Keep two copies</h3><p>Use File → Save a copy (.zip) for an editable project. Then choose File → Export, select JPG and tap Export. Open the saved photo to check the crop.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-007.webp&quot;,&quot;x&quot;:10.56,&quot;y&quot;:62.02,&quot;w&quot;:24.65,&quot;h&quot;:9.3,&quot;hint&quot;:&quot;Save a copy as a ZIP to keep the layers editable.&quot;},{&quot;src&quot;:&quot;shots/sm/p-008.webp&quot;,&quot;x&quot;:41.2,&quot;y&quot;:23.26,&quot;w&quot;:11.97,&quot;h&quot;:13.18,&quot;hint&quot;:&quot;Choose JPG to share a photo.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-007.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Save a copy as a ZIP to keep the layers editable."><span class="mark" style="left:10.56%;top:62.02%;width:24.65%;height:9.3%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Save a copy as a ZIP to keep the layers editable.</span></figcaption>
+   </figure>
+  </div></li>
+ </ol>
+ <div class="guide-end"><button class="done" type="button" data-done="your-first-edit" aria-pressed="false"><span class="tick"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /> </svg></span><span class="label">Mark as done</span></button><a class="to-top" href="#top">Back to top ↑</a></div>
+</article>
+<article class="guide" id="start-a-project" data-group="1" data-words="start a project choose the destination first. a print sheet, a vertical story and a landscape thumbnail need different canvases. start from scratch use blank canvas for a custom size. photos opens an existing image, camera takes a new one and paste starts with a picture you copied. pick a social preset choose square for 1080 × 1080, portrait for 1080 × 1350 or story for 1080 × 1920. youtube starts at 1280 × 720. keep important words away from the edges. fit the view enable auto-fit to keep your canvas in view as panels open and close. it changes how you see the image. check the actual pixel dimensions at export. line things up use snap when positioning a photo or selection. move it towards a grid line, centre or corner. turn snap off for small adjustments by hand. basics ">
+ <div class="guide-top"><span class="gicon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14" /> <path d="M12 5v14" /> </svg></span><div><div class="meta">Basics · 4 steps</div><h2>Start a project</h2></div></div>
+ <p class="lede">Choose the destination first. A print sheet, a vertical Story and a landscape thumbnail need different canvases.</p>
+ <ol class="step-list">
+  <li id="start-a-project-step-1"><span class="num" aria-hidden="true">1</span><div class="step"><h3>Start from scratch</h3><p>Use Blank canvas for a custom size. Photos opens an existing image, Camera takes a new one and Paste starts with a picture you copied.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-001.webp&quot;,&quot;x&quot;:50.35,&quot;y&quot;:19.38,&quot;w&quot;:21.13,&quot;h&quot;:17.83,&quot;hint&quot;:&quot;Choose Blank canvas.&quot;},{&quot;src&quot;:&quot;shots/sm/p-002.webp&quot;,&quot;x&quot;:11.97,&quot;y&quot;:20.93,&quot;w&quot;:54.58,&quot;h&quot;:12.4,&quot;hint&quot;:&quot;Enter a custom width and height.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-001.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Choose Blank canvas."><span class="mark" style="left:50.35%;top:19.38%;width:21.13%;height:17.83%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Choose Blank canvas.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="start-a-project-step-2"><span class="num" aria-hidden="true">2</span><div class="step"><h3>Pick a social preset</h3><p>Choose Square for 1080 × 1080, Portrait for 1080 × 1350 or Story for 1080 × 1920. YouTube starts at 1280 × 720. Keep important words away from the edges.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-002.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Choose a social preset to set the canvas dimensions."><span class="mark" style="left:11.97%;top:69.77%;width:66.55%;height:27.13%"></span></button>
+    <figcaption><span class="hint">Choose a social preset to set the canvas dimensions.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="start-a-project-step-3"><span class="num" aria-hidden="true">3</span><div class="step"><h3>Fit the view</h3><p>Enable Auto-fit to keep your canvas in view as panels open and close. It changes how you see the image. Check the actual pixel dimensions at export.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-004.webp&quot;,&quot;x&quot;:0.35,&quot;y&quot;:20.93,&quot;w&quot;:28.87,&quot;h&quot;:53.49,&quot;hint&quot;:&quot;Transform changes the artwork itself. Use Fit to change only the view.&quot;},{&quot;src&quot;:&quot;shots/sm/p-012.webp&quot;,&quot;x&quot;:30.28,&quot;y&quot;:22.48,&quot;w&quot;:28.17,&quot;h&quot;:75.19,&quot;hint&quot;:&quot;Drag the handles to resize the artwork.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-004.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Transform changes the artwork itself. Use Fit to change only the view."><span class="mark" style="left:0.35%;top:20.93%;width:28.87%;height:53.49%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Transform changes the artwork itself. Use Fit to change only the view.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="start-a-project-step-4"><span class="num" aria-hidden="true">4</span><div class="step"><h3>Line things up</h3><p>Use Snap when positioning a photo or selection. Move it towards a grid line, centre or corner. Turn Snap off for small adjustments by hand.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-053.webp&quot;,&quot;x&quot;:0,&quot;y&quot;:68.22,&quot;w&quot;:5.63,&quot;h&quot;:14.73,&quot;hint&quot;:&quot;Use the magnet to toggle snapping.&quot;},{&quot;src&quot;:&quot;shots/sm/p-054.webp&quot;,&quot;x&quot;:28.52,&quot;y&quot;:26.36,&quot;w&quot;:19.72,&quot;h&quot;:67.44,&quot;hint&quot;:&quot;Place the cover design inside the first slide.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-053.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Use the magnet to toggle snapping."><span class="mark" style="left:0%;top:68.22%;width:5.63%;height:14.73%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Use the magnet to toggle snapping.</span></figcaption>
+   </figure>
+  </div></li>
+ </ol>
+ <div class="guide-end"><button class="done" type="button" data-done="start-a-project" aria-pressed="false"><span class="tick"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /> </svg></span><span class="label">Mark as done</span></button><a class="to-top" href="#top">Back to top ↑</a></div>
+</article>
+<article class="guide" id="work-in-layers" data-group="3" data-words="work in layers think of layers as transparent sheets. put a photo at the bottom, a subject above it and a headline on top. find the right layer tap a row in layers. toggle visibility to see what it contains, then rename it. drag its handle to change the order. lock the background to avoid moving it. blend a second image import a texture above the photo. lower opacity until the image beneath shows through. hide and show the texture to compare the result. hide part of a layer add a layer mask from advanced. paint black on the mask to hide an area and white to restore it. if the photo itself changes colour, undo and select the mask first. keep edits reversible duplicate a layer before a major change. save the project before merging layers. to reuse one element, save the selected layer to your gallery. design masks">
+ <div class="guide-top"><span class="gicon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /> <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /> <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /> </svg></span><div><div class="meta">Design · 4 steps</div><h2>Work in layers</h2></div></div>
+ <p class="lede">Think of layers as transparent sheets. Put a photo at the bottom, a subject above it and a headline on top.</p>
+ <ol class="step-list">
+  <li id="work-in-layers-step-1"><span class="num" aria-hidden="true">1</span><div class="step"><h3>Find the right layer</h3><p>Tap a row in Layers. Toggle visibility to see what it contains, then rename it. Drag its handle to change the order. Lock the background to avoid moving it.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-009.webp&quot;,&quot;x&quot;:77.82,&quot;y&quot;:37.98,&quot;w&quot;:21.48,&quot;h&quot;:52.71,&quot;hint&quot;:&quot;Select a layer here. Use the eye to compare its effect.&quot;},{&quot;src&quot;:&quot;shots/sm/p-050.webp&quot;,&quot;x&quot;:77.82,&quot;y&quot;:39.53,&quot;w&quot;:21.83,&quot;h&quot;:51.16,&quot;hint&quot;:&quot;Select the text or image layer you want to replace.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-009.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Select a layer here. Use the eye to compare its effect."><span class="mark" style="left:77.82%;top:37.98%;width:21.48%;height:52.71%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Select a layer here. Use the eye to compare its effect.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="work-in-layers-step-2"><span class="num" aria-hidden="true">2</span><div class="step"><h3>Blend a second image</h3><p>Import a texture above the photo. Lower Opacity until the image beneath shows through. Hide and show the texture to compare the result.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-010.webp&quot;,&quot;x&quot;:77.82,&quot;y&quot;:34.88,&quot;w&quot;:18.66,&quot;h&quot;:61.24,&quot;hint&quot;:&quot;Pick a blend mode to change how layers interact.&quot;},{&quot;src&quot;:&quot;shots/sm/p-009.webp&quot;,&quot;x&quot;:86.97,&quot;y&quot;:24.81,&quot;w&quot;:12.68,&quot;h&quot;:9.3,&quot;hint&quot;:&quot;Lower opacity so the layer below shows through.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-010.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Pick a blend mode to change how layers interact."><span class="mark" style="left:77.82%;top:34.88%;width:18.66%;height:61.24%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Pick a blend mode to change how layers interact.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="work-in-layers-step-3"><span class="num" aria-hidden="true">3</span><div class="step"><h3>Hide part of a layer</h3><p>Add a Layer mask from Advanced. Paint black on the mask to hide an area and white to restore it. If the photo itself changes colour, undo and select the mask first.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-011.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Choose what the mask should show or hide."><span class="mark" style="left:0.7%;top:36.43%;width:28.52%;height:25.58%"></span></button>
+    <figcaption><span class="hint">Choose what the mask should show or hide.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="work-in-layers-step-4"><span class="num" aria-hidden="true">4</span><div class="step"><h3>Keep edits reversible</h3><p>Duplicate a layer before a major change. Save the project before merging layers. To reuse one element, save the selected layer to your gallery.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-007.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Save a copy as a ZIP to keep the layers editable."><span class="mark" style="left:10.56%;top:62.02%;width:24.65%;height:9.3%"></span></button>
+    <figcaption><span class="hint">Save a copy as a ZIP to keep the layers editable.</span></figcaption>
+   </figure>
+  </div></li>
+ </ol>
+ <div class="guide-end"><button class="done" type="button" data-done="work-in-layers" aria-pressed="false"><span class="tick"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /> </svg></span><span class="label">Mark as done</span></button><a class="to-top" href="#top">Back to top ↑</a></div>
+</article>
+<article class="guide" id="correct-light-and-colour" data-group="2" data-words="correct light and colour correct the photo first. then use a grade to give it a particular mood. read the histogram open correct. dark tones sit on the left and bright tones on the right. if a bright sky has lost detail, lower highlights. lift shadows gently to see more in dark clothing. adjust the wheels use separate wheels for shadows, midtones and highlights. for a sunset, try warming the highlights while keeping the darker areas slightly cool. move a little at a time. use curves on the master curve, lift the middle to brighten midtones. a shallow s increases contrast. use the red, green and blue curves separately to correct a colour cast. target a colour use the colour mixer and hue controls to shift a particular colour. use the colour warper for finer changes. check skin tones and neutral objects before saving. editing color correction grading">
+ <div class="guide-top"><span class="gicon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M10 5H3" /> <path d="M12 19H3" /> <path d="M14 3v4" /> <path d="M16 17v4" /> <path d="M21 12h-9" /> <path d="M21 19h-5" /> <path d="M21 5h-7" /> <path d="M8 10v4" /> <path d="M8 12H3" /> </svg></span><div><div class="meta">Editing · 4 steps</div><h2>Correct light and colour</h2></div></div>
+ <p class="lede">Correct the photo first. Then use a grade to give it a particular mood.</p>
+ <ol class="step-list">
+  <li id="correct-light-and-colour-step-1"><span class="num" aria-hidden="true">1</span><div class="step"><h3>Read the histogram</h3><p>Open Correct. Dark tones sit on the left and bright tones on the right. If a bright sky has lost detail, lower highlights. Lift shadows gently to see more in dark clothing.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-018.webp&quot;,&quot;x&quot;:19.72,&quot;y&quot;:0.78,&quot;w&quot;:5.63,&quot;h&quot;:7.75,&quot;hint&quot;:&quot;Open Adjust to start with light and contrast.&quot;},{&quot;src&quot;:&quot;shots/sm/p-019.webp&quot;,&quot;x&quot;:1.06,&quot;y&quot;:29.46,&quot;w&quot;:29.93,&quot;h&quot;:31.78,&quot;hint&quot;:&quot;Adjust brightness and contrast before changing colour.&quot;},{&quot;src&quot;:&quot;shots/sm/p-020.webp&quot;,&quot;x&quot;:0.7,&quot;y&quot;:32.56,&quot;w&quot;:30.63,&quot;h&quot;:55.04,&quot;hint&quot;:&quot;Fine-tune detail and tone with these sliders.&quot;},{&quot;src&quot;:&quot;shots/sm/p-022.webp&quot;,&quot;x&quot;:76.06,&quot;y&quot;:30.23,&quot;w&quot;:23.24,&quot;h&quot;:42.64,&quot;hint&quot;:&quot;Read the histogram from shadows on the left to highlights on the right.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-018.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Open Adjust to start with light and contrast."><span class="mark" style="left:19.72%;top:0.78%;width:5.63%;height:7.75%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 4" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 4" aria-pressed="false">2</button><button type="button" aria-label="Screenshot 3 of 4" aria-pressed="false">3</button><button type="button" aria-label="Screenshot 4 of 4" aria-pressed="false">4</button></span><span class="hint">Open Adjust to start with light and contrast.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="correct-light-and-colour-step-2"><span class="num" aria-hidden="true">2</span><div class="step"><h3>Adjust the wheels</h3><p>Use separate wheels for shadows, midtones and highlights. For a sunset, try warming the highlights while keeping the darker areas slightly cool. Move a little at a time.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-023.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Move the colour wheel controls to tint shadows and midtones."><span class="mark" style="left:1.06%;top:37.21%;width:32.04%;height:52.71%"></span></button>
+    <figcaption><span class="hint">Move the colour wheel controls to tint shadows and midtones.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="correct-light-and-colour-step-3"><span class="num" aria-hidden="true">3</span><div class="step"><h3>Use curves</h3><p>On the master curve, lift the middle to brighten midtones. A shallow S increases contrast. Use the red, green and blue curves separately to correct a colour cast.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-021.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Move a point on the curve to change the light."><span class="mark" style="left:5.28%;top:13.95%;width:31.34%;height:60.47%"></span></button>
+    <figcaption><span class="hint">Move a point on the curve to change the light.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="correct-light-and-colour-step-4"><span class="num" aria-hidden="true">4</span><div class="step"><h3>Target a colour</h3><p>Use the colour mixer and hue controls to shift a particular colour. Use the colour warper for finer changes. Check skin tones and neutral objects before saving.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-024.webp&quot;,&quot;x&quot;:0,&quot;y&quot;:31.01,&quot;w&quot;:35.21,&quot;h&quot;:63.57,&quot;hint&quot;:&quot;Move a point on the colour grid to adjust a specific hue.&quot;},{&quot;src&quot;:&quot;shots/sm/p-027.webp&quot;,&quot;x&quot;:11.27,&quot;y&quot;:18.6,&quot;w&quot;:63.38,&quot;h&quot;:76.74,&quot;hint&quot;:&quot;Check the finished grade across the sky, trees and water.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-024.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Move a point on the colour grid to adjust a specific hue."><span class="mark" style="left:0%;top:31.01%;width:35.21%;height:63.57%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Move a point on the colour grid to adjust a specific hue.</span></figcaption>
+   </figure>
+  </div></li>
+ </ol>
+ <div class="guide-end"><button class="done" type="button" data-done="correct-light-and-colour" aria-pressed="false"><span class="tick"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /> </svg></span><span class="label">Mark as done</span></button><a class="to-top" href="#top">Back to top ↑</a></div>
+</article>
+<article class="guide" id="make-passport-photos" data-group="4" data-words="make passport photos prepare one photo or a full sheet for printing. choose a size open passport photos from home. choose passport, visa / oci, pan card, stamp or custom. check the size required for your application. frame the face tap choose photo or take photo. centre the face between the crown and chin guides. adjust head size to match the required framing. pick a background choose plain and select the required colour. check that the edges of the hair and shoulders look natural. follow the issuing authority’s editing rules. prepare the print sheet under output, select single photo or a sheet such as 6×4 in or a4. print at actual size and measure one photo before cutting the sheet. documents id photo print sheet visa pan">
+ <div class="guide-top"><span class="gicon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M3 7V5a2 2 0 0 1 2-2h2" /> <path d="M17 3h2a2 2 0 0 1 2 2v2" /> <path d="M21 17v2a2 2 0 0 1-2 2h-2" /> <path d="M7 21H5a2 2 0 0 1-2-2v-2" /> <path d="M8 14s1.5 2 4 2 4-2 4-2" /> <path d="M9 9h.01" /> <path d="M15 9h.01" /> </svg></span><div><div class="meta">Documents · 4 steps</div><h2>Make passport photos</h2></div></div>
+ <p class="lede">Prepare one photo or a full sheet for printing.</p>
+ <ol class="step-list">
+  <li id="make-passport-photos-step-1"><span class="num" aria-hidden="true">1</span><div class="step"><h3>Choose a size</h3><p>Open Passport photos from Home. Choose Passport, Visa / OCI, PAN card, Stamp or Custom. Check the size required for your application.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-046.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Choose the required size preset."><span class="mark" style="left:34.86%;top:13.95%;width:64.08%;height:10.08%"></span></button>
+    <figcaption><span class="hint">Choose the required size preset.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="make-passport-photos-step-2"><span class="num" aria-hidden="true">2</span><div class="step"><h3>Frame the face</h3><p>Tap Choose photo or Take photo. Centre the face between the crown and chin guides. Adjust Head size to match the required framing.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-046.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Adjust head size using the crown and chin guides."><span class="mark" style="left:34.86%;top:32.56%;width:64.08%;height:10.08%"></span></button>
+    <figcaption><span class="hint">Adjust head size using the crown and chin guides.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="make-passport-photos-step-3"><span class="num" aria-hidden="true">3</span><div class="step"><h3>Pick a background</h3><p>Choose Plain and select the required colour. Check that the edges of the hair and shoulders look natural. Follow the issuing authority’s editing rules.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-047.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Pick a background that meets the application requirements."><span class="mark" style="left:34.51%;top:48.06%;width:64.79%;height:24.03%"></span></button>
+    <figcaption><span class="hint">Pick a background that meets the application requirements.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="make-passport-photos-step-4"><span class="num" aria-hidden="true">4</span><div class="step"><h3>Prepare the print sheet</h3><p>Under Output, select Single photo or a sheet such as 6×4 in or A4. Print at actual size and measure one photo before cutting the sheet.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-048.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Check the rows of photos before printing at actual size."><span class="mark" style="left:16.55%;top:17.83%;width:53.52%;height:75.97%"></span></button>
+    <figcaption><span class="hint">Check the rows of photos before printing at actual size.</span></figcaption>
+   </figure>
+  </div></li>
+ </ol>
+ <div class="guide-end"><button class="done" type="button" data-done="make-passport-photos" aria-pressed="false"><span class="tick"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /> </svg></span><span class="label">Mark as done</span></button><a class="to-top" href="#top">Back to top ↑</a></div>
+</article>
+<article class="guide" id="create-a-multi-page-pdf" data-group="4" data-words="create a multi-page pdf combine photos or scanned notes into one document. choose your pages from home, tap multi-page pdf. choose photos for saved images or camera to scan paper documents. add each page in photos, select the images in reading order. with camera, photograph one page at a time in even light. tap add after each page. review the document check the order. rotate sideways pages and crop out the desk. zoom in to make sure small text is readable. save the pdf tap create pdf. save the file, then reopen it to check the page count and the first and last pages. documents scanner scan documents">
+ <div class="guide-top"><span class="gicon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /> </svg></span><div><div class="meta">Documents · 4 steps</div><h2>Create a multi-page PDF</h2></div></div>
+ <p class="lede">Combine photos or scanned notes into one document.</p>
+ <ol class="step-list">
+  <li id="create-a-multi-page-pdf-step-1"><span class="num" aria-hidden="true">1</span><div class="step"><h3>Choose your pages</h3><p>From Home, tap Multi-page PDF. Choose Photos for saved images or Camera to scan paper documents.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-040.webp&quot;,&quot;x&quot;:28.87,&quot;y&quot;:29.46,&quot;w&quot;:17.25,&quot;h&quot;:32.56,&quot;hint&quot;:&quot;Tap Multi-page PDF to combine photos or scan pages.&quot;},{&quot;src&quot;:&quot;shots/sm/p-041.webp&quot;,&quot;x&quot;:8.45,&quot;y&quot;:45.74,&quot;w&quot;:82.75,&quot;h&quot;:19.38,&quot;hint&quot;:&quot;Choose Photos for saved pages or Camera to capture new ones.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-040.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Tap Multi-page PDF to combine photos or scan pages."><span class="mark" style="left:28.87%;top:29.46%;width:17.25%;height:32.56%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Tap Multi-page PDF to combine photos or scan pages.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="create-a-multi-page-pdf-step-2"><span class="num" aria-hidden="true">2</span><div class="step"><h3>Add each page</h3><p>In Photos, select the images in reading order. With Camera, photograph one page at a time in even light. Tap Add after each page.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-041.webp&quot;,&quot;x&quot;:51.06,&quot;y&quot;:45.74,&quot;w&quot;:40.49,&quot;h&quot;:19.38,&quot;hint&quot;:&quot;Use Camera to photograph pages one at a time.&quot;},{&quot;src&quot;:&quot;shots/sm/p-042.webp&quot;,&quot;x&quot;:7.75,&quot;y&quot;:18.6,&quot;w&quot;:46.48,&quot;h&quot;:40.31,&quot;hint&quot;:&quot;Check page order and add any missing pages.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-041.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Use Camera to photograph pages one at a time."><span class="mark" style="left:51.06%;top:45.74%;width:40.49%;height:19.38%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Use Camera to photograph pages one at a time.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="create-a-multi-page-pdf-step-3"><span class="num" aria-hidden="true">3</span><div class="step"><h3>Review the document</h3><p>Check the order. Rotate sideways pages and crop out the desk. Zoom in to make sure small text is readable.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-042.webp&quot;,&quot;x&quot;:7.75,&quot;y&quot;:18.6,&quot;w&quot;:46.48,&quot;h&quot;:40.31,&quot;hint&quot;:&quot;Check page order and add any missing pages.&quot;},{&quot;src&quot;:&quot;shots/sm/p-043.webp&quot;,&quot;x&quot;:7.75,&quot;y&quot;:41.86,&quot;w&quot;:84.15,&quot;h&quot;:19.38,&quot;hint&quot;:&quot;Choose a paper size and orientation in PDF settings.&quot;},{&quot;src&quot;:&quot;shots/sm/p-044.webp&quot;,&quot;x&quot;:7.39,&quot;y&quot;:68.99,&quot;w&quot;:85.21,&quot;h&quot;:22.48,&quot;hint&quot;:&quot;Set margins and fit each image to its page.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-042.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Check page order and add any missing pages."><span class="mark" style="left:7.75%;top:18.6%;width:46.48%;height:40.31%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 3" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 3" aria-pressed="false">2</button><button type="button" aria-label="Screenshot 3 of 3" aria-pressed="false">3</button></span><span class="hint">Check page order and add any missing pages.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="create-a-multi-page-pdf-step-4"><span class="num" aria-hidden="true">4</span><div class="step"><h3>Save the PDF</h3><p>Tap Create PDF. Save the file, then reopen it to check the page count and the first and last pages.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-045.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Open the finished PDF to check it before sharing."><span class="mark" style="left:29.58%;top:77.52%;width:41.55%;height:19.38%"></span></button>
+    <figcaption><span class="hint">Open the finished PDF to check it before sharing.</span></figcaption>
+   </figure>
+  </div></li>
+ </ol>
+ <div class="guide-end"><button class="done" type="button" data-done="create-a-multi-page-pdf" aria-pressed="false"><span class="tick"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /> </svg></span><span class="label">Mark as done</span></button><a class="to-top" href="#top">Back to top ↑</a></div>
+</article>
+<article class="guide" id="design-a-carousel" data-group="3" data-words="design a carousel build an instagram post with multiple slides. start a carousel tap new project, then carousel. pick a size for the slides. for a portrait post, try 1080 × 1350 pixels per slide. lay out the slides give the cover a short headline. use one idea per slide and keep important text away from the edges. turn on snap to line up headings. export in order choose file → export carousel slides. review the images in order before selecting them for your post. design ">
+ <div class="guide-top"><span class="gicon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m22 11-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16" /> <path d="M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2" /> <circle cx="13" cy="7" r="1" fill="currentColor" /> <rect x="8" y="2" width="14" height="14" rx="2" /> </svg></span><div><div class="meta">Design · 3 steps</div><h2>Design a carousel</h2></div></div>
+ <p class="lede">Build an Instagram post with multiple slides.</p>
+ <ol class="step-list">
+  <li id="design-a-carousel-step-1"><span class="num" aria-hidden="true">1</span><div class="step"><h3>Start a carousel</h3><p>Tap New project, then Carousel. Pick a size for the slides. For a portrait post, try 1080 × 1350 pixels per slide.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-051.webp&quot;,&quot;x&quot;:9.51,&quot;y&quot;:22.48,&quot;w&quot;:80.28,&quot;h&quot;:25.58,&quot;hint&quot;:&quot;Choose slide orientation and width for your carousel.&quot;},{&quot;src&quot;:&quot;shots/sm/p-052.webp&quot;,&quot;x&quot;:9.15,&quot;y&quot;:29.46,&quot;w&quot;:82.04,&quot;h&quot;:61.24,&quot;hint&quot;:&quot;Choose a layout for your slides.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-051.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Choose slide orientation and width for your carousel."><span class="mark" style="left:9.51%;top:22.48%;width:80.28%;height:25.58%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Choose slide orientation and width for your carousel.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="design-a-carousel-step-2"><span class="num" aria-hidden="true">2</span><div class="step"><h3>Lay out the slides</h3><p>Give the cover a short headline. Use one idea per slide and keep important text away from the edges. Turn on Snap to line up headings.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-053.webp&quot;,&quot;x&quot;:20.77,&quot;y&quot;:26.36,&quot;w&quot;:64.44,&quot;h&quot;:62.02,&quot;hint&quot;:&quot;Use the vertical guides to keep each slide separate.&quot;},{&quot;src&quot;:&quot;shots/sm/p-054.webp&quot;,&quot;x&quot;:28.52,&quot;y&quot;:26.36,&quot;w&quot;:19.72,&quot;h&quot;:67.44,&quot;hint&quot;:&quot;Place the cover design inside the first slide.&quot;},{&quot;src&quot;:&quot;shots/sm/p-055.webp&quot;,&quot;x&quot;:8.45,&quot;y&quot;:20.16,&quot;w&quot;:69.01,&quot;h&quot;:68.99,&quot;hint&quot;:&quot;Check that each design stays inside its own slide.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-053.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Use the vertical guides to keep each slide separate."><span class="mark" style="left:20.77%;top:26.36%;width:64.44%;height:62.02%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 3" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 3" aria-pressed="false">2</button><button type="button" aria-label="Screenshot 3 of 3" aria-pressed="false">3</button></span><span class="hint">Use the vertical guides to keep each slide separate.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="design-a-carousel-step-3"><span class="num" aria-hidden="true">3</span><div class="step"><h3>Export in order</h3><p>Choose File → Export carousel slides. Review the images in order before selecting them for your post.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-056.webp&quot;,&quot;x&quot;:55.99,&quot;y&quot;:89.92,&quot;w&quot;:8.1,&quot;h&quot;:9.3,&quot;hint&quot;:&quot;Tap Export when the slides are ready.&quot;},{&quot;src&quot;:&quot;shots/sm/p-057.webp&quot;,&quot;x&quot;:7.75,&quot;y&quot;:42.64,&quot;w&quot;:85.21,&quot;h&quot;:15.5,&quot;hint&quot;:&quot;Select Separate slides to save individual images.&quot;},{&quot;src&quot;:&quot;shots/sm/p-058.webp&quot;,&quot;x&quot;:7.75,&quot;y&quot;:84.5,&quot;w&quot;:84.86,&quot;h&quot;:12.4,&quot;hint&quot;:&quot;Export the slides after checking size and format.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-056.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Tap Export when the slides are ready."><span class="mark" style="left:55.99%;top:89.92%;width:8.1%;height:9.3%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 3" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 3" aria-pressed="false">2</button><button type="button" aria-label="Screenshot 3 of 3" aria-pressed="false">3</button></span><span class="hint">Tap Export when the slides are ready.</span></figcaption>
+   </figure>
+  </div></li>
+ </ol>
+ <div class="guide-end"><button class="done" type="button" data-done="design-a-carousel" aria-pressed="false"><span class="tick"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /> </svg></span><span class="label">Mark as done</span></button><a class="to-top" href="#top">Back to top ↑</a></div>
+</article>
+<article class="guide" id="choose-your-export" data-group="5" data-words="choose your export save an editable project first. use file &gt; export to make the version someone else will receive. for sharing choose jpg for photographs, png for transparent artwork or crisp graphics, and webp for a compact web image. if a recipient cannot open webp, send a jpg or png instead. for editing and print choose psd (pro) to carry layers into another editor. check compatibility after opening. use pdf for documents, tiff when requested by a printer, or bmp for a plain bitmap. set the size keep width and height linked to preserve proportions. use 100% for the current dimensions or 50% for half the width and height. tap export and choose a destination. check the result if a layer is missing, check its visibility and opacity. if transparency looks white, check for a visible background and export png. keep the project zip until you have checked the final file. saving ">
+ <div class="guide-top"><span class="gicon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 15V3" /> <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /> <path d="m7 10 5 5 5-5" /> </svg></span><div><div class="meta">Saving · 4 steps</div><h2>Choose your export</h2></div></div>
+ <p class="lede">Save an editable project first. Use File &gt; Export to make the version someone else will receive.</p>
+ <ol class="step-list">
+  <li id="choose-your-export-step-1"><span class="num" aria-hidden="true">1</span><div class="step"><h3>For sharing</h3><p>Choose JPG for photographs, PNG for transparent artwork or crisp graphics, and WebP for a compact web image. If a recipient cannot open WebP, send a JPG or PNG instead.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-008.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Choose JPG to share a photo."><span class="mark" style="left:41.2%;top:23.26%;width:11.97%;height:13.18%"></span></button>
+    <figcaption><span class="hint">Choose JPG to share a photo.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="choose-your-export-step-2"><span class="num" aria-hidden="true">2</span><div class="step"><h3>For editing and print</h3><p>Choose PSD (Pro) to carry layers into another editor. Check compatibility after opening. Use PDF for documents, TIFF when requested by a printer, or BMP for a plain bitmap.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-008.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Check the available document and print formats."><span class="mark" style="left:29.58%;top:22.48%;width:45.42%;height:25.58%"></span></button>
+    <figcaption><span class="hint">Check the available document and print formats.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="choose-your-export-step-3"><span class="num" aria-hidden="true">3</span><div class="step"><h3>Set the size</h3><p>Keep width and height linked to preserve proportions. Use 100% for the current dimensions or 50% for half the width and height. Tap Export and choose a destination.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-008.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Link the dimensions and choose a scale."><span class="mark" style="left:29.58%;top:51.94%;width:45.42%;height:20.16%"></span></button>
+    <figcaption><span class="hint">Link the dimensions and choose a scale.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="choose-your-export-step-4"><span class="num" aria-hidden="true">4</span><div class="step"><h3>Check the result</h3><p>If a layer is missing, check its visibility and opacity. If transparency looks white, check for a visible background and export PNG. Keep the project ZIP until you have checked the final file.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-033.webp" width="1280" height="581" loading="lazy" decoding="async" alt="The checkerboard shows transparency around the car."><span class="mark" style="left:37.32%;top:34.11%;width:38.73%;height:49.61%"></span></button>
+    <figcaption><span class="hint">The checkerboard shows transparency around the car.</span></figcaption>
+   </figure>
+  </div></li>
+ </ol>
+ <div class="guide-end"><button class="done" type="button" data-done="choose-your-export" aria-pressed="false"><span class="tick"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /> </svg></span><span class="label">Mark as done</span></button><a class="to-top" href="#top">Back to top ↑</a></div>
+</article>
+<article class="guide" id="open-working-files" data-group="1" data-words="open working files use the file menu to resume an edit, bring in a camera original or build a design around a document. evopix projects choose open evopix project and select your saved zip without unpacking it. check that your layers are present before you continue. psd mockups choose open psd and check the layer list. hide a layer to identify its contents. import your artwork above the surface you want to cover, then use transform to position it. check fonts and effects against the original. raw and dng choose open raw / dng and select a camera file. start with exposure and highlights before adding a colour grade. camera support can vary, so test one file before a large shoot. pdf pages and photos choose open pdf and pick the page you want to edit. use open image for jpeg or png files. to place another photo inside the current project, use import on the toolbar. basics ">
+ <div class="guide-top"><span class="gicon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <circle cx="10" cy="12" r="2" /> <path d="m20 17-1.296-1.296a2.41 2.41 0 0 0-3.408 0L9 22" /> </svg></span><div><div class="meta">Basics · 4 steps</div><h2>Open working files</h2></div></div>
+ <p class="lede">Use the File menu to resume an edit, bring in a camera original or build a design around a document.</p>
+ <ol class="step-list">
+  <li id="open-working-files-step-1"><span class="num" aria-hidden="true">1</span><div class="step"><h3>Evopix projects</h3><p>Choose Open Evopix project and select your saved ZIP without unpacking it. Check that your layers are present before you continue.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-007.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Open the saved Evopix project ZIP."><span class="mark" style="left:10.92%;top:47.29%;width:25.35%;height:8.53%"></span></button>
+    <figcaption><span class="hint">Open the saved Evopix project ZIP.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="open-working-files-step-2"><span class="num" aria-hidden="true">2</span><div class="step"><h3>PSD mockups</h3><p>Choose Open PSD and check the layer list. Hide a layer to identify its contents. Import your artwork above the surface you want to cover, then use Transform to position it. Check fonts and effects against the original.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-001.webp&quot;,&quot;x&quot;:50.7,&quot;y&quot;:67.44,&quot;w&quot;:20.42,&quot;h&quot;:18.6,&quot;hint&quot;:&quot;Choose PSD mockup to open a layered file.&quot;},{&quot;src&quot;:&quot;shots/sm/p-009.webp&quot;,&quot;x&quot;:77.82,&quot;y&quot;:37.98,&quot;w&quot;:21.48,&quot;h&quot;:52.71,&quot;hint&quot;:&quot;Select a layer here. Use the eye to compare its effect.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-001.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Choose PSD mockup to open a layered file."><span class="mark" style="left:50.7%;top:67.44%;width:20.42%;height:18.6%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Choose PSD mockup to open a layered file.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="open-working-files-step-3"><span class="num" aria-hidden="true">3</span><div class="step"><h3>RAW and DNG</h3><p>Choose Open RAW / DNG and select a camera file. Start with exposure and highlights before adding a colour grade. Camera support can vary, so test one file before a large shoot.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-001.webp&quot;,&quot;x&quot;:71.48,&quot;y&quot;:67.44,&quot;w&quot;:20.77,&quot;h&quot;:18.6,&quot;hint&quot;:&quot;Select RAW / DNG to open a camera file.&quot;},{&quot;src&quot;:&quot;shots/sm/p-019.webp&quot;,&quot;x&quot;:1.06,&quot;y&quot;:29.46,&quot;w&quot;:29.93,&quot;h&quot;:31.78,&quot;hint&quot;:&quot;Adjust brightness and contrast before changing colour.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-001.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Select RAW / DNG to open a camera file."><span class="mark" style="left:71.48%;top:67.44%;width:20.77%;height:18.6%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Select RAW / DNG to open a camera file.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="open-working-files-step-4"><span class="num" aria-hidden="true">4</span><div class="step"><h3>PDF pages and photos</h3><p>Choose Open PDF and pick the page you want to edit. Use Open image for JPEG or PNG files. To place another photo inside the current project, use Import on the toolbar.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-001.webp&quot;,&quot;x&quot;:28.87,&quot;y&quot;:67.44,&quot;w&quot;:20.77,&quot;h&quot;:18.6,&quot;hint&quot;:&quot;Choose PDF and pick a page.&quot;},{&quot;src&quot;:&quot;shots/sm/p-007.webp&quot;,&quot;x&quot;:10.56,&quot;y&quot;:15.5,&quot;w&quot;:24.65,&quot;h&quot;:8.53,&quot;hint&quot;:&quot;Use Open image for a photo.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-001.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Choose PDF and pick a page."><span class="mark" style="left:28.87%;top:67.44%;width:20.77%;height:18.6%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Choose PDF and pick a page.</span></figcaption>
+   </figure>
+  </div></li>
+ </ol>
+ <div class="guide-end"><button class="done" type="button" data-done="open-working-files" aria-pressed="false"><span class="tick"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /> </svg></span><span class="label">Mark as done</span></button><a class="to-top" href="#top">Back to top ↑</a></div>
+</article>
+<article class="guide" id="select-with-precision" data-group="2" data-words="select with precision a selection limits an edit to one part of the image. use a simple outline first, then refine it. choose the outline use a shape selection for a rectangle or circle. use lasso to trace an irregular area with your finger. for smooth curves or hard product edges, try the pen tool. refine the boundary start with new. use + to include missed areas and – to remove background caught inside the outline. zoom in around hair, spokes and narrow gaps. use the selected pixels copy and paste the selection to isolate it, or crop the canvas to the selected area. choose deselect before editing the entire image. try a product cutout select a bottle. subtract any background inside its handle. place the cutout over a contrasting colour and check for a pale fringe before saving a transparent png. editing ">
+ <div class="guide-top"><span class="gicon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="12" cy="12" r="3" /> <path d="M3 7V5a2 2 0 0 1 2-2h2" /> <path d="M17 3h2a2 2 0 0 1 2 2v2" /> <path d="M21 17v2a2 2 0 0 1-2 2h-2" /> <path d="M7 21H5a2 2 0 0 1-2-2v-2" /> </svg></span><div><div class="meta">Editing · 4 steps</div><h2>Select with precision</h2></div></div>
+ <p class="lede">A selection limits an edit to one part of the image. Use a simple outline first, then refine it.</p>
+ <ol class="step-list">
+  <li id="select-with-precision-step-1"><span class="num" aria-hidden="true">1</span><div class="step"><h3>Choose the outline</h3><p>Use a shape selection for a rectangle or circle. Use Lasso to trace an irregular area with your finger. For smooth curves or hard product edges, try the Pen tool.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-030.webp&quot;,&quot;x&quot;:0.7,&quot;y&quot;:29.46,&quot;w&quot;:34.15,&quot;h&quot;:61.24,&quot;hint&quot;:&quot;Choose a selection shape and draw it over the photo.&quot;},{&quot;src&quot;:&quot;shots/sm/p-017.webp&quot;,&quot;x&quot;:29.93,&quot;y&quot;:30.23,&quot;w&quot;:26.76,&quot;h&quot;:36.43,&quot;hint&quot;:&quot;Place Pen points along the shape you want to trace.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-030.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Choose a selection shape and draw it over the photo."><span class="mark" style="left:0.7%;top:29.46%;width:34.15%;height:61.24%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Choose a selection shape and draw it over the photo.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="select-with-precision-step-2"><span class="num" aria-hidden="true">2</span><div class="step"><h3>Refine the boundary</h3><p>Start with New. Use + to include missed areas and – to remove background caught inside the outline. Zoom in around hair, spokes and narrow gaps.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-028.webp&quot;,&quot;x&quot;:1.41,&quot;y&quot;:47.29,&quot;w&quot;:32.75,&quot;h&quot;:14.73,&quot;hint&quot;:&quot;Adjust tolerance to include more or fewer similar colours.&quot;},{&quot;src&quot;:&quot;shots/sm/p-029.webp&quot;,&quot;x&quot;:16.9,&quot;y&quot;:31.78,&quot;w&quot;:48.94,&quot;h&quot;:54.26,&quot;hint&quot;:&quot;Check the selected area against the landscape.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-028.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Adjust tolerance to include more or fewer similar colours."><span class="mark" style="left:1.41%;top:47.29%;width:32.75%;height:14.73%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Adjust tolerance to include more or fewer similar colours.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="select-with-precision-step-3"><span class="num" aria-hidden="true">3</span><div class="step"><h3>Use the selected pixels</h3><p>Copy and paste the selection to isolate it, or crop the canvas to the selected area. Choose Deselect before editing the entire image.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-030.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Tap Deselect after using your selection."><span class="mark" style="left:29.93%;top:8.53%;width:7.39%;height:8.53%"></span></button>
+    <figcaption><span class="hint">Tap Deselect after using your selection.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="select-with-precision-step-4"><span class="num" aria-hidden="true">4</span><div class="step"><h3>Try a product cutout</h3><p>Select a bottle. Subtract any background inside its handle. Place the cutout over a contrasting colour and check for a pale fringe before saving a transparent PNG.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-031.webp&quot;,&quot;x&quot;:1.06,&quot;y&quot;:37.21,&quot;w&quot;:32.75,&quot;h&quot;:43.41,&quot;hint&quot;:&quot;Choose the subject type before removing the background.&quot;},{&quot;src&quot;:&quot;shots/sm/p-033.webp&quot;,&quot;x&quot;:37.32,&quot;y&quot;:34.11,&quot;w&quot;:38.73,&quot;h&quot;:49.61,&quot;hint&quot;:&quot;The checkerboard shows transparency around the car.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-031.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Choose the subject type before removing the background."><span class="mark" style="left:1.06%;top:37.21%;width:32.75%;height:43.41%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Choose the subject type before removing the background.</span></figcaption>
+   </figure>
+  </div></li>
+ </ol>
+ <div class="guide-end"><button class="done" type="button" data-done="select-with-precision" aria-pressed="false"><span class="tick"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /> </svg></span><span class="label">Mark as done</span></button><a class="to-top" href="#top">Back to top ↑</a></div>
+</article>
+<article class="guide" id="shape-a-design" data-group="3" data-words="shape a design make a poster with editable lettering, clean edges and a code people can scan. draw a path use pen to place points along a straight edge. use curved segments around rounded corners. close the outline and use it for a shape or selection. fewer points usually give smoother curves. place the artwork use transform for size and position. try 3d warp to match a sign to a wall in perspective. use liquify for small local changes to a shape. edit text use text to add a headline or go to settings &gt; fonts &gt; import font for .ttf or .otf files. advanced &gt; text layers can extract lettering from a screenshot into editable text. proofread names and numbers after extraction. finish the layout use stroke for an outline, or shadow &amp; reflection for depth. generate a qr code for a link or a barcode for compatible data. keep clear space around it and scan the exported copy. design ">
+ <div class="guide-top"><span class="gicon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 4v16" /> <path d="M4 7V5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v2" /> <path d="M9 20h6" /> </svg></span><div><div class="meta">Design · 4 steps</div><h2>Shape a design</h2></div></div>
+ <p class="lede">Make a poster with editable lettering, clean edges and a code people can scan.</p>
+ <ol class="step-list">
+  <li id="shape-a-design-step-1"><span class="num" aria-hidden="true">1</span><div class="step"><h3>Draw a path</h3><p>Use Pen to place points along a straight edge. Use curved segments around rounded corners. Close the outline and use it for a shape or selection. Fewer points usually give smoother curves.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-017.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Place Pen points along the shape you want to trace."><span class="mark" style="left:29.93%;top:30.23%;width:26.76%;height:36.43%"></span></button>
+    <figcaption><span class="hint">Place Pen points along the shape you want to trace.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="shape-a-design-step-2"><span class="num" aria-hidden="true">2</span><div class="step"><h3>Place the artwork</h3><p>Use Transform for size and position. Try 3D Warp to match a sign to a wall in perspective. Use Liquify for small local changes to a shape.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-012.webp&quot;,&quot;x&quot;:30.28,&quot;y&quot;:22.48,&quot;w&quot;:28.17,&quot;h&quot;:75.19,&quot;hint&quot;:&quot;Drag the handles to resize the artwork.&quot;},{&quot;src&quot;:&quot;shots/sm/p-016.webp&quot;,&quot;x&quot;:1.06,&quot;y&quot;:23.26,&quot;w&quot;:30.63,&quot;h&quot;:37.21,&quot;hint&quot;:&quot;Try a warp preset to change the perspective.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-012.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Drag the handles to resize the artwork."><span class="mark" style="left:30.28%;top:22.48%;width:28.17%;height:75.19%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Drag the handles to resize the artwork.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="shape-a-design-step-3"><span class="num" aria-hidden="true">3</span><div class="step"><h3>Edit text</h3><p>Use Text to add a headline or go to Settings → Fonts → Import font for .ttf or .otf files. Advanced → Text layers can extract lettering from a screenshot into editable text. Proofread names and numbers after extraction.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-013.webp&quot;,&quot;x&quot;:1.06,&quot;y&quot;:60.47,&quot;w&quot;:30.28,&quot;h&quot;:34.88,&quot;hint&quot;:&quot;Preview a font before adding your headline.&quot;},{&quot;src&quot;:&quot;shots/sm/p-014.webp&quot;,&quot;x&quot;:2.82,&quot;y&quot;:36.43,&quot;w&quot;:25.7,&quot;h&quot;:40.31,&quot;hint&quot;:&quot;Adjust the text angle and alignment.&quot;},{&quot;src&quot;:&quot;shots/sm/p-015.webp&quot;,&quot;x&quot;:1.06,&quot;y&quot;:63.57,&quot;w&quot;:31.34,&quot;h&quot;:24.81,&quot;hint&quot;:&quot;Choose the outline colour and width.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-013.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Preview a font before adding your headline."><span class="mark" style="left:1.06%;top:60.47%;width:30.28%;height:34.88%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 3" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 3" aria-pressed="false">2</button><button type="button" aria-label="Screenshot 3 of 3" aria-pressed="false">3</button></span><span class="hint">Preview a font before adding your headline.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="shape-a-design-step-4"><span class="num" aria-hidden="true">4</span><div class="step"><h3>Finish the layout</h3><p>Use Stroke for an outline, or Shadow &amp; reflection for depth. Generate a QR code for a link or a barcode for compatible data. Keep clear space around it and scan the exported copy.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-050.webp&quot;,&quot;x&quot;:78.17,&quot;y&quot;:37.21,&quot;w&quot;:21.13,&quot;h&quot;:55.81,&quot;hint&quot;:&quot;Select the layer you want to style.&quot;},{&quot;src&quot;:&quot;shots/sm/p-032.webp&quot;,&quot;x&quot;:11.62,&quot;y&quot;:34.88,&quot;w&quot;:23.59,&quot;h&quot;:17.83,&quot;hint&quot;:&quot;Choose Stroke or Shadow and reflection for the selected layer.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-050.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Select the layer you want to style."><span class="mark" style="left:78.17%;top:37.21%;width:21.13%;height:55.81%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Select the layer you want to style.</span></figcaption>
+   </figure>
+  </div></li>
+ </ol>
+ <div class="guide-end"><button class="done" type="button" data-done="shape-a-design" aria-pressed="false"><span class="tick"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /> </svg></span><span class="label">Mark as done</span></button><a class="to-top" href="#top">Back to top ↑</a></div>
+</article>
+<article class="guide" id="clean-up-a-photo" data-group="2" data-words="clean up a photo choose the tool based on what you want to keep. work on a duplicate layer while you experiment. keep the subject use background remover to isolate a person, vehicle, animal or product. check edges against a solid layer. hide that layer before exporting a transparent png. remove a distraction use object remover on the unwanted item. for a small patch such as litter on a path, try generative fill (pro). inspect repeating details like bricks or railings and retry with a smaller area if needed. replace the sky open sky and choose a clear, cloudy, rainy, foggy, sunrise or sunset look. match the direction of light to the scene. inspect fine branches and rooflines at high zoom. prepare a larger image try upscale if you need more pixels. compare details at the same viewing size. check small lettering and faces carefully before printing. editing retouch portrait background remover">
+ <div class="guide-top"><span class="gicon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M21 21H8a2 2 0 0 1-1.42-.587l-3.994-3.999a2 2 0 0 1 0-2.828l10-10a2 2 0 0 1 2.829 0l5.999 6a2 2 0 0 1 0 2.828L12.834 21" /> <path d="m5.082 11.09 8.828 8.828" /> </svg></span><div><div class="meta">Editing · 4 steps</div><h2>Clean up a photo</h2></div></div>
+ <p class="lede">Choose the tool based on what you want to keep. Work on a duplicate layer while you experiment.</p>
+ <ol class="step-list">
+  <li id="clean-up-a-photo-step-1"><span class="num" aria-hidden="true">1</span><div class="step"><h3>Keep the subject</h3><p>Use Background remover to isolate a person, vehicle, animal or product. Check edges against a solid layer. Hide that layer before exporting a transparent PNG.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-032.webp&quot;,&quot;x&quot;:24.65,&quot;y&quot;:49.61,&quot;w&quot;:10.92,&quot;h&quot;:19.38,&quot;hint&quot;:&quot;Choose Background remover in Advanced tools.&quot;},{&quot;src&quot;:&quot;shots/sm/p-031.webp&quot;,&quot;x&quot;:1.06,&quot;y&quot;:37.21,&quot;w&quot;:32.75,&quot;h&quot;:43.41,&quot;hint&quot;:&quot;Choose the subject type before removing the background.&quot;},{&quot;src&quot;:&quot;shots/sm/p-033.webp&quot;,&quot;x&quot;:37.32,&quot;y&quot;:34.11,&quot;w&quot;:38.73,&quot;h&quot;:49.61,&quot;hint&quot;:&quot;The checkerboard shows transparency around the car.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-032.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Choose Background remover in Advanced tools."><span class="mark" style="left:24.65%;top:49.61%;width:10.92%;height:19.38%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 3" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 3" aria-pressed="false">2</button><button type="button" aria-label="Screenshot 3 of 3" aria-pressed="false">3</button></span><span class="hint">Choose Background remover in Advanced tools.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="clean-up-a-photo-step-2"><span class="num" aria-hidden="true">2</span><div class="step"><h3>Remove a distraction</h3><p>Use Object remover on the unwanted item. For a small patch such as litter on a path, try Generative fill (Pro). Inspect repeating details like bricks or railings and retry with a smaller area if needed.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-032.webp&quot;,&quot;x&quot;:23.24,&quot;y&quot;:70.54,&quot;w&quot;:11.97,&quot;h&quot;:18.6,&quot;hint&quot;:&quot;Choose Object remover to mark a distraction.&quot;},{&quot;src&quot;:&quot;shots/sm/p-038.webp&quot;,&quot;x&quot;:4.93,&quot;y&quot;:41.86,&quot;w&quot;:13.38,&quot;h&quot;:18.6,&quot;hint&quot;:&quot;Choose Heal or Clone stamp for a small repair.&quot;},{&quot;src&quot;:&quot;shots/sm/p-039.webp&quot;,&quot;x&quot;:77.11,&quot;y&quot;:36.43,&quot;w&quot;:22.54,&quot;h&quot;:13.95,&quot;hint&quot;:&quot;Select the photo layer before retouching.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-032.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Choose Object remover to mark a distraction."><span class="mark" style="left:23.24%;top:70.54%;width:11.97%;height:18.6%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 3" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 3" aria-pressed="false">2</button><button type="button" aria-label="Screenshot 3 of 3" aria-pressed="false">3</button></span><span class="hint">Choose Object remover to mark a distraction.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="clean-up-a-photo-step-3"><span class="num" aria-hidden="true">3</span><div class="step"><h3>Replace the sky</h3><p>Open Sky and choose a clear, cloudy, rainy, foggy, sunrise or sunset look. Match the direction of light to the scene. Inspect fine branches and rooflines at high zoom.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-034.webp&quot;,&quot;x&quot;:1.06,&quot;y&quot;:38.76,&quot;w&quot;:32.75,&quot;h&quot;:55.81,&quot;hint&quot;:&quot;Choose a sky that matches the lighting in the photo.&quot;},{&quot;src&quot;:&quot;shots/sm/p-035.webp&quot;,&quot;x&quot;:1.06,&quot;y&quot;:40.31,&quot;w&quot;:29.58,&quot;h&quot;:12.4,&quot;hint&quot;:&quot;Choose whether to adjust just the sky or the whole photo.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-034.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Choose a sky that matches the lighting in the photo."><span class="mark" style="left:1.06%;top:38.76%;width:32.75%;height:55.81%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Choose a sky that matches the lighting in the photo.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="clean-up-a-photo-step-4"><span class="num" aria-hidden="true">4</span><div class="step"><h3>Prepare a larger image</h3><p>Try Upscale if you need more pixels. Compare details at the same viewing size. Check small lettering and faces carefully before printing.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-036.webp&quot;,&quot;x&quot;:0.7,&quot;y&quot;:36.43,&quot;w&quot;:29.93,&quot;h&quot;:39.53,&quot;hint&quot;:&quot;Set the enlargement and sharpness before upscaling.&quot;},{&quot;src&quot;:&quot;shots/sm/p-037.webp&quot;,&quot;x&quot;:19.01,&quot;y&quot;:19.38,&quot;w&quot;:64.08,&quot;h&quot;:75.19,&quot;hint&quot;:&quot;Inspect the outlines and road texture after enlarging.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-036.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Set the enlargement and sharpness before upscaling."><span class="mark" style="left:0.7%;top:36.43%;width:29.93%;height:39.53%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Set the enlargement and sharpness before upscaling.</span></figcaption>
+   </figure>
+  </div></li>
+ </ol>
+ <div class="guide-end"><button class="done" type="button" data-done="clean-up-a-photo" aria-pressed="false"><span class="tick"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /> </svg></span><span class="label">Mark as done</span></button><a class="to-top" href="#top">Back to top ↑</a></div>
+</article>
+<article class="guide" id="reuse-a-look" data-group="2" data-words="reuse a look keep a series consistent by reusing a colour treatment and a small set of design colours. try a lut a lookup table (lut) remaps colours. open grade and preview a built-in look or import your own .cube file. use strength to dial back the look. check faces before applying it to the rest of a series. save a colour profile give the profile a descriptive name such as evening market. choose the adjustments to include and save. try the profile on a second photo and correct exposure for that frame. build a palette choose a colour from the wheel or a preset. for a gradient, choose a type such as radial, set the colours and save the preset. keep text over the quieter end of the gradient. create a greeting start with a greeting template or a blank portrait canvas. add a photo, name and message. look in the in-app library for arrows, bursts or abstract artwork. export a jpg to share. editing ">
+ <div class="guide-top"><span class="gicon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" /> <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" /> <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" /> <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" /> <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" /> </svg></span><div><div class="meta">Editing · 4 steps</div><h2>Reuse a look</h2></div></div>
+ <p class="lede">Keep a series consistent by reusing a colour treatment and a small set of design colours.</p>
+ <ol class="step-list">
+  <li id="reuse-a-look-step-1"><span class="num" aria-hidden="true">1</span><div class="step"><h3>Try a LUT</h3><p>A lookup table (LUT) remaps colours. Open Grade and preview a built-in look or import your own .cube file. Use Strength to dial back the look. Check faces before applying it to the rest of a series.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-025.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Import a LUT or preview a built-in look."><span class="mark" style="left:1.06%;top:44.96%;width:33.45%;height:47.29%"></span></button>
+    <figcaption><span class="hint">Import a LUT or preview a built-in look.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="reuse-a-look-step-2"><span class="num" aria-hidden="true">2</span><div class="step"><h3>Save a colour profile</h3><p>Give the profile a descriptive name such as Evening market. Choose the adjustments to include and save. Try the profile on a second photo and correct exposure for that frame.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-026.webp&quot;,&quot;x&quot;:1.06,&quot;y&quot;:52.71,&quot;w&quot;:33.8,&quot;h&quot;:13.95,&quot;hint&quot;:&quot;Save a colour profile to reuse the adjustments.&quot;},{&quot;src&quot;:&quot;shots/sm/p-027.webp&quot;,&quot;x&quot;:11.27,&quot;y&quot;:18.6,&quot;w&quot;:63.38,&quot;h&quot;:76.74,&quot;hint&quot;:&quot;Check the finished grade across the sky, trees and water.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-026.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Save a colour profile to reuse the adjustments."><span class="mark" style="left:1.06%;top:52.71%;width:33.8%;height:13.95%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Save a colour profile to reuse the adjustments.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="reuse-a-look-step-3"><span class="num" aria-hidden="true">3</span><div class="step"><h3>Build a palette</h3><p>Choose a colour from the wheel or a preset. For a gradient, choose a type such as Radial, set the colours and save the preset. Keep text over the quieter end of the gradient.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-015.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Use a consistent set of swatches for your lettering."><span class="mark" style="left:0.7%;top:68.22%;width:30.99%;height:13.95%"></span></button>
+    <figcaption><span class="hint">Use a consistent set of swatches for your lettering.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="reuse-a-look-step-4"><span class="num" aria-hidden="true">4</span><div class="step"><h3>Create a greeting</h3><p>Start with a greeting template or a blank portrait canvas. Add a photo, name and message. Look in the in-app library for arrows, bursts or abstract artwork. Export a JPG to share.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-049.webp&quot;,&quot;x&quot;:9.86,&quot;y&quot;:29.46,&quot;w&quot;:86.62,&quot;h&quot;:14.73,&quot;hint&quot;:&quot;Filter templates by the kind of design you want.&quot;},{&quot;src&quot;:&quot;shots/sm/p-050.webp&quot;,&quot;x&quot;:77.82,&quot;y&quot;:39.53,&quot;w&quot;:21.83,&quot;h&quot;:51.16,&quot;hint&quot;:&quot;Select the text or image layer you want to replace.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-049.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Filter templates by the kind of design you want."><span class="mark" style="left:9.86%;top:29.46%;width:86.62%;height:14.73%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Filter templates by the kind of design you want.</span></figcaption>
+   </figure>
+  </div></li>
+ </ol>
+ <div class="guide-end"><button class="done" type="button" data-done="reuse-a-look" aria-pressed="false"><span class="tick"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /> </svg></span><span class="label">Mark as done</span></button><a class="to-top" href="#top">Back to top ↑</a></div>
+</article>
+<article class="guide" id="set-up-your-workspace" data-group="1" data-words="set up your workspace evopix runs on android 10 and newer. open settings from the gear on home to make the editor comfortable on your screen. navigate without drawing pinch to zoom. drag with two fingers to move around the image. for one-handed use, switch on pan first. use fit to see the full composition or 100% to check an edge. make room for the canvas turn your device sideways for wide artwork. use the top bar to collapse panels, then bring them back to edit. try the light and dark themes to see which suits your surroundings. connect a keyboard on a tablet or chromebook, zoom with the mouse wheel. press [ for a smaller brush and ] for a larger one. open settings &gt; mouse &amp; keyboard to see more shortcuts. tune the undo history undo and redo are at the top right. under settings &gt; saving and export, choose 5 to 50 undo steps. reduce this number if a large project feels slow. basics ">
+ <div class="guide-top"><span class="gicon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <rect width="18" height="18" x="3" y="3" rx="2" /> <path d="M3 9h18" /> <path d="M9 21V9" /> </svg></span><div><div class="meta">Basics · 4 steps</div><h2>Set up your workspace</h2></div></div>
+ <p class="lede">Evopix runs on Android 10 and newer. Open Settings from the gear on Home to make the editor comfortable on your screen.</p>
+ <ol class="step-list">
+  <li id="set-up-your-workspace-step-1"><span class="num" aria-hidden="true">1</span><div class="step"><h3>Navigate without drawing</h3><p>Pinch to zoom. Drag with two fingers to move around the image. For one-handed use, switch on Pan first. Use Fit to see the full composition or 100% to check an edge.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-003.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Choose Pan to move around the photo."><span class="mark" style="left:5.63%;top:8.53%;width:8.1%;height:8.53%"></span></button>
+    <figcaption><span class="hint">Choose Pan to move around the photo.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="set-up-your-workspace-step-2"><span class="num" aria-hidden="true">2</span><div class="step"><h3>Make room for the canvas</h3><p>Turn your device sideways for wide artwork. Use the top bar to collapse panels, then bring them back to edit. Try the light and dark themes to see which suits your surroundings.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-059.webp&quot;,&quot;x&quot;:12.32,&quot;y&quot;:22.48,&quot;w&quot;:41.55,&quot;h&quot;:22.48,&quot;hint&quot;:&quot;Choose a theme for the editor.&quot;},{&quot;src&quot;:&quot;shots/sm/p-062.webp&quot;,&quot;x&quot;:7.75,&quot;y&quot;:27.13,&quot;w&quot;:41.9,&quot;h&quot;:28.68,&quot;hint&quot;:&quot;Choose the canvas background and transparency display.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-059.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Choose a theme for the editor."><span class="mark" style="left:12.32%;top:22.48%;width:41.55%;height:22.48%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Choose a theme for the editor.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="set-up-your-workspace-step-3"><span class="num" aria-hidden="true">3</span><div class="step"><h3>Connect a keyboard</h3><p>On a tablet or Chromebook, zoom with the mouse wheel. Press [ for a smaller brush and ] for a larger one. Open Settings → Mouse &amp; keyboard to see more shortcuts.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-060.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Open the keyboard and mouse shortcuts list."><span class="mark" style="left:55.63%;top:56.59%;width:41.2%;height:11.63%"></span></button>
+    <figcaption><span class="hint">Open the keyboard and mouse shortcuts list.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="set-up-your-workspace-step-4"><span class="num" aria-hidden="true">4</span><div class="step"><h3>Tune the undo history</h3><p>Undo and Redo are at the top right. Under Settings → Saving and export, choose 5 to 50 undo steps. Reduce this number if a large project feels slow.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-061.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Choose how many undo steps to keep."><span class="mark" style="left:12.32%;top:35.66%;width:40.14%;height:10.85%"></span></button>
+    <figcaption><span class="hint">Choose how many undo steps to keep.</span></figcaption>
+   </figure>
+  </div></li>
+ </ol>
+ <div class="guide-end"><button class="done" type="button" data-done="set-up-your-workspace" aria-pressed="false"><span class="tick"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /> </svg></span><span class="label">Mark as done</span></button><a class="to-top" href="#top">Back to top ↑</a></div>
+</article>
+<article class="guide" id="choose-the-right-wand" data-group="2" data-words="choose the right wand the magic wand looks for similar colours. object wand recognises subjects. for a car on a plain background, either method can work. select by colour with magic wand, touch the background and keep your finger down. slide right to include a wider colour range or left to narrow it. stop before the selection spills onto the car. control the spread choose contiguous selection for connected paintwork or global selection for matching patches across the image. try follow gradients for a changing tone and edge stop near outlines. select by subject with pro tap the car with object wand. for a group of cars, use select by kind and choose vehicles. check that distant vehicles you want to leave alone are excluded. check the edges invert a background selection to select the car instead. use shrink for a thin border, fill holes for gaps and remove specks for stray dots. save a pen or curve path if you plan to reuse it. editing ">
+ <div class="guide-top"><span class="gicon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72" /> <path d="m14 7 3 3" /> <path d="M5 6v4" /> <path d="M19 14v4" /> <path d="M10 2v2" /> <path d="M7 8H3" /> <path d="M21 16h-4" /> <path d="M11 3H9" /> </svg></span><div><div class="meta">Editing · 4 steps</div><h2>Choose the right wand</h2></div></div>
+ <p class="lede">The Magic Wand looks for similar colours. Object wand recognises subjects. For a car on a plain background, either method can work.</p>
+ <ol class="step-list">
+  <li id="choose-the-right-wand-step-1"><span class="num" aria-hidden="true">1</span><div class="step"><h3>Select by colour</h3><p>With Magic Wand, touch the background and keep your finger down. Slide right to include a wider colour range or left to narrow it. Stop before the selection spills onto the car.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-028.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Adjust tolerance to include more or fewer similar colours."><span class="mark" style="left:1.41%;top:47.29%;width:32.75%;height:14.73%"></span></button>
+    <figcaption><span class="hint">Adjust tolerance to include more or fewer similar colours.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="choose-the-right-wand-step-2"><span class="num" aria-hidden="true">2</span><div class="step"><h3>Control the spread</h3><p>Choose contiguous selection for connected paintwork or global selection for matching patches across the image. Try Follow gradients for a changing tone and Edge stop near outlines.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-028.webp&quot;,&quot;x&quot;:1.06,&quot;y&quot;:65.89,&quot;w&quot;:34.51,&quot;h&quot;:27.91,&quot;hint&quot;:&quot;Check the selection mode and edge options.&quot;},{&quot;src&quot;:&quot;shots/sm/p-029.webp&quot;,&quot;x&quot;:16.9,&quot;y&quot;:31.78,&quot;w&quot;:48.94,&quot;h&quot;:54.26,&quot;hint&quot;:&quot;Check the selected area against the landscape.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-028.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Check the selection mode and edge options."><span class="mark" style="left:1.06%;top:65.89%;width:34.51%;height:27.91%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Check the selection mode and edge options.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="choose-the-right-wand-step-3"><span class="num" aria-hidden="true">3</span><div class="step"><h3>Select by subject with Pro</h3><p>Tap the car with Object wand. For a group of cars, use Select by kind and choose vehicles. Check that distant vehicles you want to leave alone are excluded.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-028.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Choose Object wand to select a subject."><span class="mark" style="left:18.31%;top:33.33%;width:16.9%;height:10.08%"></span></button>
+    <figcaption><span class="hint">Choose Object wand to select a subject.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="choose-the-right-wand-step-4"><span class="num" aria-hidden="true">4</span><div class="step"><h3>Check the edges</h3><p>Invert a background selection to select the car instead. Use Shrink for a thin border, Fill holes for gaps and Remove specks for stray dots. Save a Pen or Curve path if you plan to reuse it.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-029.webp&quot;,&quot;x&quot;:16.9,&quot;y&quot;:31.78,&quot;w&quot;:48.94,&quot;h&quot;:54.26,&quot;hint&quot;:&quot;Check the selected area against the landscape.&quot;},{&quot;src&quot;:&quot;shots/sm/p-033.webp&quot;,&quot;x&quot;:37.32,&quot;y&quot;:34.11,&quot;w&quot;:38.73,&quot;h&quot;:49.61,&quot;hint&quot;:&quot;The checkerboard shows transparency around the car.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-029.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Check the selected area against the landscape."><span class="mark" style="left:16.9%;top:31.78%;width:48.94%;height:54.26%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Check the selected area against the landscape.</span></figcaption>
+   </figure>
+  </div></li>
+ </ol>
+ <div class="guide-end"><button class="done" type="button" data-done="choose-the-right-wand" aria-pressed="false"><span class="tick"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /> </svg></span><span class="label">Mark as done</span></button><a class="to-top" href="#top">Back to top ↑</a></div>
+</article>
+<article class="guide" id="retouch-offline" data-group="2" data-words="retouch offline photos are processed on your device. download larger ai models once while connected, then try the tools offline before travelling. repair a small mark duplicate the photo. try heal over a small blemish or clone stamp to repeat a clean texture. keep the brush close to the size of the mark. use short strokes along patterned surfaces. remove an object mark the distraction with brush, lasso, pen or curve. use ai eraser to reconstruct the background. check lines crossing the repaired area, such as a kerb or horizon. replace an area with pro use generative fill on a marked area. leave enough surrounding detail to show the local texture. compare the result with the untouched layer and retry on a smaller patch if needed. finish the composition use a contact shadow to ground a cutout or try glow behind lettering. compare the effect at fit and 100%. check the original light direction before applying a cast shadow. editing ">
+ <div class="guide-top"><span class="gicon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 20h.01" /> <path d="M8.5 16.429a5 5 0 0 1 7 0" /> <path d="M5 12.859a10 10 0 0 1 5.17-2.69" /> <path d="M19 12.859a10 10 0 0 0-2.007-1.523" /> <path d="M2 8.82a15 15 0 0 1 4.177-2.643" /> <path d="M22 8.82a15 15 0 0 0-11.288-3.764" /> <path d="m2 2 20 20" /> </svg></span><div><div class="meta">Editing · 4 steps</div><h2>Retouch offline</h2></div></div>
+ <p class="lede">Photos are processed on your device. Download larger AI models once while connected, then try the tools offline before travelling.</p>
+ <ol class="step-list">
+  <li id="retouch-offline-step-1"><span class="num" aria-hidden="true">1</span><div class="step"><h3>Repair a small mark</h3><p>Duplicate the photo. Try Heal over a small blemish or Clone Stamp to repeat a clean texture. Keep the brush close to the size of the mark. Use short strokes along patterned surfaces.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-039.webp&quot;,&quot;x&quot;:77.11,&quot;y&quot;:36.43,&quot;w&quot;:22.54,&quot;h&quot;:13.95,&quot;hint&quot;:&quot;Select the photo layer before retouching.&quot;},{&quot;src&quot;:&quot;shots/sm/p-038.webp&quot;,&quot;x&quot;:4.93,&quot;y&quot;:41.86,&quot;w&quot;:13.38,&quot;h&quot;:18.6,&quot;hint&quot;:&quot;Choose Heal or Clone stamp for a small repair.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-039.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Select the photo layer before retouching."><span class="mark" style="left:77.11%;top:36.43%;width:22.54%;height:13.95%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Select the photo layer before retouching.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="retouch-offline-step-2"><span class="num" aria-hidden="true">2</span><div class="step"><h3>Remove an object</h3><p>Mark the distraction with Brush, Lasso, Pen or Curve. Use AI Eraser to reconstruct the background. Check lines crossing the repaired area, such as a kerb or horizon.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-032.webp&quot;,&quot;x&quot;:23.24,&quot;y&quot;:70.54,&quot;w&quot;:11.97,&quot;h&quot;:18.6,&quot;hint&quot;:&quot;Choose Object remover to mark a distraction.&quot;},{&quot;src&quot;:&quot;shots/sm/p-038.webp&quot;,&quot;x&quot;:4.93,&quot;y&quot;:41.86,&quot;w&quot;:13.38,&quot;h&quot;:18.6,&quot;hint&quot;:&quot;For small distractions, try Heal or Clone stamp.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-032.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Choose Object remover to mark a distraction."><span class="mark" style="left:23.24%;top:70.54%;width:11.97%;height:18.6%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Choose Object remover to mark a distraction.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="retouch-offline-step-3"><span class="num" aria-hidden="true">3</span><div class="step"><h3>Replace an area with Pro</h3><p>Use Generative fill on a marked area. Leave enough surrounding detail to show the local texture. Compare the result with the untouched layer and retry on a smaller patch if needed.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-032.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Start with Object remover for unwanted details."><span class="mark" style="left:23.24%;top:70.54%;width:11.97%;height:18.6%"></span></button>
+    <figcaption><span class="hint">Start with Object remover for unwanted details.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="retouch-offline-step-4"><span class="num" aria-hidden="true">4</span><div class="step"><h3>Finish the composition</h3><p>Use a Contact shadow to ground a cutout or try Glow behind lettering. Compare the effect at Fit and 100%. Check the original light direction before applying a cast shadow.</p>
+   <figure class="shot" data-shots="[{&quot;src&quot;:&quot;shots/sm/p-032.webp&quot;,&quot;x&quot;:11.62,&quot;y&quot;:34.88,&quot;w&quot;:23.59,&quot;h&quot;:17.83,&quot;hint&quot;:&quot;Choose Stroke or Shadow and reflection for the selected layer.&quot;},{&quot;src&quot;:&quot;shots/sm/p-037.webp&quot;,&quot;x&quot;:19.01,&quot;y&quot;:19.38,&quot;w&quot;:64.08,&quot;h&quot;:75.19,&quot;hint&quot;:&quot;Check where the tyres meet the road.&quot;}]">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-032.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Choose Stroke or Shadow and reflection for the selected layer."><span class="mark" style="left:11.62%;top:34.88%;width:23.59%;height:17.83%"></span></button>
+    <figcaption><span class="tabs"><button type="button" aria-label="Screenshot 1 of 2" aria-pressed="true">1</button><button type="button" aria-label="Screenshot 2 of 2" aria-pressed="false">2</button></span><span class="hint">Choose Stroke or Shadow and reflection for the selected layer.</span></figcaption>
+   </figure>
+  </div></li>
+ </ol>
+ <div class="guide-end"><button class="done" type="button" data-done="retouch-offline" aria-pressed="false"><span class="tick"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /> </svg></span><span class="label">Mark as done</span></button><a class="to-top" href="#top">Back to top ↑</a></div>
+</article>
+<article class="guide" id="protect-your-projects" data-group="5" data-words="protect your projects an automatic save lets you resume an edit. a separate backup lets you recover the project after reinstalling the app. find a saved design check home first. search by name or sort the project list. open the three-dot menu on a card to rename or duplicate a project before making a variation. make a backup in the editor, open the file menu and choose save copy as .zip. keep the zip outside app storage. before uninstalling, open the backup from the home folder icon and check its layers. choose a handoff format use a zip for another evopix session. for a desktop editor, pro offers layered psd export. use a jpg for a quick review or a transparent png for a cutout. get help if an image is missing, try the android system photo picker. for help, email evopixsupport@gmail.com with the device model and steps to reproduce the issue. see evopix.in/guide.html for more examples. saving ">
+ <div class="guide-top"><span class="gicon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M4 10c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h4c1.1 0 2 .9 2 2" /> <path d="M10 16c-1.1 0-2-.9-2-2v-4c0-1.1.9-2 2-2h4c1.1 0 2 .9 2 2" /> <rect width="8" height="8" x="14" y="14" rx="2" /> </svg></span><div><div class="meta">Saving · 4 steps</div><h2>Protect your projects</h2></div></div>
+ <p class="lede">An automatic save lets you resume an edit. A separate backup lets you recover the project after reinstalling the app.</p>
+ <ol class="step-list">
+  <li id="protect-your-projects-step-1"><span class="num" aria-hidden="true">1</span><div class="step"><h3>Find a saved design</h3><p>Check Home first. Search by name or sort the project list. Open the three-dot menu on a card to rename or duplicate a project before making a variation.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-000.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Search or sort your saved projects."><span class="mark" style="left:10.92%;top:16.28%;width:87.68%;height:12.4%"></span></button>
+    <figcaption><span class="hint">Search or sort your saved projects.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="protect-your-projects-step-2"><span class="num" aria-hidden="true">2</span><div class="step"><h3>Make a backup</h3><p>In the editor, open the file menu and choose Save copy as .zip. Keep the ZIP outside app storage. Before uninstalling, open the backup from the Home folder icon and check its layers.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-007.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Save a copy as a ZIP to keep the layers editable."><span class="mark" style="left:10.56%;top:62.02%;width:24.65%;height:9.3%"></span></button>
+    <figcaption><span class="hint">Save a copy as a ZIP to keep the layers editable.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="protect-your-projects-step-3"><span class="num" aria-hidden="true">3</span><div class="step"><h3>Choose a handoff format</h3><p>Use a ZIP for another Evopix session. For a desktop editor, Pro offers layered PSD export. Use a JPG for a quick review or a transparent PNG for a cutout.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-008.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Choose the file type your recipient needs."><span class="mark" style="left:29.58%;top:22.48%;width:45.42%;height:25.58%"></span></button>
+    <figcaption><span class="hint">Choose the file type your recipient needs.</span></figcaption>
+   </figure>
+  </div></li>
+  <li id="protect-your-projects-step-4"><span class="num" aria-hidden="true">4</span><div class="step"><h3>Get help</h3><p>If an image is missing, try the Android system photo picker. For help, email evopixsupport@gmail.com with the device model and steps to reproduce the issue. See evopix.in/guide.html for more examples.</p>
+   <figure class="shot">
+    <button class="frame" type="button" aria-label="Enlarge screenshot"><img src="shots/sm/p-063.webp" width="1280" height="581" loading="lazy" decoding="async" alt="Open User guide from Settings for help inside Evopix."><span class="mark" style="left:11.27%;top:24.81%;width:41.55%;height:17.83%"></span></button>
+    <figcaption><span class="hint">Open User guide from Settings for help inside Evopix.</span></figcaption>
+   </figure>
+  </div></li>
+ </ol>
+ <div class="guide-end"><button class="done" type="button" data-done="protect-your-projects" aria-pressed="false"><span class="tick"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /> </svg></span><span class="label">Mark as done</span></button><a class="to-top" href="#top">Back to top ↑</a></div>
+</article>
+  <div class="empty" hidden><h2>No guides found</h2><p>Try a shorter search, or <button type="button" id="clearGuide">show all guides</button>.</p></div>
+  <div class="help-card"><div><h2>Still stuck?</h2><p>Message the developer with your phone model and what you tried. You’ll usually get a reply the same day.</p></div><div class="options"><a class="button" href="https://wa.me/919225228906" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="button alt" href="mailto:evopixsupport@gmail.com?subject=Evopix%20help"><i data-i="mail"></i>Email</a></div></div>
+ </div>
 </div>
 </main>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="foot-grid">
-      <div>
-        <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="" width="30" height="30">evopix.</a>
-        <p>An offline photo editor for Android. Made independently in Maharashtra, India.</p>
-      </div>
-      <div>
-        <h4>App</h4>
-        <ul>
-          <li><a href="index.html#features">Features</a></li>
-          
-          <li><a href="https://play.google.com/store/apps/details?id=com.evopix.photoeditor" target="_blank" rel="noopener noreferrer">Google Play</a></li>
-          <li><a href="https://github.com/arjunmankarpatil/evopix1/releases/download/v1.0/evopix.apk">Download APK</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Help</h4>
-        <ul>
-          <li><a href="https://wa.me/919225228906" target="_blank" rel="noopener noreferrer">WhatsApp support<br><span style="white-space:nowrap">+91 9225228906</span></a></li>
-          <li><a href="guide.html">User guide</a></li>
-          <li><a href="install.html#faq">FAQ</a></li>
-          <li><a href="contact.html">Contact us</a></li>
-          <li><a href="install.html#install">Install help</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Legal</h4>
-        <ul>
-          <li><a href="privacy.html">Privacy policy</a></li>
-          <li><a href="mailto:evopixsupport@gmail.com">evopixsupport@gmail.com</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="foot-base">
-      <span>&copy; <span data-year>2026</span> Evopix. All rights reserved.</span>
-      <span>No cookies or analytics on this site.</span>
-    </div>
+<footer id="contact">
+ <div class="wrap">
+  <div class="foot">
+   <div class="foot-brand">
+    <a class="brand" href="index.html"><img src="EvoPix-Logo.png" width="28" height="28" alt="">Evopix</a>
+    <p>Edit photos in layers, design posters and create multi-page PDFs on Android.</p>
+    <a class="button play" data-store target="_blank" rel="noopener noreferrer" href="https://play.google.com/store/apps/details?id=com.evopix.photoeditor">Get it on Google Play</a>
+   </div>
+   <div class="foot-links">
+    <h3>Explore</h3>
+    <a href="index.html#tools">Editing tools</a>
+    <a href="index.html#open-gallery">Screenshots</a>
+    <a href="index.html#open-demo">Watch demo</a>
+    <a href="index.html#install">Install options</a>
+    <a href="index.html#faq">FAQs</a>
+   </div>
+   <div class="foot-links">
+    <h3>Learn</h3>
+    <a href="guide.html">User guide</a>
+    <a href="guide.html#your-first-edit">Your first edit</a>
+    <a href="guide.html#work-in-layers">Layers &amp; masks</a>
+    <a href="guide.html#correct-light-and-colour">Colour grading</a>
+    <a href="guide.html#make-passport-photos">Passport photos</a>
+    <a href="guide.html#create-a-multi-page-pdf">Multi-page PDFs</a>
+   </div>
+   <div class="foot-links foot-contact">
+    <h3>Contact the developer</h3>
+    <a href="mailto:evopixsupport@gmail.com"><i data-i="mail"></i>evopixsupport@gmail.com</a>
+    <a href="https://wa.me/919225228906" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp +91 92252 28906"><svg aria-hidden="true" viewBox="0 0 24 24" style="color:#128c4a;width:19px;height:19px" fill="currentColor"><path fill-rule="evenodd" d="M12 1a11 11 0 0 0-9.56 16.43L.9 23.2l5.92-1.55A11 11 0 1 0 12 1Zm0 2a9 9 0 1 1-4.58 16.75l-.36-.21-3.32.87.89-3.24-.24-.4A9 9 0 0 1 12 3Z"/><path d="M8 6.8c-.55 0-1.65 1.13-1.65 2.58 0 1.52 1.19 3 1.36 3.21.17.23 2.23 3.46 5.52 4.59 1.18.4 2.25.6 3.35.07.61-.3 1.15-1.13 1.17-2.06 0-.25-.1-.35-.36-.49l-2.37-1.13c-.28-.1-.44-.09-.61.17l-1 1.21c-.16.18-.33.19-.61.06-1.72-.83-2.61-1.73-3.48-3.08-.15-.27-.02-.42.13-.58.47-.52.99-1.09.79-1.57L9.2 7.19c-.16-.4-.3-.39-1.2-.39Z"/></svg>+91 92252 28906</a>
+    <a href="https://www.instagram.com/evopix.in/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.7" r=".5"/></svg>Instagram @evopix.in</a>
+    <a href="mailto:evopixsupport@gmail.com?subject=Evopix%20bug%20report&amp;body=Device%20and%20Android%20version%3A%20%0AEvopix%20version%3A%20%0ASteps%20to%20reproduce%3A%20%0AWhat%20happened%3A%20"><i data-i="circle-help"></i>Report a bug</a>
+    <a href="mailto:evopixsupport@gmail.com?subject=Evopix%20feature%20request&amp;body=I%20would%20like%20to%20be%20able%20to%20"><i data-i="sparkles"></i>Suggest a feature</a>
+   </div>
   </div>
+  <div class="credits"><span>© 2026 Evopix. Made by Arjun Mankar in Maharashtra, India.</span><a href="privacy.html">Privacy policy</a><a href="#top">Back to top</a></div>
+ </div>
 </footer>
-<script src="assets/js/site.js" defer></script>
-</body>
-</html>
+<dialog id="zoom" aria-label="Screenshot"><div class="zoom-frame"></div><p class="zoom-hint"></p></dialog>
+</body></html>

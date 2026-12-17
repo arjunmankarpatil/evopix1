@@ -3,16 +3,32 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Evopix — Desktop-style photo editing for Android</title>
 <meta name="description" content="Edit photos on Android with layers, masks and colour wheels. Design posters, make passport photos and export multi-page PDFs with Evopix.">
+<link rel="canonical" href="https://evopix.in/">
+<meta name="theme-color" content="#0e121e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Evopix">
+<meta property="og:url" content="https://evopix.in/">
+<meta property="og:title" content="Evopix — Desktop-style photo editing for Android">
+<meta property="og:description" content="Edit photos on Android with layers, masks and colour wheels. Design posters, make passport photos and export multi-page PDFs with Evopix.">
+<meta property="og:image" content="https://evopix.in/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evopix photo editor for Android">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Evopix — Desktop-style photo editing for Android">
+<meta name="twitter:description" content="Edit photos on Android with layers, masks and colour wheels. Design posters, make passport photos and export multi-page PDFs with Evopix.">
+<meta name="twitter:image" content="https://evopix.in/og-image.jpg">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="favicon.png" sizes="96x96">
 <link rel="apple-touch-icon" href="EvoPix-Icon.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Evopix","url":"https://evopix.in/","logo":"EvoPix-Icon.png","sameAs":["https://www.instagram.com/evopix.in/"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://evopix.in/#org", "name": "Evopix", "url": "https://evopix.in/", "logo": "https://evopix.in/EvoPix-Icon.png", "email": "evopixsupport@gmail.com", "founder": {"@type": "Person", "name": "Arjun Mankar"}, "sameAs": ["https://www.instagram.com/evopix.in/", "https://play.google.com/store/apps/details?id=com.evopix.photoeditor"]}, {"@type": "MobileApplication", "name": "Evopix", "url": "https://evopix.in/", "description": "Photo editor for Android with layers, masks, colour grading, poster design, passport photos and multi-page PDFs.", "operatingSystem": "Android 10 or later", "applicationCategory": "DesignApplication", "image": "https://evopix.in/og-image.jpg", "installUrl": "https://play.google.com/store/apps/details?id=com.evopix.photoeditor", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}, "publisher": {"@id": "https://evopix.in/#org"}}]}</script>
 <link rel="preload" href="font.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=screen2"><script defer src="icons.js"></script><script defer src="guide.js"></script><link rel="stylesheet" href="manual.css?v=7"><script defer src="app.js?v=13"></script><script defer src="shots.js"></script><script defer src="manual.js?v=13"></script>
-<link rel="stylesheet" href="portrait.css?v=12"><link rel="stylesheet" href="toolbox.css"><script defer src="toolbox.js"></script></head><body id="top">
+<link rel="stylesheet" href="style.css?v=screen2"><script defer src="icons.js"></script><script defer src="app.js?v=14"></script>
+<link rel="stylesheet" href="portrait.css?v=12"><link rel="stylesheet" href="toolbox.css"><link rel="stylesheet" href="polish.css?v=1"><script defer src="toolbox.js?v=2"></script><script defer src="polish.js?v=1"></script></head><body id="top">
 <header><div class="wrap bar">
 <a href="#top" class="brand"><img src="EvoPix-Logo.png" width="28" height="28" alt="">Evopix</a>
-<nav id="navigation"><a href="#features">Features</a><button data-open="gallery">Screenshots</button><button data-open="manual">Guide</button><a href="#contact">Contact</a></nav>
+<nav id="navigation"><a href="#features">Features</a><button data-open="gallery">Screenshots</button><a href="guide.html">Guide</a><a href="#contact">Contact</a></nav>
 <a target="_blank" rel="noopener noreferrer" href="https://play.google.com/store/apps/details?id=com.evopix.photoeditor" class="button install"><i data-i="download"></i>Install app</a><button class="mobile" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation"><i data-i="menu"></i></button>
 </div></header>
 <main>
@@ -49,11 +65,10 @@
 <div class="tool-window"><div class="tool-track"></div></div>
 <div class="tool-pages" aria-label="Choose a feature"></div>
 </section>
-<section class="wrap faq" id="faq"><h2>Common questions</h2>
-<details><summary>Can I edit offline?</summary><p>Yes. Editing runs on your device. Download any larger AI models you need before going offline.</p></details>
+<section class="wrap faq" id="faq"><div class="faq-intro"><div class="kicker">Help</div><h2>Common questions</h2><p>Quick answers about Evopix. For step-by-step help with screenshots, open the user guide.</p><a class="text-link" href="guide.html">Read the user guide <span aria-hidden="true">→</span></a></div><div class="faq-list"><details><summary>Can I edit offline?</summary><p>Yes. Editing runs on your device. Download any larger AI models you need before going offline.</p></details>
 <details><summary>Which files can I open and export?</summary><p>Open JPEG, PNG, PSD, PDF and compatible RAW or DNG files. Export JPG, PNG, WebP, PDF, TIFF or BMP. Layered PSD export is available with Pro.</p></details>
 <details><summary>How do I keep my layers editable?</summary><p>Choose File, then Save a copy. Reopen the project ZIP directly in Evopix. Export a separate copy to share.</p></details>
-<details><summary>Where should I start?</summary><p>Choose Classic for a simple workspace, Pro for desktop-style panels or Custom to arrange them yourself. <button data-open="manual">Open the guide</button></p></details></section>
+<details><summary>Where should I start?</summary><p>Choose Classic for a simple workspace, Pro for desktop-style panels or Custom to arrange them yourself. <a class="text-link" style="margin:0" href="guide.html">Open the guide →</a></p></details></div></section>
 </main>
 <footer id="contact">
  <div class="wrap">
@@ -73,12 +88,12 @@
    </div>
    <div class="foot-links">
     <h3>Learn</h3>
-    <button data-open="manual">User guide</button>
-    <button data-chapter="0">Your first edit</button>
-    <button data-chapter="3">Layers &amp; masks</button>
-    <button data-chapter="7">Colour grading</button>
-    <button data-chapter="9">Passport photos</button>
-    <button data-chapter="15">Multi-page PDFs</button>
+    <a href="guide.html">User guide</a>
+    <a href="guide.html#your-first-edit">Your first edit</a>
+    <a href="guide.html#work-in-layers">Layers &amp; masks</a>
+    <a href="guide.html#correct-light-and-colour">Colour grading</a>
+    <a href="guide.html#make-passport-photos">Passport photos</a>
+    <a href="guide.html#create-a-multi-page-pdf">Multi-page PDFs</a>
    </div>
    <div class="foot-links foot-contact">
     <h3>Contact the developer</h3>
@@ -93,19 +108,5 @@
  </div>
 </footer>
 <dialog id="gallery" aria-label="Evopix screenshots"><div class="large"></div><div class="controls"><button data-dir="-1" aria-label="Previous screenshot"><i data-i="chevron-left"></i></button><strong id="caption" aria-live="polite"></strong><button data-dir="1" aria-label="Next screenshot"><i data-i="chevron-right"></i></button></div></dialog>
-<dialog id="manual" aria-label="User guide">
-<div class="book">
-<div class="bookbar"><button id="topics"></button></div>
-<div class="pages">
-<div id="browse">
-<h2 tabindex="-1">What do you want to do?</h2>
-<label class="lookup"><i data-i="search"></i><input id="query" type="search" placeholder="Search layers, passport photos, PDF…" aria-label="Search guide"></label>
-<div id="groups" aria-label="Filter by topic"></div>
-<div id="results"></div>
-</div>
-<div id="lesson" hidden></div>
-</div>
-<div id="turn" hidden></div>
-</div></dialog>
 <dialog id="demo" aria-label="Evopix demo"><video controls playsinline preload="none" src="demo.mp4"></video></dialog>
-<script src="open-section.js"></script></body></html>
+<script src="open-section.js?v=2"></script></body></html>

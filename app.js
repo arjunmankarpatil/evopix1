@@ -4,11 +4,14 @@ all('[data-store]').forEach(a=>a.innerHTML=playIcon+'<span><span class="long">Ge
 $('.waves').innerHTML=Array.from({length:31},(_,i)=>'<path d="M 315 '+(710+i*2)+' C 740 '+(550-i*9)+' 1030 '+(840-i*12)+' 1500 '+(75-i*6)+'" stroke="#a689ea" stroke-opacity=".23" stroke-width=".95" fill="none"/>').join('')
 const slides=[['workspace','Editor and layers'],['templates','Templates'],['curves','Colour correction'],['advanced','Advanced tools'],['new-project','New project'],['export','Export options']]
 let n=0
-const gallery=$('#gallery'),manual=$('#manual'),demo=$('#demo')
+const gallery=$('#gallery'),demo=$('#demo')
+const calm=matchMedia('(prefers-reduced-motion: reduce)')
 function show(i){
+ const before=n
  n=(i+slides.length)%slides.length
  const [id,label]=slides[n]
  $('#screen').src=id+'.webp'
+ if(before!==n&&!calm.matches)$('#screen').animate([{opacity:.3,transform:'scale(1.02)'},{opacity:1,transform:'none'}],{duration:450,easing:'cubic-bezier(.2,.7,.2,1)'})
  $('#screen').alt=label
  $('.large').innerHTML=$('.display').innerHTML.replace('id="screen"','').split('<span')[0]
  $('#caption').textContent=label
@@ -17,12 +20,12 @@ function show(i){
 slides.forEach(([id,label],i)=>{const b=document.createElement('button');b.setAttribute('aria-label',label);b.onclick=()=>show(i);$('#dots').append(b)})
 show(0)
 all('[data-dir]').forEach(b=>b.onclick=()=>show(n+Number(b.dataset.dir)))
-document.addEventListener('keydown',e=>{if(!manual.open&&(gallery.open||(!document.querySelector('dialog[open]')&&$('.hero').getBoundingClientRect().bottom>0))&&['ArrowLeft','ArrowRight'].includes(e.key))show(n+(e.key==='ArrowRight'?1:-1))})
+document.addEventListener('keydown',e=>{if((gallery.open||(!document.querySelector('dialog[open]')&&$('.hero').getBoundingClientRect().bottom>0))&&['ArrowLeft','ArrowRight'].includes(e.key))show(n+(e.key==='ArrowRight'?1:-1))})
 let swiped=false
 for(const el of [$('.display'),$('.large')]){
  let x
  el.addEventListener('touchstart',e=>{x=e.touches[0].clientX;swiped=false},{passive:true})
- el.addEventListener('touchend',e=>{if(manual.open)return;let d=e.changedTouches[0].clientX-x;if(Math.abs(d)>42){show(n+(d<0?1:-1));swiped=true;setTimeout(()=>swiped=false,400)}})
+ el.addEventListener('touchend',e=>{let d=e.changedTouches[0].clientX-x;if(Math.abs(d)>42){show(n+(d<0?1:-1));swiped=true;setTimeout(()=>swiped=false,400)}})
 }
 const lanes=[['layers|Layers','pen-tool|Pen tool','palette|Colour grading','wand-sparkles|Object removal','type|Typography','crop|Crop & resize','blend|Blend modes','sliders-horizontal|RGB curves','eraser|Retouching'],['file-image|PSD import','camera|RAW editing','images|Carousels','wifi-off|Offline editing','scan-face|Passport photos','file-text|Multi-page PDFs','square-stack|Layer masks','swatch-book|Custom LUTs','aperture|Sky replacement']]
 lanes.forEach((list,j)=>{
@@ -43,11 +46,8 @@ all('dialog').forEach(d=>{
 })
 all('[data-open]').forEach(b=>b.onclick=()=>{
  if(swiped)return
- const d=$('#'+b.dataset.open);if(d===manual)return read()
+ const d=$('#'+b.dataset.open)
  d.showModal();if(d===demo)$('video').play().catch(()=>{})
 })
 demo.onclose=()=>{$('video').pause();$('video').currentTime=0}
 all('[data-i]').forEach(el=>el.innerHTML=icons[el.dataset.i]||'')
-all('[data-chapter]').forEach(button => {
-  button.onclick = () => read(Number(button.dataset.chapter))
-})

@@ -1,4 +1,5 @@
 ;(()=>{
+ const guides=['your-first-edit','start-a-project','open-working-files','work-in-layers','select-with-precision','shape-a-design','clean-up-a-photo','correct-light-and-colour','reuse-a-look','make-passport-photos','choose-your-export','set-up-your-workspace','choose-the-right-wand','retouch-offline','protect-your-projects','create-a-multi-page-pdf','design-a-carousel']
  const features=[
   [9,'Design with layers','Stack photos, text and shapes. Hide one layer or change its opacity without touching the rest.',3,0],
   [23,'Grade a photo','Warm the highlights and cool the shadows with separate colour wheels. Check the histogram as you edit.',7,1],
@@ -17,8 +18,8 @@
  const cards=features.map(([id,name,body,lesson,step],i)=>{
   const card=document.createElement('button')
   card.className='card'
-  card.innerHTML=`<img draggable="false" loading="lazy" width="2800" height="1272" src="shots/p-${String(id).padStart(3,'0')}.jpg" alt=""><div><h3>${name}</h3><p>${body}</p><span>Read guide →</span></div>`
-  card.onclick=()=>{if(!suppress)read(lesson,step)}
+  card.innerHTML=`<img draggable="false" loading="lazy" width="2800" height="1272" src="shots/sm/p-${String(id).padStart(3,'0')}.webp" alt=""><div><h3>${name}</h3><p>${body}</p><span>Read guide →</span></div>`
+  card.onclick=()=>{if(!suppress)location.href='guide.html#'+guides[lesson]+'-step-'+(step+1)}
   track.append(card)
   const dot=document.createElement('button')
   dot.setAttribute('aria-label','Show '+name)
