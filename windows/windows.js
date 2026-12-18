@@ -21,5 +21,3 @@ screenLink.onclick = event => {
   modal.showModal();
 };
 modal.onclick = event => { if(event.target === modal) modal.close(); };
-find('.verify').onclick = () => { find('#verify').open = true; };
-if(location.hash === '#verify') find('#verify').open = true;

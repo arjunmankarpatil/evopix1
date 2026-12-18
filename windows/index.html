@@ -9,7 +9,7 @@
 <link rel="icon" href="favicon.png">
 <link rel="stylesheet" href="site.css">
 <link rel="stylesheet" href="windows.css">
-<script defer src="windows.js"></script>
+<script defer src="windows.js?v=2"></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="down" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v4h16v-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol></svg>
@@ -28,7 +28,6 @@
 <p>Edit photos in layers, style text with custom gradients and build multi-page PDFs on your PC.</p>
 <div class="actions"><a class="button play" href="https://github.com/arjunmankarpatil/evopix1/releases/download/v1.0/Evopix-1.1.0-Windows-x64-Setup.exe"><svg height="22" aria-hidden="true"><use href="#down"/></svg>Download for Windows</a></div>
 <small>Version 1.1.0 &nbsp; · &nbsp; EXE via GitHub &nbsp; · &nbsp; 347.4 MB</small>
-<a class="verify" href="#verify">Unsigned build · Verify download ↗</a>
 </div>
 <div class="preview">
 <a class="screen" href="workspace.png" aria-label="Enlarge screenshot"><img src="workspace.png" alt="Evopix photo editor with a vintage car design and layer controls" width="1396" height="863"><span aria-hidden="true">⤢</span></a>
@@ -52,7 +51,7 @@
 <section id="setup" class="wrap block">
 <h2>Get started in <em>three steps.</em></h2>
 <ol>
-<li><h3>Download the installer</h3><p>Save the Windows x64 setup file and verify the checksum below before opening it.</p></li>
+<li><h3>Download the installer</h3><p>Save the Windows x64 setup file to your Downloads folder.</p></li>
 <li><h3>Run setup</h3><p>Open the downloaded .exe and follow the prompts. Choose a desktop shortcut if you want one.</p></li>
 <li><h3>Launch Evopix</h3><p>Open Evopix from the Start menu and create a project or import a photo.</p></li>
 </ol>
@@ -60,12 +59,6 @@
 <section id="faq"><div class="wrap block questions">
 <h2>Download <em>FAQs.</em></h2>
 <div>
-<details id="verify"><summary>How do I verify the download?</summary>
-<p>This release has no publisher signature. Use the button on this page to download it from GitHub Releases and open PowerShell in the folder containing the installer. Run this command and compare the SHA-256 result with the value below. If they differ, do not run the app.</p>
-<code>Get-FileHash .&#92;Evopix-1.1.0-Windows-x64-Setup.exe</code>
-<code>8637577572a53eb377942a066c4c942c2131c94fb1d79f24bcd84e59026bbce3</code>
-<a href="https://github.com/arjunmankarpatil/evopix1/releases/tag/v1.0">View release on GitHub ↗</a>
-<a download href="Evopix-1.1.0-Windows-x64-Setup.exe.sha256">Download checksum ↓</a></details>
 <details><summary>Do I need to install anything else?</summary><p>The installer includes Java, Python and the files needed for editing. You can uninstall Evopix from Windows Settings under Apps. Your projects and any separately downloaded AI model stay on your PC.</p></details>
 <details><summary>Can I edit offline?</summary><p>Yes. Photo editing and PDF Studio work offline. Optional image generation runs on your PC after you review the model licence and download 2.13 GB from Hugging Face. Prompted fill requires a separate local AUTOMATIC1111 service.</p></details>
 <details><summary>Where are the third-party sources?</summary><p>Contact Evopix support for the third-party source archive for version 1.1.0.</p>
