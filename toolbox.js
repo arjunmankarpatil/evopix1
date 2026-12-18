@@ -18,7 +18,7 @@
  const cards=features.map(([id,name,body,lesson,step],i)=>{
   const card=document.createElement('button')
   card.className='card'
-  card.innerHTML=`<img draggable="false" loading="lazy" width="2800" height="1272" src="shots/sm/p-${String(id).padStart(3,'0')}.webp" alt="${name} in Evopix"><div><h3>${name}</h3><p>${body}</p><span>Read guide →</span></div>`
+  card.innerHTML=`<img draggable="false" loading="lazy" width="2800" height="1272" src="shots/sm/p-${String(id).padStart(3,'0')}.webp" alt=""><div><h3>${name}</h3><p>${body}</p><span>Read guide →</span></div>`
   card.onclick=()=>{if(!suppress)location.href='guide.html#'+guides[lesson]+'-step-'+(step+1)}
   track.append(card)
   const dot=document.createElement('button')

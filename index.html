@@ -1,14 +1,14 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Evopix — Desktop-style photo editing for Android</title>
+<title>Evopix — Photo editing for Android and Windows</title>
 <meta name="description" content="Edit photos on Android with layers, masks and colour wheels. Design posters, make passport photos and export multi-page PDFs with Evopix.">
 <link rel="canonical" href="https://evopix.in/">
 <meta name="theme-color" content="#0e121e">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Evopix">
 <meta property="og:url" content="https://evopix.in/">
-<meta property="og:title" content="Evopix — Desktop-style photo editing for Android">
+<meta property="og:title" content="Evopix — Photo editing for Android and Windows">
 <meta property="og:description" content="Edit photos on Android with layers, masks and colour wheels. Design posters, make passport photos and export multi-page PDFs with Evopix.">
 <meta property="og:image" content="https://evopix.in/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -16,7 +16,7 @@
 <meta property="og:image:alt" content="Evopix photo editor for Android">
 <meta property="og:locale" content="en_IN">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Evopix — Desktop-style photo editing for Android">
+<meta name="twitter:title" content="Evopix — Photo editing for Android and Windows">
 <meta name="twitter:description" content="Edit photos on Android with layers, masks and colour wheels. Design posters, make passport photos and export multi-page PDFs with Evopix.">
 <meta name="twitter:image" content="https://evopix.in/og-image.jpg">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -25,10 +25,17 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://evopix.in/#org", "name": "Evopix", "url": "https://evopix.in/", "logo": "https://evopix.in/EvoPix-Icon.png", "email": "evopixsupport@gmail.com", "founder": {"@type": "Person", "name": "Arjun Mankar"}, "sameAs": ["https://www.instagram.com/evopix.in/", "https://play.google.com/store/apps/details?id=com.evopix.photoeditor"]}, {"@type": "MobileApplication", "name": "Evopix", "url": "https://evopix.in/", "description": "Photo editor for Android with layers, masks, colour grading, poster design, passport photos and multi-page PDFs.", "operatingSystem": "Android 10 or later", "applicationCategory": "DesignApplication", "image": "https://evopix.in/og-image.jpg", "installUrl": "https://play.google.com/store/apps/details?id=com.evopix.photoeditor", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}, "publisher": {"@id": "https://evopix.in/#org"}}]}</script>
 <link rel="preload" href="font.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=screen2"><script defer src="icons.js"></script><script defer src="app.js?v=14"></script>
-<link rel="stylesheet" href="portrait.css?v=12"><link rel="stylesheet" href="toolbox.css"><link rel="stylesheet" href="polish.css?v=1"><script defer src="toolbox.js?v=3"></script><script defer src="polish.js?v=1"></script></head><body id="top">
+<link rel="stylesheet" href="portrait.css?v=12"><link rel="stylesheet" href="toolbox.css"><link rel="stylesheet" href="polish.css?v=1"><script defer src="toolbox.js?v=3"></script><script defer src="polish.js?v=1"></script><style>
+.hero .actions{flex-wrap:wrap}
+.hero .actions .win-download{background:#7141ee;color:white}
+.demo-row{display:flex;margin-top:14px}
+.demo-row .button{height:38px;font-size:.9rem;padding:0 14px;gap:7px}
+@media(max-width:960px){.demo-row{justify-content:center}}
+@media(max-width:520px){.hero .actions .button{width:min(100%,270px);font-size:.93rem}}
+</style></head><body id="top">
 <header><div class="wrap bar">
 <a href="#top" class="brand"><img src="EvoPix-Logo.png" width="28" height="28" alt="Evopix logo">Evopix</a>
-<nav id="navigation"><a href="#features">Features</a><button data-open="gallery">Screenshots</button><a href="guide.html">Guide</a><a href="#contact">Contact</a></nav>
+<nav id="navigation"><a href="#features">Features</a><button data-open="gallery">Screenshots</button><a href="guide.html">Guide</a><a href="windows/index.html">Windows</a><a href="#contact">Contact</a></nav>
 <a target="_blank" rel="noopener noreferrer" href="https://play.google.com/store/apps/details?id=com.evopix.photoeditor" class="button install"><i data-i="download"></i>Install app</a><button class="mobile" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation"><i data-i="menu"></i></button>
 </div></header>
 <main>
@@ -39,7 +46,7 @@
 <div class="label"><svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 17a10 10 0 0 1 5-8.66L4.9 4.7a.72.72 0 0 1 1.25-.72L8.3 7.7a10 10 0 0 1 7.4 0l2.15-3.72a.72.72 0 0 1 1.25.72L17 8.34A10 10 0 0 1 22 17ZM7.5 14a1.1 1.1 0 1 0 0-2.2 1.1 1.1 0 0 0 0 2.2m9 0a1.1 1.1 0 1 0 0-2.2 1.1 1.1 0 0 0 0 2.2" fill-rule="evenodd"/></svg>Photo editor for Android</div>
 <h1>PC-level <br>editing on<br><em>your phone.<svg viewBox="0 0 380 24" preserveAspectRatio="none" aria-hidden="true"><path d="M3 20 Q128 -10 372 9 Q382 12 375 14 Q182 3 5 23Z"/></svg></em></h1>
 <p>Layer photos, fine-tune colours and design graphics with desktop tools built for touch.</p>
-<div class="actions"><a class="button play" data-store target="_blank" rel="noopener noreferrer" href="https://play.google.com/store/apps/details?id=com.evopix.photoeditor">Get it on Google Play</a><button class="button outline" data-open="demo"><i data-i="play"></i>Watch demo</button></div>
+<div class="actions"><a class="button play" data-store target="_blank" rel="noopener noreferrer" href="https://play.google.com/store/apps/details?id=com.evopix.photoeditor">Get it on Google Play</a><a class="button win-download" href="windows/index.html"><svg width="17" height="17" viewBox="0 0 15 15" fill="currentColor" aria-hidden="true"><path d="M0 0h7v7H0zm8 0h7v7H8zM0 8h7v7H0zm8 0h7v7H8z"/></svg>Download for Windows</a></div><div class="demo-row"><button class="button outline" data-open="demo"><i data-i="play"></i>Watch demo</button></div>
 </div>
 <div class="showcase" aria-label="Evopix workspace carousel">
 <div class="art">
