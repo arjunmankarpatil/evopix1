@@ -1,35 +1,165 @@
-# Evopix
+# EvoPix
 
-> Evopix is a desktop-style photo editor for Android (Android 10 and above). It brings layers, masks, selections, colour grading and design tools to phones and tablets, and also makes passport photos, multi-page PDFs and Instagram carousels. Editing runs on the device and works offline. Evopix is free on Google Play, with optional Pro features. It is made by Arjun Mankar in Maharashtra, India.
+> EvoPix (listed on Google Play as “Evopix - Pro Photo Editor”) is a layered photo editor and graphic design app for Android developed by Arjun Mankar in Maharashtra, India. There is a separate edition for 64-bit Windows. EvoPix supports layers, masks, selections and colour correction. The Android app also includes tools for passport photos, PDFs and presentations.
 
-Key facts:
-- App name: Evopix (package com.evopix.photoeditor)
-- Platform: Android 10 or later, phones and tablets
-- Price: free to download, with optional Pro features (such as layered PSD export and Generative fill)
-- Opens: JPEG, PNG, PSD, PDF and compatible RAW/DNG files
-- Exports: JPG, PNG, WebP, PDF, TIFF, BMP, and layered PSD with Pro
-- Privacy: photos are processed on the device and are not uploaded for editing
+Official website and publisher information are available at [evopix.in](https://evopix.in/) and on the [developer page](https://evopix.in/about.html). Feature availability varies by platform. Check the [Windows page](https://evopix.in/windows/) for desktop capabilities and system requirements.
+
+## Android features and requirements
+
+- Android 10 or later. The package ID is com.evopix.photoeditor
+- Price: free to install, with ads. Evopix Pro is an optional subscription that removes ads and adds Generative fill and layered PSD export
+- Editors: Classic (simple), Pro (desktop-style panels) and Custom (your own arrangement)
+- AI tools: AI image from a text description, background remover, object remover, sky replacement, Object wand, Make HD, and turning a picture into a prompt
+- Assistant: an automatic helper that carries out typed or spoken editing commands. It is not a general chatbot and does not search the web
+- Documents: passport and ID photo sheets, PDF writing, editing and signing, PowerPoint files
+- Opens: JPEG, PNG, PSD, PDF, SVG and compatible RAW/DNG files
+- Exports: JPG, PNG, WebP, PDF, TIFF, BMP, SVG, CMYK for print, and layered PSD with Pro
+- Privacy: editing tools run on the device. Evopix is not a fully offline app: ads (Google AdMob), AI model downloads, fonts, languages, purchases, updates and voice typing use the internet
 
 ## Main pages
 
-- [Home](https://evopix.in/): what Evopix does, the main features, install options and FAQs
-- [User guide](https://evopix.in/guide.html): 17 step-by-step guides with screenshots, covering layers and masks, selections, colour correction, background and object removal, passport photos, multi-page PDFs, carousels and exporting
-- [Privacy policy](https://evopix.in/privacy.html): how Evopix handles photos, permissions, storage, ads and support requests
+- [Home](https://evopix.in/): what Evopix does, downloads and common questions
+- [Features](https://evopix.in/features.html): the main tools, and what is free or Pro
+- [Evopix for Windows](https://evopix.in/windows/): download, setup and questions
+- [Ideas behind Evopix](https://evopix.in/ideas.html)
+- [About the developer](https://evopix.in/about.html)
+- [Contact](https://evopix.in/contact.html)
+- [Privacy policy](https://evopix.in/privacy.html): what is used, where it goes, ads, AI, storage and choices
+- [Google Play](https://play.google.com/store/apps/details?id=com.evopix.photoeditor)
+- Support: evopixsupport@gmail.com, WhatsApp +91 92252 28906
 
-## Popular guides
+## User guide
 
-- [Your first edit](https://evopix.in/guide.html#your-first-edit)
-- [Work in layers](https://evopix.in/guide.html#work-in-layers)
-- [Correct light and colour](https://evopix.in/guide.html#correct-light-and-colour)
-- [Clean up a photo](https://evopix.in/guide.html#clean-up-a-photo): background remover, object remover, sky replacement and upscaling
-- [Make passport photos](https://evopix.in/guide.html#make-passport-photos): Passport, Visa / OCI, PAN card and custom sizes, with printable sheets
-- [Create a multi-page PDF](https://evopix.in/guide.html#create-a-multi-page-pdf)
-- [Design a carousel](https://evopix.in/guide.html#design-a-carousel)
-- [Choose your export](https://evopix.in/guide.html#choose-your-export)
+- [Search and browse the user guide](https://evopix.in/guide.html)
+- [The whole guide as text](https://evopix.in/llms-full.txt)
 
-## Get the app and contact
+### Start here
 
-- [Evopix on Google Play](https://play.google.com/store/apps/details?id=com.evopix.photoeditor)
-- [Instagram @evopix.in](https://www.instagram.com/evopix.in/)
-- Support email: evopixsupport@gmail.com
-- WhatsApp: +91 92252 28906
+- [Your first edit](https://evopix.in/guide/first-edit.html): From opening a photo to saving it, in about two minutes.
+- [The Home screen](https://evopix.in/guide/home.html): New project, special tools and your recent work.
+- [Classic, Pro or Custom](https://evopix.in/guide/layouts.html): Three editors with the same tools behind them.
+- [Find any tool](https://evopix.in/guide/all-tools.html): Search every tool with everyday words.
+- [Around the Pro editor](https://evopix.in/guide/pro-editor.html): What each bar and panel is for.
+- [Make your own layout](https://evopix.in/guide/custom-layout.html): Move windows, choose buttons and save your set-up.
+- [Zoom, move and undo](https://evopix.in/guide/zoom-undo.html): Get around the picture and take steps back.
+
+### Passport and ID photos
+
+- [Make a passport photo](https://evopix.in/guide/passport-photo.html): Choose a size, add a photo and get a ready result.
+- [Take a better passport photo](https://evopix.in/guide/passport-tips.html): Light, pose and background advice.
+- [Print a sheet of photos](https://evopix.in/guide/passport-print.html): Many copies on one 4×6 inch or A4 page.
+
+### PDF
+
+- [Write a new PDF](https://evopix.in/guide/pdf-write.html): An empty page that works like a simple word processor.
+- [Edit an existing PDF](https://evopix.in/guide/pdf-edit.html): Change words, add photos and erase parts.
+- [Sign and fill in a form](https://evopix.in/guide/pdf-sign.html): Signature, ticks, dates and highlights.
+- [Turn photos into a PDF](https://evopix.in/guide/pdf-photos.html): Put pictures or paper pages into one file.
+- [Arrange, turn and join pages](https://evopix.in/guide/pdf-pages.html): Reorder, delete, copy or add pages from another PDF.
+
+### Presentations (PPT)
+
+- [Make a presentation](https://evopix.in/guide/ppt-make.html): From a template, your notes or a blank slide.
+- [Tables, charts and arranging](https://evopix.in/guide/ppt-data.html): Show numbers clearly and line things up.
+- [Present and rehearse](https://evopix.in/guide/ppt-show.html): Play slides full screen with notes and a timer.
+- [Open and save PowerPoint files](https://evopix.in/guide/ppt-save.html): Work with .pptx, PDF and pictures.
+
+### Templates and social posts
+
+- [Use a template](https://evopix.in/guide/templates.html): Replace the words and photo, keep the design.
+- [Instagram carousel](https://evopix.in/guide/carousel.html): Seamless slides that line up when people swipe.
+- [QR codes and barcodes](https://evopix.in/guide/qr.html): Codes for links, Wi-Fi, contact details and products.
+- [Start on a blank canvas](https://evopix.in/guide/new-canvas.html): Ready sizes for social media, video and print.
+
+### AI tools
+
+- [How the AI tools work](https://evopix.in/guide/ai-basics.html): Downloads, limits and what to expect.
+- [Remove a background](https://evopix.in/guide/remove-background.html): Cut out a person, product, pet or car.
+- [Remove an object](https://evopix.in/guide/object-remover.html): Paint over it and Evopix fills the gap.
+- [Replace the sky](https://evopix.in/guide/sky.html): Blue, cloudy, sunset or night skies.
+- [Make a photo bigger and sharper](https://evopix.in/guide/make-hd.html): Enlarge 2, 3 or 4 times.
+- [Auto fix](https://evopix.in/guide/auto-fix.html): Better light and colour in one tap.
+- [Create an AI image](https://evopix.in/guide/ai-image.html): Type a description and get a new picture.
+- [Generative fill](https://evopix.in/guide/gen-fill.html): Fill a selected area so it matches the photo.
+- [Edit the text in a photo](https://evopix.in/guide/text-photo.html): Turn words in a picture into text you can change.
+
+### The Assistant
+
+- [Use the Assistant chat](https://evopix.in/guide/assistant-basics.html): Type or say what you want done.
+- [Check my design](https://evopix.in/guide/design-check.html): A score, clear advice and one-tap fixes.
+- [Get design ideas](https://evopix.in/guide/design-ideas.html): Colours, fonts and layouts for an occasion.
+- [Turn a picture into a prompt](https://evopix.in/guide/prompt.html): Describe a photo in words for AI image.
+
+### Improve a photo
+
+- [Crop, straighten and resize](https://evopix.in/guide/crop.html): Cut the edges, turn, flip or change the size.
+- [Adjust light and colour](https://evopix.in/guide/adjust.html): Sliders for brightness, contrast, warmth and more.
+- [Colour fix, wheels and curves](https://evopix.in/guide/colour-fix.html): Correct a tint, or grade a photo with full control.
+- [Colour warper](https://evopix.in/guide/colour-warper.html): Drag one colour to another, and lock the ones to keep.
+- [HDR](https://evopix.in/guide/hdr.html): Open up dark parts and calm bright ones.
+- [Fix spots and copy areas](https://evopix.in/guide/heal-clone.html): Clean skin, dust and small marks.
+- [Blur](https://evopix.in/guide/blur.html): Soften the background or add movement.
+
+### Looks and effects
+
+- [Filters and effects](https://evopix.in/guide/filters.html): Ready-made styles with their own sliders.
+- [Colour looks and LUTs](https://evopix.in/guide/looks.html): Film and cinema colours in one tap.
+- [Shadow, glow and reflection](https://evopix.in/guide/shadow.html): Make cut-outs and text stand off the page.
+- [Outline](https://evopix.in/guide/outline.html): A border around cut-outs, text or a selection.
+- [Turn, tilt and bend in 3D](https://evopix.in/guide/warp.html): Fit a design on a screen, wall, cup or flag.
+- [Reshape](https://evopix.in/guide/liquify.html): Push, slim, grow or twirl parts of a picture.
+- [Record steps and repeat them](https://evopix.in/guide/recorded-actions.html): The same edit on one photo or many.
+- [Time-lapse of your edit](https://evopix.in/guide/time-lapse.html): A fast video of how you made it.
+
+### Layers and selections
+
+- [Work with layers](https://evopix.in/guide/layers.html): Every photo, text and drawing on its own sheet.
+- [Move, resize and turn a layer](https://evopix.in/guide/transform.html): Handles on the picture for quick changes.
+- [Blend modes](https://evopix.in/guide/blend.html): Mix a layer with what is under it.
+- [Hide parts without erasing](https://evopix.in/guide/mask.html): A layer mask you can change at any time.
+- [Adjustment layers](https://evopix.in/guide/adjustment-layer.html): Colour changes you can edit again.
+- [Select part of a picture](https://evopix.in/guide/select-basics.html): Change only the area you choose.
+- [Magic select and Object wand](https://evopix.in/guide/magic-select.html): Select a colour or a whole thing in one tap.
+
+### Text, drawing and shapes
+
+- [Add and style text](https://evopix.in/guide/text.html): Fonts, outlines, curves and quick styles.
+- [The Evopix keyboard](https://evopix.in/guide/keyboard.html): A small keyboard that leaves room for your picture.
+- [Draw and paint](https://evopix.in/guide/brushes.html): Soft and hard brushes, plus a full brush library in Pro.
+- [Ink pen and handwriting](https://evopix.in/guide/ink-pen.html): Smooth lines for signatures and notes.
+- [Colours, fill and gradients](https://evopix.in/guide/colour-gradient.html): Pick, save and blend colours.
+- [Shapes](https://evopix.in/guide/shapes.html): Boxes, circles, arrows, stars and more.
+- [Pathfinder: combine shapes](https://evopix.in/guide/pathfinder.html): Join, cut and divide shapes, text and cut-outs.
+- [The round angle dial](https://evopix.in/guide/angle-dial.html): Set directions and turns exactly.
+
+### Save, share and back up
+
+- [Save or share a picture](https://evopix.in/guide/save.html): To your Gallery, chat apps or another format.
+- [Meet a file size limit](https://evopix.in/guide/file-size.html): For forms that ask for, say, under 50 KB.
+- [Files for a print shop](https://evopix.in/guide/cmyk.html): CMYK colours, paper types and print size.
+- [SVG for logos and icons](https://evopix.in/guide/svg.html): Shapes that stay sharp at any size.
+- [Keep a backup of your projects](https://evopix.in/guide/backup.html): Save a .zip copy with every layer.
+
+### Settings and Evopix Pro
+
+- [Theme, size and language](https://evopix.in/guide/settings-look.html): Colours, button size and the language of the app.
+- [Saving, canvas and storage](https://evopix.in/guide/settings-saving.html): Auto-save, undo steps, grid and free space.
+- [Mouse and keyboard shortcuts](https://evopix.in/guide/mouse-keys.html): Faster work on a tablet, desktop mode or mirrored phone.
+- [What Evopix Pro adds](https://evopix.in/guide/evopix-pro.html): Three extras on top of the free tools.
+- [Ads in the free version](https://evopix.in/guide/ads-free.html): When they appear and what you can change.
+- [Get new versions](https://evopix.in/guide/updates.html): Updates come through Google Play.
+
+### Privacy and safety
+
+- [Your photos and your privacy](https://evopix.in/guide/privacy.html): What stays on the phone and when the internet is used.
+- [Stay safe](https://evopix.in/guide/safe-use.html): Simple habits that protect you.
+- [Edit and create responsibly](https://evopix.in/guide/responsible.html): Fair use of AI, faces and documents.
+
+### Problems and help
+
+- [A tool does nothing](https://evopix.in/guide/not-working.html): The three usual reasons.
+- [I can't find my project](https://evopix.in/guide/lost-project.html): Where to look, and what can be brought back.
+- [The app is slow or runs out of memory](https://evopix.in/guide/slow.html): Make big pictures easier to handle.
+- [A download stops](https://evopix.in/guide/download-problem.html): AI models, languages and fonts.
+- [My cut-out has a white background](https://evopix.in/guide/white-background.html): Save it in a format that keeps clear areas.
+- [Contact support](https://evopix.in/guide/help.html): How to get a quick and useful answer.

@@ -1,0 +1,1519 @@
+# EvoPix
+
+> EvoPix (listed on Google Play as “Evopix - Pro Photo Editor”) is a layered photo editor and graphic design app for Android developed by Arjun Mankar in Maharashtra, India. There is a separate edition for 64-bit Windows. EvoPix supports layers, masks, selections and colour correction. The Android app also includes tools for passport photos, PDFs and presentations.
+
+Official website and publisher information are available at [evopix.in](https://evopix.in/) and on the [developer page](https://evopix.in/about.html). Feature availability varies by platform. Check the [Windows page](https://evopix.in/windows/) for desktop capabilities and system requirements.
+
+## Android features and requirements
+
+- Android 10 or later. The package ID is com.evopix.photoeditor
+- Price: free to install, with ads. Evopix Pro is an optional subscription that removes ads and adds Generative fill and layered PSD export
+- Editors: Classic (simple), Pro (desktop-style panels) and Custom (your own arrangement)
+- AI tools: AI image from a text description, background remover, object remover, sky replacement, Object wand, Make HD, and turning a picture into a prompt
+- Assistant: an automatic helper that carries out typed or spoken editing commands. It is not a general chatbot and does not search the web
+- Documents: passport and ID photo sheets, PDF writing, editing and signing, PowerPoint files
+- Opens: JPEG, PNG, PSD, PDF, SVG and compatible RAW/DNG files
+- Exports: JPG, PNG, WebP, PDF, TIFF, BMP, SVG, CMYK for print, and layered PSD with Pro
+- Privacy: editing tools run on the device. Evopix is not a fully offline app: ads (Google AdMob), AI model downloads, fonts, languages, purchases, updates and voice typing use the internet
+
+## Official links
+
+- [Android on Google Play](https://play.google.com/store/apps/details?id=com.evopix.photoeditor)
+- [Features](https://evopix.in/features.html)
+- [Ideas behind EvoPix](https://evopix.in/ideas.html)
+- [Support](https://evopix.in/contact.html)
+- [Privacy and data use](https://evopix.in/privacy.html)
+- [Search and browse the guide](https://evopix.in/guide.html)
+
+# Android user guide
+
+## Your first edit
+
+Source: https://evopix.in/guide/first-edit.html
+
+From opening a photo to saving it, in about two minutes.
+
+A good first try: open a photo, improve it, add a few words and save it. Undo takes back your last steps if you want to try again.
+Where to find it: Home › Open photo
+1. On Home, tap **Open photo**, then choose **Gallery** or **Files**.
+1. Pinch with two fingers to zoom. Drag with two fingers to move around the picture.
+1. Tap **Auto fix** to improve light and colour, or **Adjust** to set them yourself. Tap **Apply** to keep the change.
+1. Choose **Text**, tap the picture, type your words and pick a font.
+1. Tap **Save photo** (Classic) or **Save** (Pro), then save the picture to your Gallery or share it.
+- Useful for: Fixing a dark photo before you send it
+- Useful for: Adding a name, date or price to a picture
+- Useful for: Learning the app without touching the original: the photo in your Gallery is not changed
+Keep in mind: Your project is kept in Evopix while you work. Find it later under **Recent projects** on Home.
+
+## The Home screen
+
+Source: https://evopix.in/guide/home.html
+
+New project, special tools and your recent work.
+
+Home looks the same in every layout. The large buttons start something new, and your recent work is listed below them.
+Where to find it: The house icon in the menu
+- **New project**: start from photos, the camera, a copied picture, a blank canvas or a file such as PSD, SVG, RAW or an Evopix project.
+- **Passport photos**, **PDF** and **PPT**: go straight to those tools.
+- **Open photo**: pick one picture and start editing.
+- **The menu** has five icons: Home, Templates, PPT, PDF and Settings. It sits along the bottom, or at the side when the phone is sideways. Hold an icon to see its name.
+1. To find an old project, tap the search button at the top and type part of its name. You can also sort by newest or by name.
+1. Open the menu on a project to open, export, rename, duplicate or delete it.
+- Useful for: Going back to a poster to change the date
+- Useful for: Duplicating a project to make a second version
+Keep in mind: Deleting a project cannot be undone. Save a .zip copy first if you may need it again.
+
+## Classic, Pro or Custom
+
+Source: https://evopix.in/guide/layouts.html
+
+Three editors with the same tools behind them.
+
+The layout changes only the editor. Home, Templates, PDF, PPT and Settings stay the same, and your projects open in all three.
+Where to find it: Settings › Editor › Layout style
+- **Classic**: large buttons with plain names, sorted into Photo, Add, Edit, Fix, Magic and More. Best if you are new to editing.
+- **Pro**: a menu bar, a tool column and a Layers panel, like desktop editors. Best for detailed work with many layers.
+- **Custom**: windows you can move and resize, with the buttons you choose.
+1. Open **Settings › Editor** and choose a **Layout style**.
+1. In Classic, **Easy editor** shows only everyday tools. Turn it off to see every tool on screen.
+1. From the Classic editor you can also tap **Pro layout** at the top. Your picture stays open.
+- Useful for: Classic for quick fixes and family photos
+- Useful for: Pro for posters, product photos and layered designs
+- Useful for: Custom if you are left-handed or want bigger buttons
+
+## Find any tool
+
+Source: https://evopix.in/guide/all-tools.html
+
+Search every tool with everyday words.
+
+**All tools** lists everything Evopix can do. You don't need to know the name of a tool: type what you want to happen.
+Where to find it: Classic editor › More › All tools
+1. Open a photo, then tap **More › All tools**.
+1. Type something like *remove background*, *bigger*, *outline* or *sky*.
+1. Tap a result to open that tool.
+1. Or tap **Show every tool** to browse the groups.
+- Tools marked **PRO** need Evopix Pro.
+- In the Pro editor, the same tools are in the menu bar and under **Advanced**.
+- Useful for: Using a tool you have seen once but can't find again
+- Useful for: Discovering what the app can do
+Keep in mind: You can also ask the Assistant, for example "open brushes" or "how do I add text?".
+
+## Around the Pro editor
+
+Source: https://evopix.in/guide/pro-editor.html
+
+What each bar and panel is for.
+
+The Pro editor keeps the main tools on screen all the time. A panel opens beside your picture, so you see the change while you make it.
+Where to find it: Settings › Editor › Layout style › Pro
+- **Menu bar**: File, Select, Adjust, Correct, Grade, Filters, Crop and Advanced. The arrow at the far left hides it. Pull the Menu tab down to bring it back.
+- **Options bar**: changes with the tool you hold. Pan, Transform, Import and Deselect are always close by.
+- **Tool column**: every drawing and selecting tool has its own button, with Snap, Advanced tools and your two colours at the end. Tap ⇄ to swap the colours.
+- **Layers panel**: your layers with blend mode, opacity and quick buttons.
+- **Section names**: on a wide screen, long panels list their sections on the left. Tap a name to jump to it.
+1. Tap a menu word or a tool to open its panel.
+1. Move the sliders and watch the picture.
+1. Tap **Apply** to keep the change, or the arrow beside the panel's name to leave it. The tool then returns to Pan.
+- Useful for: Posters and flyers with many parts
+- Useful for: Product photos that need exact cut-outs and shadows
+Keep in mind: For a tour that lights up each part of the screen, open the editor's Settings and tap **Feature guide**.
+
+## Make your own layout
+
+Source: https://evopix.in/guide/custom-layout.html
+
+Move windows, choose buttons and save your set-up.
+
+In the Custom layout, tools and layers are in windows. You decide where they sit, how big the buttons are and which tools you see.
+Where to find it: Custom editor › sliders button on the Tools window
+1. Choose **Custom** in Settings, then open a picture.
+1. Tap the sliders button to open **Customise layout**. Changes show at once.
+1. Start from a ready layout: Standard, Left-handed, Compact, Big buttons, Painting or Photo retouch.
+1. Set the button size, buttons in a row, names and see-through windows.
+1. Tap **Choose bar buttons** to pick what the top and bottom bars show, and in which order.
+1. Save up to three set-ups under **My layouts**.
+- Useful for: Keeping tools under your left thumb
+- Useful for: A drawing set-up with only brushes and layers
+- Useful for: Bigger buttons for easier tapping
+Keep in mind: Turn on **Lock windows in place** once you like your set-up, so nothing moves by accident.
+
+## Zoom, move and undo
+
+Source: https://evopix.in/guide/zoom-undo.html
+
+Get around the picture and take steps back.
+
+These work in every tool, so they are worth learning first.
+- **Zoom**: pinch with two fingers. With a mouse, use the wheel.
+- **Move around**: drag with two fingers, or use Pan (called Hand in Classic).
+- **Undo and Redo**: at the top of the editor. Undo keeps 25 steps, and you can choose between 5 and 50 in **Settings › Saving & export**.
+- **Turn the screen**: use the rotate button in the editor to go between upright and sideways. It lasts until you close the app.
+1. Zoom in before you erase, heal or cut out. Small strokes on a large view look cleaner.
+1. Tap **Fit** when you want to see the whole picture again.
+- Useful for: Cleaning up fine edges
+- Useful for: Trying an effect and going back if it isn't right
+Keep in mind: More undo steps use more memory. Lower the number if big pictures feel slow.
+
+## Make a passport photo
+
+Source: https://evopix.in/guide/passport-photo.html
+
+Choose a size, add a photo and get a ready result.
+
+Evopix cuts out the person, sets the head at the right height, adds the background colour and makes the picture in the correct size.
+Where to find it: Home › Passport photos
+1. Tap **Passport photos** on Home.
+1. Choose the background. White is the usual choice for passports.
+1. Choose how many photos you want: one to save, a 4×6 inch print, or an A4 page.
+1. Tap **Take a photo** or **Choose a photo**.
+1. Check the head position and the edges of the hair, then save, share or print.
+- **More sizes**: open **Templates** and switch to **Passport & ID** for India passport (35 × 45 mm), visa and OCI, PAN card, Aadhaar and Voter ID, driving licence, exam forms, student ID, stamp size, and passports or visas for the US, UK, Canada, Australia, Schengen, Japan, China and the Gulf.
+- **Your own size**: in the Pro layout, choose **Custom** and set the width, height and head size.
+- Useful for: Passport, visa and PAN applications
+- Useful for: Exam and job forms that ask for a certain size
+- Useful for: A page of stamp-size photos for school
+Keep in mind: Rules change from office to office. Check the size, background and age of photo your form asks for before you send it.
+
+## Take a better passport photo
+
+Source: https://evopix.in/guide/passport-tips.html
+
+Light, pose and background advice.
+
+Most rejected photos have a shadow, a tilted head or the wrong size. A little care when you take the picture helps. The office decides which photos it accepts, so check its rules first.
+1. Stand about half a metre in front of a plain wall, facing a window or an open door.
+1. Ask someone to hold the phone at eye level. Selfies held close change the shape of the face.
+1. Look straight at the camera with a calm face, eyes open and shoulders level.
+1. Keep hair away from the eyes and take off tinted glasses.
+1. Leave space above the head so Evopix can frame it.
+- If the edge of the hair looks rough, open the photo in the editor and use **Cut out** with its refine brush.
+- Use **Auto fix** gently. The skin colour should look like you.
+- Useful for: Taking photos for the whole family at home
+- Useful for: Helping children sit for a school ID photo
+Keep in mind: Don't reshape the face or remove marks from an official photo. Many offices reject edited faces.
+
+## Print a sheet of photos
+
+Source: https://evopix.in/guide/passport-print.html
+
+Many copies on one 4×6 inch or A4 page.
+
+A print sheet puts several copies on one page at the true size, so a photo shop prints it like any other picture.
+Where to find it: Passport photos › How many photos?
+1. Choose **On a 4×6 inch print** or **On an A4 page**. The number of copies is shown.
+1. Add the photo, check it and save the sheet.
+1. Send the file to a photo shop, or print it yourself.
+1. In the printer window choose **100%** or **actual size**, not "fit to page".
+1. Measure one photo with a ruler before you cut them all.
+- Useful for: Eight copies from one cheap 4×6 print
+- Useful for: Keeping spare copies for forms
+Keep in mind: Use photo paper. Plain office paper makes colours dull and is often refused.
+
+## Write a new PDF
+
+Source: https://evopix.in/guide/pdf-write.html
+
+An empty page that works like a simple word processor.
+
+Start with an empty A4 page and type. When a page is full, the text goes on to the next one by itself.
+Where to find it: PDF tab › Write a new PDF
+1. Open the **PDF** tab and tap **Write a new PDF**, or pick a template such as a resume, letter or bio data.
+1. Type your text. Use the bar at the bottom for font, size, colour, bold, italic, underline, alignment and lists.
+1. To change some words only, select them first. Otherwise the style goes on the paragraph you are in.
+1. Add a **Photo**, a drawing or your signature if you need one.
+1. Tap **Save**, then choose **Save to phone** or **Share**.
+- Useful for: A leave application or cover letter
+- Useful for: Class notes and simple reports
+- Useful for: A resume from a ready template
+Keep in mind: Your PDFs stay under **Your PDFs**, so you can open them again and change them.
+
+## Edit an existing PDF
+
+Source: https://evopix.in/guide/pdf-edit.html
+
+Change words, add photos and erase parts.
+
+Open a PDF from your phone and change what is on the page. Evopix keeps the look of the original words as closely as it can.
+Where to find it: PDF tab › Edit a PDF
+1. Tap **Edit a PDF** and choose the file. If it has a password, type it when asked.
+1. Tap a line of words to select it. Tap again to change it, or drag it to move it.
+1. Use **Text** and **Photo** to add something new anywhere on the page.
+1. Use **Erase** to drag over a part you want gone.
+1. Tap **Save**. This makes a new PDF, and the file you opened is not changed.
+- **Scanned pages** work too. Evopix reads the words in the picture so you can tap and replace them.
+- **Erase** really deletes the words underneath from the saved file. It doesn't just cover them.
+- Useful for: Correcting a wrong date or phone number
+- Useful for: Updating prices in a menu or price list
+- Useful for: Hiding an account number before you share a statement
+Keep in mind: Only change documents you have the right to change. Editing official papers, certificates or bills to mislead someone is against the law.
+
+## Sign and fill in a form
+
+Source: https://evopix.in/guide/pdf-sign.html
+
+Signature, ticks, dates and highlights.
+
+Fill in a form without printing it. Your signature is kept on this phone, so you write it only once.
+Where to find it: PDF tab › Edit a PDF › Sign or Tick
+1. Open the form with **Edit a PDF**.
+1. Tap **Text**, then tap each space and type your answer.
+1. Tap **Tick** to add a tick, a cross, a dot or today's date.
+1. Tap **Sign**, choose **New signature** and write it with your finger. Tap the page to place it.
+1. Drag it into position, then save the PDF.
+- **Mark** highlights words, and **Draw** writes freely on the page.
+- To remove a saved signature, open **Sign** and delete it there.
+- Useful for: School and club forms
+- Useful for: Rent agreements that accept a signed copy
+- Useful for: Notes on a document you are reviewing
+Keep in mind: This is a picture of your signature, not a certified digital signature. Some offices ask for the certified kind.
+
+## Turn photos into a PDF
+
+Source: https://evopix.in/guide/pdf-photos.html
+
+Put pictures or paper pages into one file.
+
+Choose photos from your phone, or photograph paper pages with the camera, and get one PDF with a page for each.
+Where to find it: Home › PDF
+1. Tap **PDF** on Home, then choose **From photos** or **From camera**. **Advanced** opens the PDF tab, where you can write and edit PDFs.
+1. Add your pictures and put them in order. Turn or remove any page.
+1. Open **PDF settings** if you want another page size, border or quality.
+1. Tap **Create PDF**, then save or share it.
+- **Show whole photo** keeps every part of the picture. **Fill the page** has no white edges but may cut a little off.
+- **Smaller file** is better for email and upload limits. **High** is better for printing.
+- Useful for: Sending homework or handwritten notes as one file
+- Useful for: Bills and receipts for a claim
+- Useful for: ID copies for an application
+Keep in mind: Lay paper flat near a window and take the photo from straight above. Avoid your own shadow.
+
+## Arrange, turn and join pages
+
+Source: https://evopix.in/guide/pdf-pages.html
+
+Reorder, delete, copy or add pages from another PDF.
+
+Use the page view to change the order of a document or to join two PDFs.
+Where to find it: In an open PDF, tap the page number at the top
+1. Tap a page to choose it.
+1. Move it **Earlier** or **Later**, turn it, copy it or delete it.
+1. Tap **Add** to put in an empty page, or pages **From a PDF**.
+1. Tap **Back to the page**, then save.
+- Useful for: Joining a cover letter and a resume
+- Useful for: Turning a page that was scanned sideways
+- Useful for: Taking one page out of a long file
+Keep in mind: A PDF needs at least one page, so add another before you delete the last one.
+
+## Make a presentation
+
+Source: https://evopix.in/guide/ppt-make.html
+
+From a template, your notes or a blank slide.
+
+Build slides on your phone and open them later in PowerPoint, Google Slides or Keynote.
+Where to find it: PPT tab
+1. Choose a template, such as a pitch, report, lesson, portfolio or resume. You can also tap **Blank**.
+1. Tap a title or text on the slide, then tap **Edit** to type your own words.
+1. Add slides with **New slide** and choose a layout for each.
+1. Use the bar above the slide to add text, pictures, shapes, tables and charts.
+1. Tap **Design** to change the theme, footer, slide numbers or slide size.
+- **Make slides from text**: paste your notes. An empty line starts a new slide, the first line is the title and the rest become points.
+- Useful for: A school project the night before
+- Useful for: A sales pitch with your own product photos
+- Useful for: A bio data page in English, Marathi or Hindi
+Keep in mind: Keep one idea on each slide. Three to five short lines are easier to follow than a full page.
+
+## Tables, charts and arranging
+
+Source: https://evopix.in/guide/ppt-data.html
+
+Show numbers clearly and line things up.
+
+Tables and charts stay real: you can change their numbers here and later in PowerPoint.
+1. Tap **Table** or **Chart** and choose a kind. A chart starts with sample numbers.
+1. Tap **Edit numbers** or **Edit table** and type your own. You can also paste cells copied from a spreadsheet.
+1. Tap anything on a slide to open **Style**, **Arrange** and **Animate**.
+1. In **Arrange**, line it up, put it in front or behind, turn it or fade it.
+1. Use **Lock in place** for a background or logo that should stay put.
+- Useful for: Marks, sales or survey results
+- Useful for: A price comparison table
+- Useful for: A timeline or plan
+Keep in mind: **Copy look** and **Paste look** give another shape or text the same style in two taps.
+
+## Present and rehearse
+
+Source: https://evopix.in/guide/ppt-show.html
+
+Play slides full screen with notes and a timer.
+
+Show your slides from the phone, or practise with your notes in front of you.
+Where to find it: In a presentation, tap Present
+1. Write what you want to say in **Notes**. Only you see it, in Rehearse.
+1. Choose how a slide comes in under **Motion**, and how single items appear under **Animate**.
+1. Tap **Present**, then choose **From the start**, **From this slide** or **Rehearse**.
+1. Tap or swipe for the next step. Hold a finger down to show a red pointer.
+- Useful for: Practising a talk to a set time
+- Useful for: Showing work on a TV or projector that mirrors your phone
+- Useful for: A display that plays by itself at a stall
+Keep in mind: Use one simple transition for all slides. Many different ones pull attention from your message.
+
+## Open and save PowerPoint files
+
+Source: https://evopix.in/guide/ppt-save.html
+
+Work with .pptx, PDF and pictures.
+
+Bring in a presentation from a computer, change it and send it back.
+1. In the **PPT** tab, tap **Open PowerPoint** and choose a .pptx file.
+1. Edit it as usual. Evopix tells you if some items could not be brought in.
+1. Tap **Export** and choose **PowerPoint**, **PDF** or **Pictures**.
+- **PowerPoint** if someone will edit it later.
+- **PDF** if it should look the same everywhere.
+- **Pictures** saves each slide as a PNG, for status updates or posts.
+- Useful for: Fixing a slide on the way to a meeting
+- Useful for: Sending slides to someone without PowerPoint
+Keep in mind: Old .ppt files can't be opened. In PowerPoint, save the file as .pptx first.
+
+## Use a template
+
+Source: https://evopix.in/guide/templates.html
+
+Replace the words and photo, keep the design.
+
+Templates are finished designs for products, sales, social posts, stories, events, festivals, food, cards, collages, thumbnails and more. Some are in Marathi and Hindi.
+Where to find it: Templates tab
+1. Open **Templates** and choose a category, or search.
+1. Tap a design. Type your own words, such as the name and price. Leave a box empty to keep the sample.
+1. Tap **Choose photo**, or use the sample photo for now. Product designs remove the photo's background for you.
+1. Tap **Create design**. Everything opens as layers.
+1. Tap any word, photo or shape to change it, then save.
+- Useful for: A sale post for a small shop
+- Useful for: Festival and birthday greetings
+- Useful for: A YouTube thumbnail in a few minutes
+Keep in mind: Check the sample words before you share. It is easy to miss a sample phone number or date.
+
+## Instagram carousel
+
+Source: https://evopix.in/guide/carousel.html
+
+Seamless slides that line up when people swipe.
+
+Split one wide picture into slides, or design across several slides on one long canvas.
+Where to find it: New project › Carousel
+1. Choose the number of slides and the slide size.
+1. Tap **Split a photo** to cut one wide picture, **Blank carousel** to design from nothing, or choose a template.
+1. Use the slide bar in the editor to move from slide to slide. The guide lines show where each one ends.
+1. Export the slides. They are numbered in posting order.
+- Useful for: A panorama that continues as people swipe
+- Useful for: Step-by-step tips or recipes
+- Useful for: Before and after pictures
+Keep in mind: Let a photo or line cross from one slide to the next. It gives people a reason to swipe.
+
+## QR codes and barcodes
+
+Source: https://evopix.in/guide/qr.html
+
+Codes for links, Wi-Fi, contact details and products.
+
+Make a code in your own colours, with a logo in the middle or a photo behind it.
+Where to find it: All tools › QR code, or Advanced › QR / Barcode
+1. Choose what it is for: link, text, Wi-Fi, phone, email or barcode.
+1. Type the details. Check them letter by letter.
+1. Pick a designer look, or set the dots, corners, colours, frame and label yourself.
+1. Add a logo if you like. The code then corrects more errors, so it can still be read.
+1. Tap **Add to picture**, then scan it with another phone.
+- Useful for: Menus and table cards
+- Useful for: Wi-Fi for guests
+- Useful for: A link on a poster or business card
+Keep in mind: Keep the code dark on a light background, and always test the printed copy before you print many. A Wi-Fi code contains the password, so share it only with people who may use it.
+
+## Start on a blank canvas
+
+Source: https://evopix.in/guide/new-canvas.html
+
+Ready sizes for social media, video and print.
+
+Choose the size first, so your design isn't cut off later.
+Where to find it: New project › Blank canvas
+1. Pick a ready size from **Social**, **Video**, **Design** or **Print**, or type the width and height.
+1. Choose the background: white, black, clear or a colour.
+1. Check the preview, then tap **Create canvas**.
+- **Clear** has no background, which is right for logos and stickers. Save those as PNG.
+- Useful for: A logo or sticker
+- Useful for: An A4 notice
+- Useful for: A cover picture for a page or channel
+Keep in mind: For print, choose a big size from the start. Making a small design bigger later looks soft.
+
+## How the AI tools work
+
+Source: https://evopix.in/guide/ai-basics.html
+
+Downloads, limits and what to expect.
+
+The AI tools in Evopix run on your device. They are not all ready at once: some need a download first, and results depend on the photo and the phone.
+1. Open the tool. If it needs a download, follow the message on the screen.
+1. Use Wi-Fi for large downloads, and keep the app open until they finish.
+1. Try the tool on a copy or a small area first.
+1. Tap **Undo** if the result isn't right.
+- **AI image** needs more than 1 GB of storage. A phone with 6 GB of memory or more works best.
+- **Object wand** and the finder in the object remover need about 15 MB.
+- **AI eraser** needs about 37 MB.
+- **Describe in detail** needs about 280 MB.
+- Downloads need the internet. Ads, updates, purchases and voice typing use it too.
+Keep in mind: AI makes mistakes. Look closely at hands, faces, hair, edges and words before you use a picture.
+
+## Remove a background
+
+Source: https://evopix.in/guide/remove-background.html
+
+Cut out a person, product, pet or car.
+
+Keeps your subject and makes the rest see-through. You can then add a colour, a blurred background or another photo.
+Where to find it: Magic › Cut out (Classic), Advanced › Background remover (Pro)
+1. Choose **Auto** and what to keep: the main subject, people, vehicles, animals, or an object you tap.
+1. Tap **Remove background**.
+1. Pick what goes behind it: transparent, white, black, a colour or a blurred copy of the photo.
+1. Zoom in on the edge. Use the edge sliders, or the refine brush to erase leftovers and restore missing parts.
+1. Save the object as a transparent PNG, or keep editing.
+- **Lasso** and **Brush** let you mark a difficult subject yourself.
+- **Remove all people** does the opposite: the people go and the place stays. In Pro on a wide screen, tap **Remove people** at the top first.
+- In Pro on a wide screen, the background, edge and save steps appear once the background is gone.
+- Useful for: Product photos on a white background
+- Useful for: Stickers and profile pictures
+- Useful for: Putting a person into a poster
+Keep in mind: Choose **On a new layer** to keep the original photo underneath.
+
+## Remove an object
+
+Source: https://evopix.in/guide/object-remover.html
+
+Paint over it and Evopix fills the gap.
+
+Removes things you don't want and rebuilds what was probably behind them.
+Where to find it: Magic › Remove (Classic), Advanced › Object remover (Pro)
+1. Zoom in on the object.
+1. Choose **Brush** or **Lasso** and mark all of it. The object is removed when you lift your finger.
+1. Leave **Also remove its shadow** on if it has a shadow on the ground.
+1. If something is left, mark that part again.
+- **AI** suits large objects and detailed backgrounds. **Classic** suits small spots.
+- Useful for: Wires, bins and signs in travel photos
+- Useful for: Strangers in the background
+- Useful for: Dust and scratches on old pictures
+Keep in mind: Remove one thing at a time. Several small steps look better than one large one.
+
+## Replace the sky
+
+Source: https://evopix.in/guide/sky.html
+
+Blue, cloudy, sunset or night skies.
+
+Finds the sky in your photo and puts in a new one, then matches the light and colour of the ground to it.
+Where to find it: Magic › New sky (Classic), Advanced › Sky (Pro)
+1. Wait a moment while the sky is found.
+1. Switch the previews between **Sky only** and **On my photo**, then tap a sky.
+1. Open the tint, light and colour adjustments if the ground looks too warm or too cold.
+1. Tap **Apply**.
+- Useful for: Property and hotel photos taken on a grey day
+- Useful for: Travel pictures with a white sky
+- Useful for: A sunset mood for a poster
+Keep in mind: Match the light. A photo with soft shadows looks right under clouds, but odd under a bright noon sky.
+
+## Make a photo bigger and sharper
+
+Source: https://evopix.in/guide/make-hd.html
+
+Enlarge 2, 3 or 4 times.
+
+Makes the picture larger with clean edges. It can also clean up blocky marks from heavy compression first.
+Where to find it: Magic › Make HD (Classic), Advanced › Upscale (Pro)
+1. Choose **2x**, **3x** or **4x**. The new size is shown.
+1. Turn on noise cleaning for pictures saved from chats.
+1. Set the sharpness, then tap **Enlarge**.
+1. Zoom to 100% to check the result.
+- Useful for: Printing a small photo
+- Useful for: Using an old logo in a new design
+- Useful for: Cropping close and still having enough pixels
+Keep in mind: It can't bring back detail that was never there. A very blurry photo will be larger, but still soft.
+
+## Auto fix
+
+Source: https://evopix.in/guide/auto-fix.html
+
+Better light and colour in one tap.
+
+Looks at the photo and corrects darkness, flat colours, colour tint, noise and softness.
+Where to find it: Photo › Auto fix (Classic), Advanced › Auto enhance (Pro)
+1. Open **Auto fix**. The improved photo shows straight away.
+1. Choose **Low light**, **Fix hazy / flat**, **Colour fix only** or **Clean noise** if one of them fits better.
+1. Move the sliders for more or less, then tap **Apply**.
+- Useful for: Indoor and evening photos
+- Useful for: Many quick fixes before sharing an album
+Keep in mind: Use it first, then fine-tune with **Adjust**. It gives you a better starting point.
+
+## Create an AI image
+
+Source: https://evopix.in/guide/ai-image.html
+
+Type a description and get a new picture.
+
+Type what you want to see, and Evopix makes a picture from it on your device.
+Where to find it: Magic › AI image (Classic), Advanced › AI image (Pro)
+1. The first time, download the AI model. It is more than 1 GB, so use Wi-Fi.
+1. Describe the picture in a sentence, or tap one of the ideas.
+1. Choose a style (Photo, Poster, Cartoon, 3D or Art), a shape and a quality.
+1. Tap **Generate** and keep the page open.
+1. Add the result to your picture, open it as a new project, or save it.
+- **Fast** is good for trying ideas. **Best** has more detail and takes longer.
+- **More settings** has size, number of pictures, lighting, camera and colours. **Keep the same look** holds the layout while you change the words.
+- Write the subject first, then the place, then the light: *a red bicycle by a wooden door, morning sun*.
+- Some words are refused. A filter blocks many sexual, violent and hateful descriptions, but it can't catch everything.
+- If a picture is offensive or harmful, tap **Report this picture**, choose a reason and send it. The report has your reason, note, app version and, if you allow it, your description. The picture is not included.
+- Useful for: A background for a poster
+- Useful for: Pictures for a story or a school project
+- Useful for: Trying ideas before a photo shoot
+Keep in mind: AI can get hands, faces and written words wrong, and a result can look like existing work. Don't use it to mislead people or to copy a real person.
+
+## Generative fill
+
+Source: https://evopix.in/guide/gen-fill.html
+
+Fill a selected area so it matches the photo.
+
+Select an area and Evopix fills it with content that fits the picture around it.
+Where to find it: All tools › AI fill, or Advanced › Gen fill
+1. Select the area with Lasso, Box or Magic select. Go a little past the edge of the object.
+1. Open **Gen fill** and choose a style. **AI (realistic)** suits most photos, **Smart** repeats texture, and **Smooth** suits plain sky or walls.
+1. Tap **Generate**. Tap **New variation** for another result.
+1. Adjust the soft edge and photo grain so it blends in.
+- Useful for: Filling empty corners after you straighten a photo
+- Useful for: Removing something large with more control
+- Useful for: Repairing a torn or damaged area
+Keep in mind: Fill large areas in two or three smaller parts. Each part then has more real photo beside it to copy from.
+
+## Edit the text in a photo
+
+Source: https://evopix.in/guide/text-photo.html
+
+Turn words in a picture into text you can change.
+
+Reads English, Hindi and Marathi words in a flat picture and rebuilds them as text layers with a matching font, size and colour.
+Where to find it: All tools › Text from photo, or Advanced › Text layers
+1. Open the poster or screenshot.
+1. Choose **Per line** or **Per paragraph**, and whether to remove the original words.
+1. Tap **Convert text to layers** and wait.
+1. Tap a new text layer to change its words.
+- Useful for: Changing the date on last year's poster
+- Useful for: Correcting a spelling mistake when the original file is lost
+- Useful for: Copying words out of a picture
+Keep in mind: Clear, straight and large letters work best. Check names and numbers, because similar letters can be mixed up.
+
+## Use the Assistant chat
+
+Source: https://evopix.in/guide/assistant-basics.html
+
+Type or say what you want done.
+
+The Assistant is a helper inside the editor. It carries out edits, opens tools and answers questions about Evopix. It understands everyday English and Hinglish, and small spelling mistakes are fine.
+Where to find it: The round Assistant button in the editor
+1. Select the layer you want to change.
+1. Tap the Assistant button and type, or tap the microphone and speak. You can also hold the button to talk.
+1. Ask for one thing or several: *make it brighter and remove the background*.
+1. If it isn't sure, it shows buttons with what you may have meant.
+1. Tap **Undo** in the reply to take everything back.
+- **Photo**: *rotate left*, *crop to square*, *make it warmer*.
+- **Layers**: *duplicate this layer*, *move it to the top*, *set opacity to 50*, *merge the ticked layers*.
+- **Text**: *make the text yellow*, *make the text bigger*.
+- **Questions**: *how do I add a shadow?*
+- **What it is**: an automatic helper with built-in commands and answers, not a person. It doesn't search the web or know the news.
+- **Voice**: your phone's own voice typing listens and turns speech into text. That service may use the internet and has its own privacy terms.
+- Useful for: Editing while you hold something in the other hand
+- Useful for: Finding tools without learning the menus
+Keep in mind: The Assistant can misunderstand you. Check the picture after each command.
+
+## Check my design
+
+Source: https://evopix.in/guide/design-check.html
+
+A score, clear advice and one-tap fixes.
+
+Looks at colours, contrast, balance, fonts, alignment and text size, and tells you what to improve.
+1. Open your design, then the Assistant.
+1. Tap **Check my design**.
+1. Read the notes. Each names the layer it is about.
+1. Tap a fix, or **Fix all**, then **Check again**. **Undo all** brings the design back.
+- Useful for: A last look before you print or post
+- Useful for: Learning why a design feels crowded
+Keep in mind: Treat the score as advice. If you broke a rule on purpose, keep it.
+
+## Get design ideas
+
+Source: https://evopix.in/guide/design-ideas.html
+
+Colours, fonts and layouts for an occasion.
+
+Tell the Assistant what you are making and it suggests ideas with colours, fonts, a layout and the reason they work.
+1. Open the Assistant and tap **Design ideas**, or type *ideas for a birthday poster*.
+1. Look through the ideas and choose one.
+1. Ask about colours too, for example *what goes with navy?*
+- Useful for: Wedding, birthday and festival cards
+- Useful for: A new look for shop offers
+Keep in mind: Say who it is for. *Sale poster for a kids' toy shop* gets a more useful answer than *poster*.
+
+## Turn a picture into a prompt
+
+Source: https://evopix.in/guide/prompt.html
+
+Describe a photo in words for AI image.
+
+Writes a description of your picture: the subject, place, light, colours and mood. Use it to make something similar.
+1. Open a picture, then the Assistant, and tap **Generate prompt**.
+1. Tap **Copy prompt**, or **Use in AI image** for the short version.
+1. For more detail, tap **Describe in detail**. This needs one extra download.
+- Useful for: Making a new picture in the same mood
+- Useful for: Writing a caption or description of a photo
+Keep in mind: Change a few words, such as the place or time of day, to make the new picture your own.
+
+## Crop, straighten and resize
+
+Source: https://evopix.in/guide/crop.html
+
+Cut the edges, turn, flip or change the size.
+
+Set the frame of the picture. Corners and edges can be dragged, and ready shapes keep the right proportions.
+Where to find it: Crop
+1. Open **Crop** and choose a shape, such as 1:1, 4:5, 9:16 or 16:9, or leave it on **Free**.
+1. Drag the corners. Drag inside the frame to move it.
+1. Turn the round **Straighten** dial until the horizon is level.
+1. Use **Left 90°**, **Right 90°** and the flips if needed, then tap **Apply**.
+- **Guides** shows thirds or the golden ratio to help you place the subject.
+- **Image size** changes the width and height in pixels.
+- Useful for: Fitting a photo to a post, story or video
+- Useful for: Straightening a tilted building
+- Useful for: Cutting out a distracting edge
+Keep in mind: Place eyes or the horizon on a guide line instead of the exact middle. It often looks more natural.
+
+## Adjust light and colour
+
+Source: https://evopix.in/guide/adjust.html
+
+Sliders for brightness, contrast, warmth and more.
+
+The most useful panel for everyday photos. Every slider shows its effect live.
+Where to find it: Photo › Adjust (Classic), Adjust (Pro)
+1. Set **Brightness** and **Contrast** first.
+1. Use **Temperature** to make the photo warmer or cooler.
+1. Add a little **Saturation** or **Vibrance**. Vibrance is gentler on skin.
+1. Tap **Show all adjustments** in Classic for exposure, black and white point, clarity, dehaze, noise and more.
+1. Double-tap a slider to reset it. Tap **Apply** to keep the result.
+- Useful for: Bringing back a dark face
+- Useful for: Cutting through haze in a landscape
+- Useful for: Matching several photos in one design
+Keep in mind: Stop when you notice the edit, then go back a little. Small changes look the most real.
+
+## Colour fix, wheels and curves
+
+Source: https://evopix.in/guide/colour-fix.html
+
+Correct a tint, or grade a photo with full control.
+
+For photos that look yellow, blue or flat, and for exact colour work. It is called **Correct** in Pro.
+Where to find it: Fix › Colour fix (Classic), Correct (Pro)
+1. If the photo has a tint, move **Temperature** and **Tint** until white things look white.
+1. Use the **colour wheels** to change shadows, midtones and highlights separately. Drag the dot toward a colour.
+1. Use **Curves** for contrast. Tap the line to add a point, then drag it.
+1. Use the **colour mixer** to change one colour only, such as the green of leaves.
+1. Tap **Save current** to keep your settings as a profile for other photos.
+- The **colour warper**, lower in the same panel, pulls one colour to another. It has its own topic below.
+- The **histogram** shows how many dark and bright parts there are. If it is pushed against one side, detail is being lost there.
+- Useful for: Photos taken under yellow bulbs
+- Useful for: The same look for a whole set of product photos
+- Useful for: A soft teal and orange film style
+Keep in mind: An **adjustment layer** does the same without changing the photo, so you can edit it again tomorrow.
+
+## Colour warper
+
+Source: https://evopix.in/guide/colour-warper.html
+
+Drag one colour to another, and lock the ones to keep.
+
+The warper shows your colours as a web of points. Drag a point and the colours near it follow smoothly. The small dots are the colours in your photo.
+Where to find it: Colour fix (Correct) › Colour warper
+1. Turn on **Drag on the photo**, touch a colour in the picture and drag. This is the quickest way to start.
+1. Or drag a point on the web. Around the wheel changes the hue, outwards makes the colour stronger, and toward the middle makes it greyer.
+1. Tap a point and use the **Hue**, **Saturation** and **Brightness** sliders for exact changes.
+1. To protect a colour such as skin, tap its point and then **Lock**.
+1. To undo one point, hold it or tap **Put back**. **Reset warper** clears everything.
+- **Several**: turn it on to choose more than one point. **Select spoke** takes one hue from grey to strong, and **Select ring** takes all hues of the same strength.
+- **Neighbouring hues follow**: choose Not at all, Softly or Widely.
+- **Number of points**: more points give finer control, fewer points give smoother changes.
+- **Colour & brightness**: a second web that changes a colour by how dark or bright it is. Turn **Colour line** to choose which two opposite colours it works on.
+- Useful for: Make a dull sky bluer and leave skin alone
+- Useful for: Turn green leaves to autumn orange
+- Useful for: Match a product to its real colour
+Keep in mind: Lock the colours you like first, then drag the one you want to change. Small moves look the most natural.
+
+## HDR
+
+Source: https://evopix.in/guide/hdr.html
+
+Open up dark parts and calm bright ones.
+
+Brings out detail at both ends of a photo, such as a bright window in a dark room.
+Where to find it: Colour fix (Correct) › HDR mode
+1. Choose a starting look.
+1. Raise **Shadows** to open dark areas, and use **Highlights** to calm bright ones.
+1. Add **Detail** slowly, then smooth the result if it looks rough.
+- Useful for: Rooms with bright windows
+- Useful for: Landscapes with a bright sky
+- Useful for: Cars and buildings with fine detail
+Keep in mind: Go easy on portraits. Strong HDR makes skin look rough.
+
+## Fix spots and copy areas
+
+Source: https://evopix.in/guide/heal-clone.html
+
+Clean skin, dust and small marks.
+
+**Fix spots** (Heal) blends a mark into the area around it. **Copy area** (Clone stamp) paints an exact copy from another place.
+Where to find it: Fix › Fix spots or Copy area (Classic), tool column (Pro)
+1. Zoom in and set the brush a little larger than the mark.
+1. With **Fix spots**, paint over the mark and lift your finger.
+1. With **Copy area**, tap the place to copy from, then paint where it should go.
+- Useful for: Spots on skin and dust on old photos
+- Useful for: Repeating grass, bricks or fabric
+- Useful for: Cleaning a scan
+Keep in mind: Use short strokes, and choose a new source often. Repeated patterns are what people notice.
+
+## Blur
+
+Source: https://evopix.in/guide/blur.html
+
+Soften the background or add movement.
+
+**Blur background** finds the subject and blurs the rest in one tap. Other kinds give movement, depth or a soft glow.
+Where to find it: Fix › Blur (Classic), Blur in the options bar (Pro)
+1. Tap the **Blur background** card for a portrait look. Your subject stays sharp.
+1. Pick a **Blur type** under it: Soft, Lens, Lights, Motion, Zoom or Pixelate. Each one shows its own sliders.
+1. Or choose a card by its picture: Gaussian, Lens, Bokeh, Tilt-shift, Motion, Zoom, Spin and more.
+1. Set the amount. Some kinds also let you choose where the picture stays sharp.
+1. Add a little noise so the blur matches the photo, then tap **Apply**.
+- Useful for: Making a person stand out
+- Useful for: Hiding a messy room
+- Useful for: Speed for a bike or car
+- Useful for: Covering a number plate or address: select it first, then blur
+Keep in mind: To hide private details for good, cover them with a solid shape or blur strongly, and share a new JPG or PNG. Light blur can sometimes still be read.
+
+## Filters and effects
+
+Source: https://evopix.in/guide/filters.html
+
+Ready-made styles with their own sliders.
+
+Colour filters, art styles, light and weather, retro looks and distortions. Each preview uses your own photo.
+Where to find it: Photo › Filters (Classic), Filters (Pro)
+1. Open **Filters** and tap a preview.
+1. Set the strength and the options below it.
+1. In Classic, tap **More effects** for art, light and retro styles.
+1. Tap **Apply**.
+- In Pro on a wide screen, tap the same preview again to take the effect off. Tap the star beside its name to keep it at the top under **Favourites**.
+- Useful for: A pencil sketch from a portrait
+- Useful for: Rain, mist or a sun flare for mood
+- Useful for: An old photo or video tape style
+Keep in mind: Select a part of the picture first if the effect should change only that part.
+
+## Colour looks and LUTs
+
+Source: https://evopix.in/guide/looks.html
+
+Film and cinema colours in one tap.
+
+A look changes all colours together, like the finish of a film. Previews show your own photo.
+Where to find it: Photo › Looks (Classic), Grade (Pro)
+1. Browse the groups or search by name.
+1. Tap a look, then set its **Strength**. Between 40% and 70% often looks natural.
+1. Tap the star to keep it in **Favourites**.
+1. Tap **Import** to add your own .cube file. It stays in the app.
+- Useful for: One style for all pictures on a page
+- Useful for: Matching photos from two cameras
+- Useful for: A calm film mood for portraits
+Keep in mind: Correct light and colour first, then add a look. LUTs exaggerate problems that are already there.
+
+## Shadow, glow and reflection
+
+Source: https://evopix.in/guide/shadow.html
+
+Make cut-outs and text stand off the page.
+
+Adds a drop shadow, a cast or long shadow, a contact shadow, a glow or a mirror image to the selected layer.
+Where to find it: All tools › Shadow & glow, or Advanced › Shadow & reflection
+1. Select a layer with a cut-out, logo or text.
+1. Choose an effect, then a quick look such as Soft, Hard or Floating.
+1. Turn the round dial to match the light in the photo.
+1. Set the distance, softness and opacity, then tap **Apply**.
+- Useful for: Products that sit on the ground instead of floating
+- Useful for: Text that is easy to read on a busy photo
+- Useful for: A glossy floor under a shoe or phone
+Keep in mind: Look where the other shadows fall and use the same direction. Soft and light looks more real than dark.
+
+## Outline
+
+Source: https://evopix.in/guide/outline.html
+
+A border around cut-outs, text or a selection.
+
+Draws a line around whatever is on the layer, or around your selection.
+Where to find it: All tools › Outline, or Advanced › Stroke
+1. Select the layer, then open **Outline**.
+1. Choose **Outside**, **Centre** or **Inside** and set the width.
+1. Pick a solid colour or a gradient.
+1. Keep it **On a new layer** so you can change it later.
+- Useful for: White sticker edges around people
+- Useful for: Thumbnails that stand out
+- Useful for: Frames around photos in a collage
+
+## Turn, tilt and bend in 3D
+
+Source: https://evopix.in/guide/warp.html
+
+Fit a design on a screen, wall, cup or flag.
+
+Turn a picture in space, pull its four corners, or bend it with a grid.
+Where to find it: All tools › 3D turn, or Advanced › 3D Warp
+1. Select the layer, or select only the part you want to turn.
+1. In **3D turn**, drag the picture to turn and tilt it.
+1. In **Corners**, drag each corner onto the corner of the screen, frame or box in your photo.
+1. In **Warp**, choose a shape such as Arch, Flag or Cylinder, or drag the dots yourself.
+1. Tap **Apply**.
+- Useful for: Putting an app screen on a photo of a phone
+- Useful for: A logo on a wall, sign or box
+- Useful for: A curved label on a bottle
+Keep in mind: After you place it, use a blend mode such as Multiply and a little shadow, so it looks part of the photo.
+
+## Reshape
+
+Source: https://evopix.in/guide/liquify.html
+
+Push, slim, grow or twirl parts of a picture.
+
+Moves pixels like soft clay. It is called **Liquify** in Pro.
+Where to find it: All tools › Reshape, or Advanced › Liquify
+1. Choose **Push**, **Bloat**, **Pinch** or **Twirl**.
+1. Use a large brush and low strength.
+1. Drag slowly on the picture. Use **Restore** to paint the original back.
+1. Tap **Move picture** when you want to look around, then **Brush** to go on.
+- Useful for: Smoothing a fold in clothing
+- Useful for: Fun faces and cartoons
+- Useful for: Shaping hair or fabric
+Keep in mind: Watch straight lines behind the subject. If a door frame bends, the edit shows.
+
+## Record steps and repeat them
+
+Source: https://evopix.in/guide/recorded-actions.html
+
+The same edit on one photo or many.
+
+Record your edit once, then play it on other photos. Sizes and positions are fitted to each picture.
+Where to find it: All tools › Recorded actions, or Advanced › Actions
+1. Tap **Record a new action** and edit as usual. A small pill on the picture counts the steps.
+1. Tap **Stop**, untick any step you don't want, name it and save it.
+1. Open another photo and tap play, or use **Play on other photos** to choose several.
+1. Several photos are saved to your Gallery, in Pictures › Evopix.
+- Filters, colour, looks, blur, crop, resize, text, logos, shapes and layer settings are repeated.
+- Work done by hand, such as brush strokes, healing and Reshape, is left out because it belongs to one photo.
+- Useful for: A logo on every product photo
+- Useful for: The same crop and colour for a shop page
+- Useful for: A signature style for all your posts
+Keep in mind: Select the layer you want changed before you play. The action works on the selected or ticked layers.
+
+## Time-lapse of your edit
+
+Source: https://evopix.in/guide/time-lapse.html
+
+A fast video of how you made it.
+
+Keeps a small picture of every finished step and turns them into a video. It is in the Pro layout and stays on your phone.
+Where to find it: Pro editor › record button beside Save
+1. Tap the record button, then **Start recording**.
+1. Edit as usual. Each finished change is one step.
+1. Open it again, choose the longest video length and tap **Make video**.
+1. Share it, or find it in Movies › Evopix.
+- Useful for: Reels that show before and after
+- Useful for: Showing a client or teacher how it was made
+Keep in mind: **Save snapshot** saves a picture of the canvas as it is now, without stopping the recording.
+
+## Work with layers
+
+Source: https://evopix.in/guide/layers.html
+
+Every photo, text and drawing on its own sheet.
+
+Think of clear sheets stacked on each other. You can move, hide or change one sheet and leave the others alone.
+Where to find it: More › Layers (Classic), Layers panel (Pro)
+1. Tap a layer to select it. Your next change goes to that layer.
+1. Tap the eye to hide or show it. Drag the handle to change the order.
+1. Hold a layer for more: rename, duplicate, lock, align, move to the front or back, merge down.
+1. To work on many layers, use **Select several**, tick them, then put them in a folder, merge, align, hide or delete them.
+- **Show only this** hides every other layer until you tap **Show all**. Holding the eye does the same.
+- **Opacity** makes a layer see-through.
+- Useful for: Trying two headlines and hiding one
+- Useful for: Moving a logo without moving the photo
+- Useful for: Keeping a long design tidy with folders
+Keep in mind: If a tool seems to do nothing, check which layer is selected and whether it is locked or hidden.
+
+## Move, resize and turn a layer
+
+Source: https://evopix.in/guide/transform.html
+
+Handles on the picture for quick changes.
+
+Use it for photos you import, text, shapes and cut-outs.
+Where to find it: Edit › Move (Classic), Transform (Pro)
+1. Tap **Import** to add a photo from Gallery, Files or a PDF page. It becomes a new layer.
+1. Choose **Move** or **Transform**. Drag the layer to move it.
+1. Drag a corner to resize it, and the round dot on top to turn it.
+1. Use the bar on the picture to flip it, turn it by 90° or open 3D.
+1. Tap ✓ to finish.
+- Useful for: Placing a person in a new scene
+- Useful for: Making a collage
+- Useful for: Fitting a logo in a corner
+Keep in mind: Turn on **Snap** in Pro, or in the Shapes panel, to line things up with the edges and the centre.
+
+## Blend modes
+
+Source: https://evopix.in/guide/blend.html
+
+Mix a layer with what is under it.
+
+A blend mode decides how the colours of a layer combine with the layers below.
+Where to find it: Layers panel › Blend mode
+1. Select the upper layer and open its blend mode.
+1. Turn the wheel. Each mode shows on the picture at once.
+1. Tap **Done** to keep it, or ✕ to go back.
+1. Lower the opacity if the effect is too strong.
+- **Multiply** darkens: shadows, or a scan with a white background.
+- **Screen** lightens: light, smoke or fire on a black background.
+- **Overlay** adds contrast: textures and light effects.
+- Useful for: A paper texture over a photo
+- Useful for: A signature scan without its white box
+- Useful for: Fireworks or bokeh on a night photo
+
+## Hide parts without erasing
+
+Source: https://evopix.in/guide/mask.html
+
+A layer mask you can change at any time.
+
+A mask covers parts of a layer. The picture underneath is never erased, so you can bring it back.
+Where to find it: All tools › Hide parts, or Advanced › Layer mask
+1. Select the layer and choose **Show everything**, **Hide everything** or **From the current selection**.
+1. Choose **Hide** or **Show** and paint on the picture.
+1. Set the edge softness for a gentle change.
+1. Use **Invert mask** to swap the two.
+- Useful for: Fading one photo into another
+- Useful for: Putting text behind a person
+- Useful for: Correcting a cut-out later
+Keep in mind: Use a soft edge for hair and sky, and a hard edge for buildings and products.
+
+## Adjustment layers
+
+Source: https://evopix.in/guide/adjustment-layer.html
+
+Colour changes you can edit again.
+
+A special layer that changes the colour of everything below it, without changing the photos themselves.
+Where to find it: Pro › Layers panel › New adjustment layer
+1. Tap **New adjustment layer** in the Layers panel.
+1. Set the sliders, choose a look, or open colour correction.
+1. Drag it up or down. It changes only the layers under it.
+1. Tap the eye to compare before and after. Tap the layer to edit it again.
+- Useful for: One colour style over a whole collage
+- Useful for: Trying a look before you decide
+Keep in mind: Lower its opacity to soften the whole effect with one slider.
+
+## Select part of a picture
+
+Source: https://evopix.in/guide/select-basics.html
+
+Change only the area you choose.
+
+When something is selected, painting, colour and effects stay inside it.
+Where to find it: All tools › Select a part (Classic), tool column (Pro)
+- **Box**: rectangles, circles and other shapes.
+- **Lasso**: draw freely around something.
+- **Curve** and **Pen**: tap points for a smooth or straight outline. Tap the first dot to close it.
+- **Magic select**: tap a colour or a whole object.
+1. Choose a tool and mark the area.
+1. Use **Add**, **Subtract** or **Intersect** to improve it.
+1. Open **Selection options** (**Select** in Pro) to invert, grow, shrink or smooth it.
+1. Make your change, then tap **Deselect**.
+- Useful for: Brightening one face
+- Useful for: Changing the colour of a shirt
+- Useful for: Copying an object to a new layer
+Keep in mind: If a tool works in only one spot, an old selection may still be active. Tap **Deselect**.
+
+## Magic select and Object wand
+
+Source: https://evopix.in/guide/magic-select.html
+
+Select a colour or a whole thing in one tap.
+
+**Colour wand** picks nearby pixels of a similar colour. **Object wand** recognises things such as people, cars, animals, sky and trees.
+Where to find it: Magic select (Classic), Magic wand (Pro)
+1. Choose **Colour wand** or **Object wand (AI)**. The Object wand needs a small download the first time.
+1. Tap the picture.
+1. With the Colour wand, keep your finger down and drag left or right to select less or more.
+1. Use **Add** and **Subtract** to finish the selection.
+- **Select by kind** picks all people, vehicles, animals, sky, buildings and more at once.
+- Useful for: Changing the colour of a car or wall
+- Useful for: Selecting a plain background
+- Useful for: Making only the sky darker
+
+## Add and style text
+
+Source: https://evopix.in/guide/text.html
+
+Fonts, outlines, curves and quick styles.
+
+Each text is its own layer, so you can change the words at any time.
+Where to find it: Add › Text (Classic), Text (Pro)
+1. Tap the place where you want the words and type.
+1. Choose a font. Search by name, or tap **Import font** to add a .ttf or .otf file.
+1. In **Style**, set size, spacing, line height, bend, slant and colour. Colour can be solid, gradient or hollow.
+1. In **Effects**, tap a quick style such as Neon, 3D, Sticker or Retro, or set shadow, outline, glow and background box yourself.
+1. Tap the text again later to change it.
+- Useful for: Headlines on posters
+- Useful for: Price labels and stickers
+- Useful for: Hindi and Marathi greetings with matching fonts
+Keep in mind: Two fonts are enough for most designs: a strong one for the headline and a plain one for the rest.
+
+## The Evopix keyboard
+
+Source: https://evopix.in/guide/keyboard.html
+
+A small keyboard that leaves room for your picture.
+
+Evopix has its own compact keyboard for English letters and numbers. You can use your phone's keyboard instead.
+Where to find it: Settings › Mouse & keyboard
+1. Tap any text box to open it.
+1. Tap **System** for other languages, emoji, voice typing or suggestions. Your choice is remembered.
+1. To come back, tap **Evopix keyboard** above your phone's keyboard, or choose it in Settings.
+- Slide on the space bar to move the cursor.
+- Tap Shift twice for all capitals.
+- Hold a key in the top row to type its number.
+- Useful for: Seeing the design while you type
+- Useful for: Typing Marathi or Hindi with the system keyboard
+
+## Draw and paint
+
+Source: https://evopix.in/guide/brushes.html
+
+Soft and hard brushes, plus a full brush library in Pro.
+
+In Classic, **Draw** is a simple brush with a size and colour. In Pro, **Brush** opens 40 ready brushes sorted by use, and you can make your own.
+Where to find it: Add › Draw (Classic), Brush (Pro)
+1. Choose a brush and a colour, then set the size and opacity.
+1. Draw with one finger. Use two fingers to move the picture.
+1. In Pro, open **Settings** to change the tip, line, scatter, texture, colour, blend and symmetry.
+1. Tap **Make a brush** to start from a use, a drawing or a photo. Tap **Save** to keep it under **My brushes**.
+- The eraser in Pro uses the same brush, so you can rub out with the same texture.
+- A stylus can change the line with pressure.
+- Useful for: Sketches and digital painting
+- Useful for: Mandalas with 6, 8 or 12 arms of symmetry
+- Useful for: Snow, leaves or sparkles on a card
+Keep in mind: Paint on a new empty layer. You can then erase or fade the drawing without touching the photo.
+
+## Ink pen and handwriting
+
+Source: https://evopix.in/guide/ink-pen.html
+
+Smooth lines for signatures and notes.
+
+Choose from Ballpoint, Fineliner, Fountain, Brush pen, Calligraphy, Marker, Highlighter and Pencil.
+Where to find it: All tools › Pen (Classic), Ink pen (Pro)
+1. Pick a pen, a colour and a size.
+1. Raise **Smoothing** for steadier lines.
+1. Write on the picture. The line changes with your speed, or with pressure if you use a stylus.
+- Useful for: A signature with a clear background: start on a **Clear** canvas and save as PNG
+- Useful for: Notes and arrows on a screenshot
+- Useful for: Hand lettering
+
+## Colours, fill and gradients
+
+Source: https://evopix.in/guide/colour-gradient.html
+
+Pick, save and blend colours.
+
+Everything you draw, write or fill uses your chosen colour.
+1. Tap **Colour** to open the picker. Use the colour area, sliders, a palette or a colour code.
+1. Tap **Save colour** to keep it for later.
+1. Use **Pick colour** to take a colour from the picture.
+1. Use **Fill** and tap an area to colour it.
+1. For a **Gradient**, tap a preset, or drag across the picture to place it. Choose Linear, Radial, Angle, Reflected or Multi-point.
+- **Multi-point** puts several colours anywhere on the canvas. Tap a point to change its colour, and drag it to move it.
+- Useful for: A soft poster background
+- Useful for: Using the exact colours of your logo
+- Useful for: Darkening the bottom of a photo so white text can be read
+Keep in mind: For readable text on a photo, add a gradient from black to see-through under it.
+
+## Shapes
+
+Source: https://evopix.in/guide/shapes.html
+
+Boxes, circles, arrows, stars and more.
+
+Each shape is drawn on its own layer and can be moved or resized later.
+Where to find it: Add › Shapes (Classic), Shape (Pro)
+1. Choose a shape and **Fill**, **Outline** or both.
+1. Set the line width, rounded corners or number of points.
+1. Drag on the picture to draw it.
+1. Turn on **Snap** or **Grid snap** to line it up exactly.
+- Useful for: A box behind a headline
+- Useful for: Arrows for instructions
+- Useful for: Badges and price tags
+Keep in mind: Shapes saved as SVG stay sharp at any size, which is useful for logos.
+
+## Pathfinder: combine shapes
+
+Source: https://evopix.in/guide/pathfinder.html
+
+Join, cut and divide shapes, text and cut-outs.
+
+Builds new shapes from the ones you have. It is in the Pro layout.
+Where to find it: The left tool panel, just after Shapes
+1. Pick your shapes: tap them in the panel or right on the picture, up to eight. They get a blue outline, with **Front** and **Back** marked.
+1. Look at the cards. Each one shows what your own shapes will turn into.
+1. Tap a card to put that result on the picture. Tap another card to try that instead.
+1. Tap **Apply** to keep it, or **Cancel** to go back to the shapes you had.
+- **Join** (Unite) makes one shape. **Cut out** (Minus front) cuts the front shape away, and **Reverse cut** (Minus back) does the opposite.
+- **Overlap only** (Intersect) keeps the shared part. **Cut overlap** (Exclude) removes it. **Split apart** (Divide) puts every piece on its own layer.
+- **More results** has Trim, Join by colour, Crop and Outline.
+- **Options** sets the colour of the new shape, and can keep the old shapes as hidden layers.
+Keep in mind: No shapes yet? Tap **Try it with two samples** in the panel to practise.
+- Useful for: Simple logos and icons
+- Useful for: Letters cut out of a badge
+- Useful for: A photo cut into the shape of a word
+Keep in mind: Text becomes a picture after combining, so check the spelling first.
+
+## The round angle dial
+
+Source: https://evopix.in/guide/angle-dial.html
+
+Set directions and turns exactly.
+
+Shadows, gradients, straightening and other turns use the same round dial.
+1. Drag around the dial to change the angle.
+1. Use − and + for small steps, or tap one of the shortcuts below it.
+1. Tap the number to type an exact value.
+- Useful for: Making all shadows in a design fall the same way
+- Useful for: Levelling a horizon
+
+## Save or share a picture
+
+Source: https://evopix.in/guide/save.html
+
+To your Gallery, chat apps or another format.
+
+Saving makes a finished picture. Your project with its layers stays in Evopix as well.
+Where to find it: Save photo (Classic), Save (Pro)
+1. In Classic, tap **Save photo**, then **Save to Gallery** or **Share**. For other formats tap **More formats and sizes**.
+1. In Pro, tap **Save** to open the **Export** window. In Custom, tap **Export**.
+1. Tap a format. A line under the formats says what it is good for.
+1. Set the size: type a width or height, or tap a percentage. The lock keeps the proportions.
+1. For JPG and WebP, set **Quality**.
+1. Tap the button at the bottom, such as **Export PNG**, and choose where to save.
+- **JPG**: photos for sharing. Small files, but no see-through areas.
+- **PNG**: logos, stickers and cut-outs with a clear background.
+- **WebP**: small files for websites.
+- **PDF**: one page to print or send as a document.
+- **CMYK**: for a print shop. It has its own topic below.
+- **SVG**: logos and icons that stay sharp at any size.
+- **TIFF** and **BMP**: programs that ask for them.
+- **PSD** (Evopix Pro): keeps every layer for Photoshop, always at the full picture size.
+- Useful for: JPG for messages and social media
+- Useful for: PNG for a logo that goes on other pictures
+Keep in mind: JPG at 85 to 92% looks the same as 100% to most people, and the file is much smaller.
+
+## Meet a file size limit
+
+Source: https://evopix.in/guide/file-size.html
+
+For forms that ask for, say, under 50 KB.
+
+Many forms accept only small pictures. Evopix can lower the quality just enough to fit.
+Where to find it: Save photo › More formats and sizes (Classic), Save (Pro)
+1. Choose **JPG** or **WebP**.
+1. Under **Max size**, type the limit in KB.
+1. Change the width and height if the form asks for certain pixels.
+1. Tap **Export JPG** or **Export WebP**, then check the file before you upload it.
+- Useful for: Job and exam applications
+- Useful for: Government forms
+- Useful for: Sending photos on a slow connection
+Keep in mind: If the picture looks bad at a small file size, make its width and height smaller instead of the quality.
+
+## Files for a print shop
+
+Source: https://evopix.in/guide/cmyk.html
+
+CMYK colours, paper types and print size.
+
+Screens mix light and printers mix ink. A CMYK file is made for ink, so you see fewer surprises on paper.
+Where to find it: Export › CMYK
+1. Under **File for the print shop**, choose **PDF**, **TIFF** or **JPG**. Most print shops ask for a PDF.
+1. Choose the paper, such as glossy, plain or newspaper.
+1. Switch between **On screen** and **On paper** to see how the colours change.
+1. Under **Print sharpness**, choose 300 dpi for cards and flyers. 150 is enough for large posters.
+1. Check the printed size shown there, then tap **Export CMYK**.
+- Useful for: Visiting cards and flyers
+- Useful for: Posters and banners
+- Useful for: Newspaper adverts
+Keep in mind: Ask the print shop about its paper and whether it needs extra space at the edges (bleed). Print one copy before a large order.
+
+## SVG for logos and icons
+
+Source: https://evopix.in/guide/svg.html
+
+Shapes that stay sharp at any size.
+
+An SVG file stores shapes instead of pixels, so the same logo works on a card and on a banner.
+1. To open one, use **New project › SVG**, or **Import** in the editor.
+1. Draw with shapes, the pen and text.
+1. Export as **SVG**. The window shows which layers stay real shapes and which go in as pictures.
+- Shapes, pen shapes, text and imported SVGs stay sharp. Text becomes outlines, so nobody needs your font.
+- Photos, brush strokes, masks and soft effects are saved as pictures inside the file.
+- Useful for: A logo for a website, sign or T-shirt
+- Useful for: Icons for an app or presentation
+
+## Keep a backup of your projects
+
+Source: https://evopix.in/guide/backup.html
+
+Save a .zip copy with every layer.
+
+Projects are kept inside the app on this phone. If you uninstall Evopix or lose the phone, they are gone unless you made a copy.
+Where to find it: File › Save a copy (.zip), in the editor
+1. Open the project and choose **Save a copy (.zip)** from the File menu.
+1. Keep the file somewhere safe, such as a computer or your own cloud storage.
+1. To open it again, choose **New project › Project file**.
+- Useful for: Moving to a new phone
+- Useful for: Keeping a client's design
+- Useful for: Sending a layered design to someone else who uses Evopix
+Keep in mind: A .zip contains the full pictures and all hidden layers. Share it only with people you trust.
+
+## Theme, size and language
+
+Source: https://evopix.in/guide/settings-look.html
+
+Colours, button size and the language of the app.
+
+Change how Evopix looks at any time.
+Where to find it: Settings › Appearance
+1. Choose a **Theme**, from light to pure black, or make your own.
+1. Choose an **Accent** colour for buttons and highlights.
+1. Drag **UI size** until buttons and words feel right.
+1. Tap **Language** for English, Hindi, Marathi, Spanish, Portuguese, Indonesian, Arabic or Urdu. A new language downloads once.
+1. Under **Screen**, choose **Landscape**, **Portrait** or **Auto-rotate**. Evopix opens in landscape until you change it.
+- Useful for: A dark theme for work at night
+- Useful for: A larger size for easier reading
+
+## Saving, canvas and storage
+
+Source: https://evopix.in/guide/settings-saving.html
+
+Auto-save, undo steps, grid and free space.
+
+Settings that keep the app fast and your work safe.
+Where to find it: Settings › Saving & export, Editor, and Fonts & storage
+- **Auto-save projects**: leave this on.
+- **Undo steps**: fewer steps use less memory.
+- **Default format and quality**: used each time you save.
+- **Canvas**: the background behind the picture, the checkerboard for clear areas, and a grid.
+- **Fonts**: import your own or remove ones you don't use.
+- **Clear cache**: frees space without deleting projects.
+- **Reset all settings**: puts settings back to normal. Your projects and fonts are kept.
+- Useful for: Making room on a full phone
+- Useful for: Lining up a design with a grid
+
+## Mouse and keyboard shortcuts
+
+Source: https://evopix.in/guide/mouse-keys.html
+
+Faster work on a tablet, desktop mode or mirrored phone.
+
+Connect a mouse or keyboard and Evopix works much like a desktop editor.
+Where to find it: Settings › Mouse & keyboard
+- **Ctrl+Z** undo, **Ctrl+Y** redo, **Ctrl+S** save or export
+- **Ctrl+C**, **Ctrl+X**, **Ctrl+V** copy, cut and paste
+- **Ctrl+A** select all, **Ctrl+D** deselect, **Ctrl+T** transform
+- **B** brush, **E** eraser, **V** move, **M** box, **L** lasso, **W** wand, **G** gradient, **I** pick colour, **T** text
+- **[** and **]** make the brush smaller or larger. **0** fits the picture.
+- The mouse wheel zooms. Hold Space and drag to move the picture.
+- Useful for: Long editing sessions on a big screen
+Keep in mind: Tap **Show keyboard & mouse shortcuts** in Settings for the full list.
+
+## What Evopix Pro adds
+
+Source: https://evopix.in/guide/evopix-pro.html
+
+Three extras on top of the free tools.
+
+Most tools are free to use, including passport photos, PDF, PPT, AI image, cut-outs and the Object wand. Free and Pro features can change with new versions.
+Where to find it: Settings › Evopix Pro
+- **Generative fill**: fill, replace or repair a selected area.
+- **PSD export**: save every layer for Photoshop.
+- **No ads**: no full-screen ads when you open a tool or save.
+1. Open **Evopix Pro** to see the plans. Prices come from Google Play in your own currency.
+1. Payment goes through Google Play. Evopix never asks you for card details.
+1. On a new phone, sign in with the same Google account and tap **Restore purchase**.
+1. To cancel, tap **Manage subscription**, or open Subscriptions in Google Play.
+Keep in mind: Uninstalling the app does not cancel a subscription. Cancel it in Google Play.
+
+## Ads in the free version
+
+Source: https://evopix.in/guide/ads-free.html
+
+When they appear and what you can change.
+
+The free version of Evopix shows full-screen ads from Google. They help pay for the app.
+1. To close an ad, wait for the close button, then tap it. Your work is still open behind it.
+1. To change how ads may use your data, open **Settings › About & support › Ad privacy choices**. This row appears only where the law requires it.
+1. To reset or delete your advertising ID, open your phone's settings and look for **Ads** under Privacy or Google.
+1. To remove the ads, see **Settings › Evopix Pro**.
+- An ad can appear after you save, or before some tools open.
+- If you tap an ad, you leave Evopix. The website or shop you reach has its own rules.
+Keep in mind: Evopix doesn't choose each ad. Don't enter passwords, card details or one-time codes on a page you reached by accident.
+
+## Get new versions
+
+Source: https://evopix.in/guide/updates.html
+
+Updates come through Google Play.
+
+Evopix tells you when a new version is ready.
+1. Tap **Update** when Google Play asks.
+1. Keep working while it downloads.
+1. It installs when you leave the app from Home, or at once if you tap **Restart**.
+- It doesn't restart while a project is open.
+- Your version is shown in **Settings › About & support**.
+Keep in mind: Install Evopix only from Google Play. Copies from other websites can be changed by strangers and may not be safe.
+
+## Your photos and your privacy
+
+Source: https://evopix.in/guide/privacy.html
+
+What stays on the phone and when the internet is used.
+
+You can use Evopix without an Evopix account. Photos, PDFs and presentations are edited on your device. We don't run a server that receives them for editing.
+- **Evopix is not a fully offline app.** It uses the internet for ads in the free version, AI models, fonts and languages, purchases, updates, AI picture reports and links you tap.
+- **Ads** come from Google. Google may collect your IP address, advertising ID and similar information for them.
+- **When you share**, the picture goes to the app or person you choose, and that app's own rules apply.
+- **Emailing support** opens your mail app. The message already contains your app version and phone model, and you can read or change it before you send it.
+- **Speaking to the Assistant** uses your phone's own voice typing, which may use the internet.
+- **Choosing photos**: Evopix receives the photos you pick. It doesn't ask for access to your whole Gallery.
+1. To read the full policy, open the privacy, or **Settings › About & support › Privacy policy** in the app.
+1. Where the law requires it, **Ad privacy choices** in the same place lets you change how ads may use your data.
+Keep in mind: Before you share a picture, look for addresses, number plates, ID numbers and faces of people who may not want to be shown.
+
+## Stay safe
+
+Source: https://evopix.in/guide/safe-use.html
+
+Simple habits that protect you.
+
+A few things to remember when you use Evopix or ask for help.
+- Evopix will never ask for your Google password, a one-time code (OTP), your UPI PIN or your card details.
+- Contact support only through **Settings › About & support**. Don't trust numbers or accounts that message you first.
+- Open project, font and PDF files only from people you trust.
+- Put a watermark on ID copies you send, such as *For bank KYC only* with the date.
+1. Use a screen lock on your phone. Anyone who can open it can also open your projects and saved signature.
+1. Before you sell or give away your phone, back up your projects, then erase the phone.
+
+## Edit and create responsibly
+
+Source: https://evopix.in/guide/responsible.html
+
+Fair use of AI, faces and documents.
+
+Editing tools are powerful, so use them in a way that is fair to other people.
+- Don't make pictures that present a real person doing or saying something that didn't happen.
+- Ask before you use someone else's photo, design or logo.
+- Don't change certificates, bills, identity papers or evidence to mislead anyone.
+- Say that a picture was made with AI when people could take it for a real event.
+- Some descriptions are blocked in AI image. This filter helps keep the app suitable for everyone.
+Keep in mind: If AI image shows something unacceptable, tap **Report this picture**. Choose what is wrong and send the report. The picture itself is not sent, and it is removed from the page.
+
+## A tool does nothing
+
+Source: https://evopix.in/guide/not-working.html
+
+The three usual reasons.
+
+Nearly always, the tool is working somewhere you can't see.
+1. **Check the selection.** An old selection limits every tool. Tap **Deselect**.
+1. **Check the layer.** Make sure the right layer is selected, and that it isn't hidden or locked.
+1. **Check the tool.** After **Apply**, Evopix returns to Pan so you can't draw by accident. Choose the tool again.
+- If one finger moves the picture instead of drawing, Pan or Hand is active.
+
+## I can't find my project
+
+Source: https://evopix.in/guide/lost-project.html
+
+Where to look, and what can be brought back.
+
+Projects save by themselves, so it is usually still there.
+1. Open **Home** and look under **Recent projects**.
+1. Tap the search button and type part of the name. Projects you didn't name are called Project 1, Project 2 and so on.
+1. For a finished picture, look in your Gallery under Pictures › Evopix.
+1. If you uninstalled the app, open your .zip copy with **New project › Project file**.
+Keep in mind: A deleted project, or one lost by uninstalling without a .zip copy, can't be brought back. We don't have a copy either.
+
+## The app is slow or runs out of memory
+
+Source: https://evopix.in/guide/slow.html
+
+Make big pictures easier to handle.
+
+Large pictures with many layers need a lot of memory.
+1. Close other apps.
+1. Merge or delete layers you no longer need.
+1. Lower **Undo steps** in **Settings › Saving & export**.
+1. Work at a smaller size. For social media, 1080 to 2160 pixels wide is enough.
+1. In AI image, choose **Fast** and the standard size.
+Keep in mind: Save a .zip copy before you merge layers, so you can still go back to the full version.
+
+## A download stops
+
+Source: https://evopix.in/guide/download-problem.html
+
+AI models, languages and fonts.
+
+AI model downloads are checked before they are used, so a broken one has to be downloaded again.
+1. Check that the internet works in another app, and use Wi-Fi if you can.
+1. Make sure the phone has free storage.
+1. Open the tool again and tap download or continue.
+1. Keep Evopix open on screen until it finishes.
+- Useful for: Large AI models on a slow connection
+
+## My cut-out has a white background
+
+Source: https://evopix.in/guide/white-background.html
+
+Save it in a format that keeps clear areas.
+
+JPG can't store see-through areas and fills them with a colour.
+1. Make sure the canvas shows a checkerboard behind your cut-out. If it is white, hide or delete the background layer.
+1. Save as **PNG**, or use **Save object as transparent PNG** in the background remover.
+1. If a chat app adds a background, send the picture as a document or file.
+
+## Contact support
+
+Source: https://evopix.in/guide/help.html
+
+How to get a quick and useful answer.
+
+We are happy to help with problems, questions and ideas.
+Where to find it: Settings › About & support
+1. Tap **Support** at the top of this guide, or choose email or WhatsApp in Settings.
+1. Tell us what you tapped just before the problem, and what you expected.
+1. Add a screenshot, but cover private details first.
+- The email already includes your app version and phone model, so you don't need to look them up.
+Keep in mind: Never send passwords, one-time codes or card details. We don't need them, and we will never ask.
